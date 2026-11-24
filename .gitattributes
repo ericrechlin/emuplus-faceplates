@@ -1,0 +1,4 @@
+# Upstream sources are CRLF / ISO-8859-1: store and diff them byte-exact.
+* -text
+*.BMP -text -diff
+*.ICO -text -diff
