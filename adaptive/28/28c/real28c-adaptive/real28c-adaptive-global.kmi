@@ -1,0 +1,16 @@
+	Print    "================================================="
+	Print    ""
+	Print    "This Real 28C graphic is by Eric Rechlin."
+	Print    "http://www.hpcalc.org/"
+	Print    "Graphic based on a photo by Hewlett-Packard."
+	Print    ""
+	Print    "================================================="
+	Author   "Eric Rechlin"
+	Hardware "Centipede"
+	Model    "P"		# Paladin
+	Class    64 		# 64KB RAM (valid entries: 4,32,64)
+	Rom      "HP28C.ROM"
+	Face     "real28c-adaptive.face"
+	Icon     "28c.ico"
+	Color    0 127 127 127
+	Debug    0
