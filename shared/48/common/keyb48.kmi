@@ -1,0 +1,659 @@
+# Shared calculator key bindings for the Adaptive and Photo faces.
+# Host modifiers are tracked for character entry only.
+
+Scancode 16	# PC Shift modifier
+	IfPressed 16
+	End
+End
+
+Scancode 8	# Backspace
+	Map 8 55	# Backspace
+End
+
+Scancode 9	# Tab = Right Shift, Shift+Tab = ALPHA
+	IfPressed 9
+		IfPressed 16
+			SetFlag 5
+			Map 9 61	# ALPHA
+		Else
+			Map 9 81	# Right Shift
+		End
+	Else
+		IfFlag 5
+			ResetFlag 5
+			Map 9 61
+		Else
+			Map 9 81	# Right Shift
+		End
+	End
+End
+
+Scancode 13	# Enter
+	Map 13 51	# ENTER
+End
+
+Scancode 27	# Esc
+	Map 27 91	# ON
+End
+
+Scancode 32	# Space
+	Map 32 94	# SPC
+End
+
+Scancode 33	# Page Up
+	IfPressed 33
+		Press 81
+		Release 81
+	Else
+		Press 25
+		Release 25
+	End
+End
+
+Scancode 34	# Page Down
+	IfPressed 34
+		Press 81
+		Release 81
+	Else
+		Press 35
+		Release 35
+	End
+End
+
+Scancode 35	# End
+	IfPressed 35
+		Press 81
+		Release 81
+	Else
+		Press 36
+		Release 36
+	End
+End
+
+Scancode 36	# Home
+	IfPressed 36
+		Press 81
+		Release 81
+	Else
+		Press 34
+		Release 34
+	End
+End
+
+Scancode 37	# Left
+	Map 37 34	# P
+End
+
+Scancode 38	# Up
+	Map 38 25	# Up Arrow
+End
+
+Scancode 39	# Right
+	Map 39 36	# R
+End
+
+Scancode 40	# Down
+	Map 40 35	# Q
+End
+
+Scancode 46	# Delete
+	Map 46 54	# DEL
+End
+
+Scancode 48	# 0
+	IfPressed 48
+		IfPressed 16
+			SetFlag 0
+		Else
+			Map 48 92	# 0
+		End
+	Else
+		IfFlag 0
+			ResetFlag 0
+			Press 36
+			Release 36
+		Else
+			Map 48 92	# 0
+		End
+	End
+End
+
+Scancode 49	# 1
+	Map 49 82	# 1
+End
+
+Scancode 50	# 2
+	Map 50 83	# 2
+End
+
+Scancode 51	# 3
+	Map 51 84	# 3
+End
+
+Scancode 52	# 4
+	Map 52 72	# 4
+End
+
+Scancode 53	# 5
+	Map 53 73	# 5
+End
+
+Scancode 54	# 6
+	Map 54 74	# 6
+End
+
+Scancode 55	# 7
+	Map 55 62	# 7
+End
+
+Scancode 56	# 8
+	IfPressed 56
+		IfPressed 16
+			SetFlag 1
+		Else
+			Map 56 63	# 8
+		End
+	Else
+		IfFlag 1
+			ResetFlag 1
+			Press 75
+			Release 75
+		Else
+			Map 56 63	# 8
+		End
+	End
+End
+
+Scancode 57	# 9
+	IfPressed 57
+		IfPressed 16
+			SetFlag 2
+			Press 71
+			Release 71
+		Else
+			Map 57 64	# 9
+		End
+	Else
+		IfFlag 2
+			ResetFlag 2
+			Press 65
+			Release 65
+		Else
+			Map 57 64	# 9
+		End
+	End
+End
+
+Scancode 65	# A
+	Map 65 11	# F1
+End
+
+Scancode 66	# B
+	Map 66 12	# F2
+End
+
+Scancode 67	# C
+	Map 67 13	# F3
+End
+
+Scancode 68	# D
+	Map 68 14	# F4
+End
+
+Scancode 69	# E
+	Map 69 15	# F5
+End
+
+Scancode 70	# F
+	Map 70 16	# F6
+End
+
+Scancode 71	# G
+	Map 71 21	# MTH
+End
+
+Scancode 72	# H
+	Map 72 22	# PRG
+End
+
+Scancode 73	# I
+	Map 73 23	# CST
+End
+
+Scancode 74	# J
+	Map 74 24	# VAR
+End
+
+Scancode 75	# K
+	Map 75 25	# Up Arrow
+End
+
+Scancode 76	# L
+	Map 76 26	# NXT
+End
+
+Scancode 77	# M
+	Map 77 31	# '
+End
+
+Scancode 78	# N
+	Map 78 32	# STO
+End
+
+Scancode 79	# O
+	Map 79 33	# EVAL
+End
+
+Scancode 80	# P
+	Map 80 34	# P
+End
+
+Scancode 81	# Q
+	Map 81 35	# Q
+End
+
+Scancode 82	# R
+	Map 82 36	# R
+End
+
+Scancode 83	# S
+	Map 83 41	# SIN
+End
+
+Scancode 84	# T
+	Map 84 42	# COS
+End
+
+Scancode 85	# U
+	Map 85 43	# TAN
+End
+
+Scancode 86	# V
+	Map 86 44	# SQRT
+End
+
+Scancode 87	# W
+	Map 87 45	# Y^X
+End
+
+Scancode 88	# X
+	Map 88 46	# 1/X
+End
+
+Scancode 89	# Y
+	Map 89 52	# +/-
+End
+
+Scancode 90	# Z
+	Map 90 53	# EEX
+End
+
+Scancode 96	# Num 0
+	Map 96 92	# 0
+End
+
+Scancode 97	# Num 1
+	Map 97 82	# 1
+End
+
+Scancode 98	# Num 2
+	Map 98 83	# 2
+End
+
+Scancode 99	# Num 3
+	Map 99 84	# 3
+End
+
+Scancode 100	# Num 4
+	Map 100 72	# 4
+End
+
+Scancode 101	# Num 5
+	Map 101 73	# 5
+End
+
+Scancode 102	# Num 6
+	Map 102 74	# 6
+End
+
+Scancode 103	# Num 7
+	Map 103 62	# 7
+End
+
+Scancode 104	# Num 8
+	Map 104 63	# 8
+End
+
+Scancode 105	# Num 9
+	Map 105 64	# 9
+End
+
+Scancode 106	# Num *
+	Map 106 75	# *
+End
+
+Scancode 107	# Num +
+	Map 107 95	# +
+End
+
+Scancode 109	# Num -
+	Map 109 85	# -
+End
+
+Scancode 110	# Num .
+	Map 110 93	# .
+End
+
+Scancode 111	# Num /
+	Map 111 65	# /
+End
+
+Scancode 112	# F1
+	Map 112 11	# F1
+End
+
+Scancode 113	# F2
+	Map 113 12	# F2
+End
+
+Scancode 114	# F3
+	Map 114 13	# F3
+End
+
+Scancode 115	# F4
+	Map 115 14	# F4
+End
+
+Scancode 116	# F5
+	Map 116 15	# F5
+End
+
+Scancode 117	# F6
+	Map 117 16	# F6
+End
+
+Scancode 118	# F7
+	Map 118 61	# Alpha
+End
+
+Scancode 119	# F8
+	Map 119 26	# NXT
+End
+
+Scancode 120	# F9
+	IfPressed 120
+		Press 71
+		Release 71
+	Else
+		Press 26
+		Release 26
+	End
+End
+
+Scancode 157	# =
+	IfPressed 157
+		IfMem 267 1 1
+		Else
+			Press 71
+			Release 71
+		End
+		Press 92
+		Release 92
+	End
+End
+
+Scancode 186	# ;
+	IfPressed 186
+		Press 81
+		Release 81
+	Else
+		Press 95
+		Release 95
+	End
+End
+
+Scancode 187	# =
+	IfPressed 187
+		IfPressed 16
+		End
+	End
+	Map 187 95	# +
+End
+
+Scancode 188	# ,
+	IfPressed 188
+		Press 71
+		Release 71
+	Else
+		Press 93
+		Release 93
+	End
+End
+
+Scancode 189	# -
+	Map 189 85
+End
+
+Scancode 190	# .
+	Map 190 93	# .
+End
+
+Scancode 191	# /
+	Map 191 65	# /
+End
+
+Scancode 192	# Backtick
+	Map 192 71	# Left Shift
+End
+
+Scancode 200	# <
+	IfPressed 200
+		IfMem 267 4 4
+			IfMem 267 1 1
+			Else
+				Press 71
+				Release 71
+			End
+		Else
+			IfMem 267 1 1
+				Press 71
+				Release 71
+			End
+			IfMem 267 2 2
+				Press 81
+				Release 81
+			End
+			Press 61
+			Release 61
+			Press 71
+			Release 71
+		End
+		Press 83
+		Release 83
+	End
+End
+
+Scancode 201	# >
+	IfPressed 201
+		IfMem 267 4 4
+			IfMem 267 2 2
+			Else
+				Press 81
+				Release 81
+			End
+		Else
+			IfMem 267 1 1
+				Press 71
+				Release 71
+			End
+			IfMem 267 2 2
+				Press 81
+				Release 81
+			End
+			Press 61
+			Release 61
+			Press 81
+			Release 81
+		End
+		Press 83
+		Release 83
+	End
+End
+
+Scancode 202	# ?
+	IfPressed 202
+		IfMem 267 4 4
+			IfMem 267 1 1
+			Else
+				Press 71
+				Release 71
+			End
+		Else
+			IfMem 267 1 1
+				Press 71
+				Release 71
+			End
+			IfMem 267 2 2
+				Press 81
+				Release 81
+			End
+			Press 61
+			Release 61
+			Press 71
+			Release 71
+		End
+		Press 55
+		Release 55
+	End
+End
+
+Scancode 205	# "
+	IfPressed 205
+		IfMem 267 2 2
+		Else
+			Press 81
+			Release 81
+		End
+		Press 85
+		Release 85
+	End
+End
+
+Scancode 209	# :
+	IfPressed 209
+		IfMem 267 2 2
+		Else
+			Press 81
+			Release 81
+		End
+		Press 95
+		Release 95
+	End
+End
+
+Scancode 210	# !
+	IfPressed 210
+		IfMem 267 4 4
+			IfMem 267 1 1
+			Else
+				Press 71
+				Release 71
+			End
+		Else
+			IfMem 267 1 1
+				Press 71
+				Release 71
+			End
+			IfMem 267 2 2
+				Press 81
+				Release 81
+			End
+			Press 61
+			Release 61
+			Press 71
+			Release 71
+		End
+		Press 54
+		Release 54
+	End
+End
+
+Scancode 211	# #
+	IfPressed 211
+		IfMem 267 2 2
+		Else
+			Press 81
+			Release 81
+		End
+		Press 65
+		Release 65
+	End
+End
+
+Scancode 212	# _
+	IfPressed 212
+		IfMem 267 2 2
+		Else
+			Press 81
+			Release 81
+		End
+		Press 75
+		Release 75
+	End
+End
+
+Scancode 213	# Ctrl+Z
+	IfPressed 213
+		IfMem 267 2 2
+		Else
+			Press 81
+			Release 81
+		End
+		Press 33
+		Release 33
+	End
+End
+
+Scancode 219	# [
+	IfPressed 219
+		IfPressed 16
+			SetFlag 4
+			Press 71
+			Release 71
+		Else
+			Press 71
+			Release 71
+		End
+	Else
+		IfFlag 4
+			ResetFlag 4
+			Press 95
+			Release 95
+		Else
+			Press 75
+			Release 75
+		End
+	End
+End
+
+Scancode 220	# Backslash
+	IfPressed 220
+		Press 71
+		Release 71
+	Else
+		Press 65
+		Release 65
+	End
+End
+
+Scancode 221	# ]
+	IfPressed 221
+		IfPressed 16
+		End
+	End
+	Map 221 36	# R
+End
+
+Scancode 222	# Apostrophe
+	Map 222 31	# '
+End
