@@ -1,0 +1,7 @@
+Global
+	Title "Eric's Real HP-22S Recessed Bezel, Adaptive Landscape (Compact)"
+	Include "real22s-recessed-adaptive-landscape-global.kmi"
+	Compact
+End
+
+Include "real22s-recessed-adaptive-body.kmi"

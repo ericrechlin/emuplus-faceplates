@@ -1,0 +1,16 @@
+	Print    "================================================="
+	Print    ""
+	Print    "This Real 32SII graphic is by Eric Rechlin"
+	Print    "http://www.hpcalc.org/"
+	Print    "Graphic based on a scan by Hewlett-Packard."
+	Print    ""
+	Print    "================================================="
+	Author   "Eric Rechlin"
+	Hardware "Lewis"
+	Model    "N"		# Nardo
+	Rom      "HP32SII.ROM"
+	Face     "real32sii-adaptive-landscape.face"
+	AlternateFace "real32sii-adaptive.face"
+	Icon     "32sii.ico"
+	Color    0 127 127 127
+	Debug    0

@@ -1,0 +1,17 @@
+# switcher for nationalized keyboard setting
+
+Locale 7			# German(Neutral)
+	Include "kb28-gr.kmi"
+End
+
+Locale 2057			# English(UK)
+	Include "kb28-uk.kmi"
+End
+
+Locale 9			# English(Neutral)
+	Include "kb28-us.kmi"
+End
+
+Locale 0
+	Include "kb28-us.kmi"
+End

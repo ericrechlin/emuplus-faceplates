@@ -1,0 +1,16 @@
+    Print    "==================================================="
+    Print    ""
+	Print    "This Real 32S graphic is by Eric Rechlin"
+	Print    "http://www.hpcalc.org/"
+    Print    "Graphic based on a scan by Hewlett-Packard."
+    Print    ""
+    Print    "==================================================="
+    Author   "Eric Rechlin"
+    Hardware "Lewis"    # Sacajawea
+    Model    "L"        # Leonardo
+    Rom      "HP32S.ROM"
+    Face     "real32s-adaptive.face"
+    AlternateFace "real32s-adaptive-landscape.face"
+    Icon     "32s.ico"
+    Color    0 127 127 127
+    Debug    0

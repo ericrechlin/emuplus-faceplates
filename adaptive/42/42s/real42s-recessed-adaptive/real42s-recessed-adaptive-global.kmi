@@ -1,0 +1,17 @@
+	Print    "================================================="
+	Print    ""
+	Print    "This Real 42S graphic is by Eric Rechlin."
+	Print    "http://www.hpcalc.org/"
+	Print    "Graphic based on a photo by Hewlett-Packard."
+	Print    ""
+	Print    "================================================="
+	Author   "Eric Rechlin"
+	Hardware "Lewis"
+	Model    "D"		# Davinci
+	Class    32 # 32KB RAM
+	Rom      "HP42S.ROM"
+	Face     "real42s-recessed-adaptive.face"
+	AlternateFace "real42s-recessed-adaptive-landscape.face"
+	Icon     "42s.ico"
+	Color    0 127 127 127
+	Debug    0

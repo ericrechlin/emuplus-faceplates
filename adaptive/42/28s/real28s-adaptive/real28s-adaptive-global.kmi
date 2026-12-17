@@ -1,0 +1,15 @@
+	Print    "================================================="
+	Print    ""
+	Print    "This Real 28S graphic is by Eric Rechlin."
+	Print    "http://www.hpcalc.org/"
+	Print    "Graphic based on a photo by Hewlett-Packard."
+	Print    ""
+	Print    "================================================="
+	Author   "Eric Rechlin"
+	Hardware "Lewis"
+	Model    "O"		# Orlando
+	Rom      "HP28S.ROM"
+	Face     "real28s-adaptive.face"
+	Icon     "28s.ico"
+	Color    0 127 127 127
+	Debug    0

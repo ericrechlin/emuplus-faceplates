@@ -1,0 +1,16 @@
+    Print    "==================================================="
+    Print    ""
+	Print    "This Real 22S graphic is by Eric Rechlin"
+	Print    "http://www.hpcalc.org/"
+    Print    "Graphic based on a scan by Hewlett-Packard."
+    Print    ""
+    Print    "==================================================="
+    Author   "Eric Rechlin"
+	Hardware "Lewis"	# Sacajawea
+	Model    "A"		# Plato
+	Rom      "HP22S.ROM"
+    Face     "real22s-recessed-adaptive.face"
+    AlternateFace "real22s-recessed-adaptive-landscape.face"
+    Icon     "22s.ico"
+    Color    0 127 127 127
+    Debug    0

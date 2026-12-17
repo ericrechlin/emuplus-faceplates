@@ -1,0 +1,16 @@
+	Print    "================================================="
+	Print    ""
+	Print    "This Real 27S graphic is by Eric Rechlin"
+	Print    "http://www.hpcalc.org/"
+	Print    "Graphic based on a photo by Hewlett-Packard."
+	Print    ""
+	Print    "================================================="
+	Author   "Eric Rechlin"
+	Hardware "Lewis"
+	Model    "M"		# Mentor
+	Rom      "HP27S.ROM"
+	Face     "real27s-recessed-adaptive.face"
+	AlternateFace "real27s-recessed-adaptive-landscape.face"
+	Icon     "27s.ico"
+	Color    0 127 127 127
+	Debug    0

@@ -1,0 +1,7 @@
+Global
+	Title "Eric's Real HP-14B, Adaptive (Compact)"
+	Include "real14b-adaptive-global.kmi"
+	Compact
+End
+
+Include "real14b-adaptive-body.kmi"

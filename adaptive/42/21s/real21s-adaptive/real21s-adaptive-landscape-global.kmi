@@ -1,0 +1,16 @@
+	Print    "================================================="
+	Print    ""
+	Print    "This Real 21S graphic is by Eric Rechlin."
+	Print    "http://www.hpcalc.org/"
+	Print    "Graphic based on a scan by Hewlett-Packard."
+	Print    ""
+	Print    "================================================="
+	Author   "Eric Rechlin"
+	Hardware "Lewis"	# Bert
+	Model    "C"		# Monte Carlo
+	Rom      "HP21S.ROM"
+	Face     "real21s-adaptive-landscape.face"
+	AlternateFace "real21s-adaptive.face"
+	Color    0 127 127 127
+	Debug    0
+	Icon "21s.ico"

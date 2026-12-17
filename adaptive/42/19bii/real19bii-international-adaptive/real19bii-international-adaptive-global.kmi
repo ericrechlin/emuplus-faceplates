@@ -1,0 +1,15 @@
+	Print    "================================================="
+	Print    ""
+	Print    "This Real 19BII graphic is by Eric Rechlin."
+	Print    "http://www.hpcalc.org/"
+	Print    "Graphic based on a photo by Hewlett-Packard."
+	Print    ""
+	Print    "================================================="
+	Author   "Eric Rechlin"
+	Hardware "Lewis"
+	Model    "Y"		# 19BII
+	Rom      "HP19BII.ROM"
+	Face     "real19bii-international-adaptive.face"
+	Icon     "19bii.ico"
+	Color    0 127 127 127
+	Debug    0

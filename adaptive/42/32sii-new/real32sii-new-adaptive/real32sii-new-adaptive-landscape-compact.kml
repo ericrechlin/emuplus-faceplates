@@ -1,0 +1,7 @@
+Global
+	Title "Eric's Real HP 32SII New Style, Adaptive Landscape (Compact)"
+	Include "real32sii-new-adaptive-landscape-global.kmi"
+	Compact
+End
+
+Include "real32sii-new-adaptive-body.kmi"

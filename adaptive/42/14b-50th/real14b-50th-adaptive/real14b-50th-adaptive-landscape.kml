@@ -1,0 +1,6 @@
+Global
+	Title "Eric's Real HP-14B 50th Anniversary, Adaptive Landscape"
+	Include "real14b-50th-adaptive-landscape-global.kmi"
+End
+
+Include "real14b-50th-adaptive-body.kmi"

@@ -1,0 +1,16 @@
+	Print    "================================================="
+	Print    ""
+	Print    "This Real 10B graphic is by Eric Rechlin."
+	Print    "http://www.hpcalc.org/"
+	Print    "Graphic based on a scan by Hewlett-Packard."
+	Print    ""
+	Print    "================================================="
+	Author   "Eric Rechlin"
+	Hardware "Lewis"	# Bert
+	Model    "E"		# Ernst
+	Rom      "HP10B.ROM"
+	Face     "real10b-adaptive-landscape.face"
+	AlternateFace "real10b-adaptive.face"
+	Icon     "10b.ico"
+	Color    0 127 127 127
+	Debug    0

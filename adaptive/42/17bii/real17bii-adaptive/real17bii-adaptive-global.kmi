@@ -1,0 +1,16 @@
+	Print    "==================================================="
+	Print    ""
+	Print    "This Real 17BII graphic is by Eric Rechlin"
+	Print    "http://www.hpcalc.org/"
+	Print    "Graphic based on a photo by Hewlett-Packard."
+	Print    ""
+	Print    "==================================================="
+	Author   "Eric Rechlin"
+	Hardware "Lewis"
+	Model    "U"		# Trader II
+	Rom      "HP17BII.ROM"
+	Face     "real17bii-adaptive.face"
+	AlternateFace "real17bii-adaptive-landscape.face"
+	Icon     "17bii.ico"
+	Color    0 127 127 127
+	Debug    0

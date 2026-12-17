@@ -1,0 +1,16 @@
+	Print    "================================================="
+	Print    ""
+	Print    "This Real 17B graphic is by Eric Rechlin."
+	Print    "http://www.hpcalc.org/"
+	Print    "Graphic based on a scan by Hewlett-Packard."
+	Print    ""
+	Print    "================================================="
+	Author   "Eric Rechlin"
+	Hardware "Lewis"
+	Model    "T"		# Trader
+	Rom      "HP17B.ROM"
+	Face     "real17b-adaptive.face"
+	AlternateFace "real17b-adaptive-landscape.face"
+	Icon     "17b.ico"
+	Color    0 127 127 127
+	Debug    0

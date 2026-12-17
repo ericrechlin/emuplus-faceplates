@@ -1,0 +1,6 @@
+Global
+	Title "Eric's Real HP-17B, Adaptive Landscape"
+	Include "real17b-adaptive-landscape-global.kmi"
+End
+
+Include "real17b-adaptive-body.kmi"
