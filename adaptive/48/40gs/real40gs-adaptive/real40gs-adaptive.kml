@@ -1,0 +1,6 @@
+Global
+	Title "Eric's Real HP 40gs, Adaptive"
+	Include "real40gs-adaptive-global.kmi"
+End
+
+Include "real40gs-adaptive-body.kmi"

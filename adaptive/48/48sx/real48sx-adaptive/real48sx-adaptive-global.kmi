@@ -1,0 +1,20 @@
+	Print "=========================================================="
+	Print ""
+	Print "This Real 48SX graphic is by Eric Rechlin."
+	Print "eric@hpcalc.org   http://www.hpcalc.org"
+	Print "Graphic based on a photo by Hewlett-Packard."
+	Print ""
+	Print "Note that contrast support, a touch-sensitive"
+	Print "screen, and hidden NXT and PREV buttons to the"
+	Print "right and left of the menu are implemented."
+	Print ""
+	Print "=========================================================="
+
+	Author "Eric Rechlin"
+	Model  "S"
+	Rom    "rom.48s"
+	Face "real48sx-adaptive.face"
+	AlternateFace "real48sx-adaptive-landscape.face"
+	Icon   "48sx.ico"
+	Color  0 127 127 127
+	Debug  0

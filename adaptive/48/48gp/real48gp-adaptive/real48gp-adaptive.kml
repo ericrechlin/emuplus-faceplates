@@ -1,0 +1,6 @@
+Global
+	Title "Eric's Real HP 48G+, Adaptive"
+	Include "real48gp-adaptive-global.kmi"
+End
+
+Include "real48gx-adaptive-body.kmi"

@@ -1,0 +1,21 @@
+	Print "=========================================================="
+	Print ""
+	Print "This Real 39g+ graphic is by Eric Rechlin."
+	Print "eric@hpcalc.org   http://www.hpcalc.org"
+	Print "Graphic based on a photo by Hewlett-Packard."
+	Print ""
+	Print "Note that contrast support and a touch-sensitive"
+	Print "screen are implemented."
+	Print ""
+	Print "=========================================================="
+
+	Author "Eric Rechlin"
+	Model  "E"
+	Class  39
+	Rom    "rom.39g"
+	Patch  "patch.39g"
+	Face "real39gp-adaptive.face"
+	AlternateFace "real39gp-adaptive-landscape.face"
+	Icon   "39gp.ico"
+	Color  0 127 127 127
+	Debug  0

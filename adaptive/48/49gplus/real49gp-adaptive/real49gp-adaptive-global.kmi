@@ -1,0 +1,23 @@
+	Print "=========================================================="
+	Print ""
+	Print "This Real 50g graphic is by Eric Rechlin."
+	Print "eric@hpcalc.org   http://www.hpcalc.org"
+	Print "Graphic based on a photo by Hewlett-Packard."
+	Print ""
+	Print "Note that contrast support, a touch-sensitive"
+	Print "screen, and NXT and PREV buttons to the right"
+	Print "and left of the menu are implemented."
+	Print ""
+	Print "=========================================================="
+
+	Author "Eric Rechlin"
+	Model  "Q"
+	Rom    "rom.49g"
+	Patch "hp49-1196.gpatch"
+	Patch "hp49-210.gpatch"
+	Patch "hp49-215.gpatch"
+	Face "real49gp-adaptive.face"
+	AlternateFace "real49gp-adaptive-landscape.face"
+	Icon   "49gp.ico"
+	Color  0 127 127 127
+	Debug  0

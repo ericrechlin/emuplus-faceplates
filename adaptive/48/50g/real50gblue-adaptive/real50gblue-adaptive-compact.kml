@@ -1,0 +1,7 @@
+Global
+	Title "Eric's Real HP 50g Blue, Adaptive (Compact)"
+	Include "real50gblue-adaptive-global.kmi"
+	Compact
+End
+
+Include "real50gblue-adaptive-body.kmi"

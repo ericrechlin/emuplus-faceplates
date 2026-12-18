@@ -1,0 +1,21 @@
+	Print "=========================================================="
+	Print ""
+	Print "This Real 38G graphic is by Eric Rechlin."
+	Print "eric@hpcalc.org   http://www.hpcalc.org"
+	Print "Graphic based on a photo by Hewlett-Packard."
+	Print ""
+	Print "KML script based on a script by Detlef Mueller."
+	Print ""
+	Print "Note that contrast support and a touch-sensitive"
+	Print "screen are implemented."
+	Print ""
+	Print "=========================================================="
+
+	Author "Eric Rechlin"
+	Model  "6" # 6 for 64K RAM, A for 32K RAM
+	Rom    "rom.38g"
+	Face "real38g-adaptive.face"
+	AlternateFace "real38g-adaptive-landscape.face"
+	Icon   "38g.ico"
+	Color  0 127 127 127
+	Debug  0
