@@ -1,0 +1,20 @@
+Global
+	Title    "Eric's Real HP-71B, Large Screen"
+	Include  "real71b-adaptive-global.kmi"
+	Face     "real71b-terminal.face"
+	Terminal 80 25
+	TerminalTallFace "real71b-terminal-tall.face"
+	TerminalSideFace 40 25 "real71b-terminal-side-40x25.face"
+	TerminalSideFace 80 25 "real71b-terminal-side-80x25.face"
+	TerminalSideFace 80 43 "real71b-terminal-side-80x43.face"
+	TerminalSideFace 80 50 "real71b-terminal-side-80x50.face"
+	TerminalSideFace 80 60 "real71b-terminal-side-80x60.face"
+	TerminalCrop 414 766 160
+	TerminalBottomRim 64
+	TerminalHintOffset 52
+	TerminalColors 231 220 194 25 26 30
+	TerminalZoom 3
+End
+
+Include "real71b-adaptive-body.kmi"
+Include "Keyb71b.kmi"

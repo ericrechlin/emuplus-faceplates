@@ -1,0 +1,8 @@
+# Common Global settings for all six views.
+Author   "Eric Rechlin"
+Hardware "Saturn"
+Model    "T"
+Rom      "HP71B.ROM"
+Icon     "71b.ico"
+Debug    0
+Color 0 127 127 127

@@ -1,0 +1,795 @@
+# Shared calculator key bindings for the Adaptive and Photo faces.
+# Host modifiers are tracked for character entry only.
+# Send brackets, parentheses and their quoted-string keys on keydown.
+# Keep each calculator shift pulse with its key so rollover cannot consume it.
+
+Scancode 16	# PC Shift modifier
+	IfPressed 16
+	End
+End
+
+Scancode 8	# Backspace
+	IfPressed 8
+		Press 402
+		Release 402
+	Else
+		Press 405
+		Release 405
+	End
+End
+
+Scancode 9	# Tab
+	Map 9 402
+End
+
+Scancode 13	# Enter
+	IfPressed 13
+		IfPressed 16
+			Press 402
+			Release 402
+		End
+	End
+	Map 13 310
+End
+
+Scancode 20	# Caps Lock
+	IfPressed 20
+		Press 402
+		Release 402
+	Else
+		Press 408
+		Release 408
+	End
+End
+
+Scancode 27	# Esc
+	Map 27 401
+End
+
+Scancode 32	# Space
+	IfPressed 32
+		IfPressed 16
+			Press 402
+			Release 402
+		End
+	End
+	Map 32 407
+End
+
+Scancode 33	# Page Up
+	IfPressed 33
+		Press 403
+		Release 403
+	Else
+		Press 408
+		Release 408
+	End
+End
+
+Scancode 34	# Page Down
+	IfPressed 34
+		Press 403
+		Release 403
+	Else
+		Press 409
+		Release 409
+	End
+End
+
+Scancode 35	# End
+	IfPressed 35
+		Press 403
+		Release 403
+	Else
+		Press 406
+		Release 406
+	End
+End
+
+Scancode 36	# Home
+	IfPressed 36
+		Press 403
+		Release 403
+	Else
+		Press 405
+		Release 405
+	End
+End
+
+Scancode 37	# Left
+	Map 37 405
+End
+
+Scancode 38	# Up
+	Map 38 408
+End
+
+Scancode 39	# Right
+	Map 39 406
+End
+
+Scancode 40	# Down
+	Map 40 409
+End
+
+Scancode 45	# Insert
+	IfPressed 45
+		Press 402
+		Release 402
+	Else
+		Press 407
+		Release 407
+	End
+End
+
+Scancode 46	# Delete
+	IfPressed 46
+		IfPressed 16
+			SetFlag 0
+			Press 402
+			Release 402
+		Else
+			Press 402
+			Release 402
+		End
+	Else
+		IfFlag 0
+			ResetFlag 0
+			Press 409
+			Release 409
+		Else
+			Press 406
+			Release 406
+		End
+	End
+End
+
+Scancode 48	# 0
+	IfPressed 48
+		IfPressed 16
+			SetFlag 1
+			Press 309
+			Release 309
+		Else
+			Map 48 411
+		End
+	Else
+		IfFlag 1
+			ResetFlag 1
+		Else
+			Map 48 411
+		End
+	End
+End
+
+Scancode 49	# 1
+	IfPressed 49
+		IfPressed 16
+			Press 403
+			Release 403
+		End
+	End
+	Map 49 311
+End
+
+Scancode 50	# 2
+	IfPressed 50
+		IfPressed 16
+			Press 403
+			Release 403
+		End
+	End
+	Map 50 312
+End
+
+Scancode 51	# 3
+	Map 51 313
+End
+
+Scancode 52	# 4
+	IfPressed 52
+		IfPressed 16
+			Press 403
+			Release 403
+		End
+	End
+	Map 52 211
+End
+
+Scancode 53	# 5
+	IfPressed 53
+		IfPressed 16
+			Press 403
+			Release 403
+		End
+	End
+	Map 53 212
+End
+
+Scancode 54	# 6
+	IfPressed 54
+		IfPressed 16
+			SetFlag 2
+			Press 403
+			Release 403
+		Else
+			Map 54 213
+		End
+	Else
+		IfFlag 2
+			ResetFlag 2
+			Press 114
+			Release 114
+		Else
+			Map 54 213
+		End
+	End
+End
+
+Scancode 55	# 7
+	IfPressed 55
+		IfPressed 16
+			SetFlag 3
+			Press 403
+			Release 403
+		Else
+			Map 55 111
+		End
+	Else
+		IfFlag 3
+			ResetFlag 3
+			Press 213
+			Release 213
+		Else
+			Map 55 111
+		End
+	End
+End
+
+Scancode 56	# 8
+	IfPressed 56
+		IfPressed 16
+			SetFlag 4
+		Else
+			Map 56 112
+		End
+	Else
+		IfFlag 4
+			ResetFlag 4
+			Press 214
+			Release 214
+		Else
+			Map 56 112
+		End
+	End
+End
+
+Scancode 57	# 9
+	IfPressed 57
+		IfPressed 16
+			SetFlag 5
+			Press 308
+			Release 308
+		Else
+			Map 57 113
+		End
+	Else
+		IfFlag 5
+			ResetFlag 5
+		Else
+			Map 57 113
+		End
+	End
+End
+
+Scancode 65	# A
+	IfPressed 65
+		IfPressed 16
+			Press 403
+			Release 403
+		End
+	End
+	Map 65 201
+End
+
+Scancode 66	# B
+	IfPressed 66
+		IfPressed 16
+			Press 403
+			Release 403
+		End
+	End
+	Map 66 305
+End
+
+Scancode 67	# C
+	IfPressed 67
+		IfPressed 16
+			Press 403
+			Release 403
+		End
+	End
+	Map 67 303
+End
+
+Scancode 68	# D
+	IfPressed 68
+		IfPressed 16
+			Press 403
+			Release 403
+		End
+	End
+	Map 68 203
+End
+
+Scancode 69	# E
+	IfPressed 69
+		IfPressed 16
+			Press 403
+			Release 403
+		End
+	End
+	Map 69 103
+End
+
+Scancode 70	# F
+	IfPressed 70
+		IfPressed 16
+			Press 403
+			Release 403
+		End
+	End
+	Map 70 204
+End
+
+Scancode 71	# G
+	IfPressed 71
+		IfPressed 16
+			Press 403
+			Release 403
+		End
+	End
+	Map 71 205
+End
+
+Scancode 72	# H
+	IfPressed 72
+		IfPressed 16
+			Press 403
+			Release 403
+		End
+	End
+	Map 72 206
+End
+
+Scancode 73	# I
+	IfPressed 73
+		IfPressed 16
+			Press 403
+			Release 403
+		End
+	End
+	Map 73 108
+End
+
+Scancode 74	# J
+	IfPressed 74
+		IfPressed 16
+			Press 403
+			Release 403
+		End
+	End
+	Map 74 207
+End
+
+Scancode 75	# K
+	IfPressed 75
+		IfPressed 16
+			Press 403
+			Release 403
+		End
+	End
+	Map 75 208
+End
+
+Scancode 76	# L
+	IfPressed 76
+		IfPressed 16
+			Press 403
+			Release 403
+		End
+	End
+	Map 76 209
+End
+
+Scancode 77	# M
+	IfPressed 77
+		IfPressed 16
+			Press 403
+			Release 403
+		End
+	End
+	Map 77 307
+End
+
+Scancode 78	# N
+	IfPressed 78
+		IfPressed 16
+			Press 403
+			Release 403
+		End
+	End
+	Map 78 306
+End
+
+Scancode 79	# O
+	IfPressed 79
+		IfPressed 16
+			Press 403
+			Release 403
+		End
+	End
+	Map 79 109
+End
+
+Scancode 80	# P
+	IfPressed 80
+		IfPressed 16
+			Press 403
+			Release 403
+		End
+	End
+	Map 80 110
+End
+
+Scancode 81	# Q
+	IfPressed 81
+		IfPressed 16
+			Press 403
+			Release 403
+		End
+	End
+	Map 81 101
+End
+
+Scancode 82	# R
+	IfPressed 82
+		IfPressed 16
+			Press 403
+			Release 403
+		End
+	End
+	Map 82 104
+End
+
+Scancode 83	# S
+	IfPressed 83
+		IfPressed 16
+			Press 403
+			Release 403
+		End
+	End
+	Map 83 202
+End
+
+Scancode 84	# T
+	IfPressed 84
+		IfPressed 16
+			Press 403
+			Release 403
+		End
+	End
+	Map 84 105
+End
+
+Scancode 85	# U
+	IfPressed 85
+		IfPressed 16
+			Press 403
+			Release 403
+		End
+	End
+	Map 85 107
+End
+
+Scancode 86	# V
+	IfPressed 86
+		IfPressed 16
+			Press 403
+			Release 403
+		End
+	End
+	Map 86 304
+End
+
+Scancode 87	# W
+	IfPressed 87
+		IfPressed 16
+			Press 403
+			Release 403
+		End
+	End
+	Map 87 102
+End
+
+Scancode 88	# X
+	IfPressed 88
+		IfPressed 16
+			Press 403
+			Release 403
+		End
+	End
+	Map 88 302
+End
+
+Scancode 89	# Y
+	IfPressed 89
+		IfPressed 16
+			Press 403
+			Release 403
+		End
+	End
+	Map 89 106
+End
+
+Scancode 90	# Z
+	IfPressed 90
+		IfPressed 16
+			Press 403
+			Release 403
+		End
+	End
+	Map 90 301
+End
+
+Scancode 96	# Num 0
+	Map 96 411
+End
+
+Scancode 97	# Num 1
+	Map 97 311
+End
+
+Scancode 98	# Num 2
+	Map 98 312
+End
+
+Scancode 99	# Num 3
+	Map 99 313
+End
+
+Scancode 100	# Num 4
+	Map 100 211
+End
+
+Scancode 101	# Num 5
+	Map 101 212
+End
+
+Scancode 102	# Num 6
+	Map 102 213
+End
+
+Scancode 103	# Num 7
+	Map 103 111
+End
+
+Scancode 104	# Num 8
+	Map 104 112
+End
+
+Scancode 105	# Num 9
+	Map 105 113
+End
+
+Scancode 106	# Num *
+	Map 106 214
+End
+
+Scancode 107	# Num +
+	Map 107 414
+End
+
+Scancode 109	# Num -
+	Map 109 314
+End
+
+Scancode 110	# Num .
+	Map 110 412
+End
+
+Scancode 111	# Num /
+	Map 111 114
+End
+
+Scancode 112	# F1
+	Map 112 402
+End
+
+Scancode 113	# F2
+	Map 113 403
+End
+
+Scancode 114	# F3
+	Map 114 404
+End
+
+Scancode 115	# F4
+	IfPressed 115
+		Press 402
+		Release 402
+	Else
+		Press 404
+		Release 404
+	End
+End
+
+Scancode 116	# F5
+	IfPressed 116
+		Press 402
+		Release 402
+	Else
+		Press 401
+		Release 401
+	End
+End
+
+Scancode 186	# ;
+	IfPressed 186
+		IfPressed 16
+			SetFlag 6
+			Press 403
+			Release 403
+		Else
+			Press 403
+			Release 403
+		End
+	Else
+		IfFlag 6
+			ResetFlag 6
+			Press 214
+			Release 214
+		Else
+			Press 210
+			Release 210
+		End
+	End
+End
+
+Scancode 187	# =
+	IfPressed 187
+		IfPressed 16
+			SetFlag 7
+		Else
+			Map 187 210
+		End
+	Else
+		IfFlag 7
+			ResetFlag 7
+			Press 414
+			Release 414
+		Else
+			Map 187 210
+		End
+	End
+End
+
+Scancode 188	# ,
+	IfPressed 188
+		IfPressed 16
+			SetFlag 8
+			Press 403
+			Release 403
+		Else
+			Map 188 413
+		End
+	Else
+		IfFlag 8
+			ResetFlag 8
+			Press 412
+			Release 412
+		Else
+			Map 188 413
+		End
+	End
+End
+
+Scancode 189	# -
+	Map 189 314
+End
+
+Scancode 190	# .
+	IfPressed 190
+		IfPressed 16
+			SetFlag 9
+			Press 403
+			Release 403
+		Else
+			Map 190 412
+		End
+	Else
+		IfFlag 9
+			ResetFlag 9
+			Press 413
+			Release 413
+		Else
+			Map 190 412
+		End
+	End
+End
+
+Scancode 191	# /
+	IfPressed 191
+		IfPressed 16
+			SetFlag 10
+			Press 403
+			Release 403
+		Else
+			Map 191 114
+		End
+	Else
+		IfFlag 10
+			ResetFlag 10
+			Press 414
+			Release 414
+		Else
+			Map 191 114
+		End
+	End
+End
+
+Scancode 192	# Backtick
+	IfPressed 192
+		Press 403
+		Release 403
+		IfPressed 16
+			Press 314
+			Release 314
+		Else
+			Press 111
+			Release 111
+		End
+	End
+End
+
+Scancode 219	# [
+	IfPressed 219
+		Press 403
+		Release 403
+		IfPressed 16
+			Press 112
+			Release 112
+		Else
+			Press 308
+			Release 308
+		End
+	End
+End
+
+Scancode 221	# ]
+	IfPressed 221
+		Press 403
+		Release 403
+		IfPressed 16
+			Press 113
+			Release 113
+		Else
+			Press 309
+			Release 309
+		End
+	End
+End
+
+Scancode 222	# Apostrophe
+	IfPressed 222
+		Press 403
+		Release 403
+	Else
+		Press 313
+		Release 313
+	End
+End
+
+Scancode 223	# 223
+	Map 223 403
+End

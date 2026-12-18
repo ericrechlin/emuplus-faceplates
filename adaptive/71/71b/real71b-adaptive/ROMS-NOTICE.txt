@@ -1,0 +1,8 @@
+Emu71+ includes the HP-71B system ROM (HP71B.ROM, also named ROM71.BIN)
+and the HP 82401A HP-IL ROM (Hpilrom.bin) in its Adaptive skin package.
+The images are from https://www.hpcalc.org/other/pc/rom71.zip.
+
+The ROM images are copyright by HP, and HP has allowed their distribution
+for decades.
+
+The same images are distributed with Emu71+ for Android.

@@ -1,0 +1,10 @@
+Global
+	Title    "Eric's Real HP-71B, Adaptive (Portrait)"
+	Include  "real71b-adaptive-global.kmi"
+	Face     "real71b-adaptive-portrait.face"
+	AlternateFace "real71b-adaptive-full.face"
+	FacePixels 4 5
+End
+
+Include "real71b-adaptive-body.kmi"
+Include "Keyb71b.kmi"
