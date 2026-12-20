@@ -1,0 +1,21 @@
+	Print "=========================================================="
+	Print ""
+	Print "This Real 40gs graphic is by Eric Rechlin."
+	Print "eric@hpcalc.org   http://www.hpcalc.org"
+	Print "Graphic based on a photo by Hewlett-Packard."
+	Print ""
+	Print "Note that contrast support and a touch-sensitive"
+	Print "screen are implemented."
+	Print ""
+	Print "=========================================================="
+
+	Author "Eric Rechlin"
+	Model  "E"
+	Class  40
+	Rom    "rom.39g"
+	Patch  "patch.39g"
+	Face "real40gs-adaptive-landscape.face"
+	AlternateFace "real40gs-adaptive.face"
+	Icon   "40gs.ico"
+	Color  0 127 127 127
+	Debug  0

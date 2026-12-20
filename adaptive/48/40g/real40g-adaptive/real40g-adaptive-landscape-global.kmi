@@ -1,0 +1,21 @@
+	Print "=========================================================="
+	Print ""
+	Print "This Real 40G graphic is by Eric Rechlin."
+	Print "eric@hpcalc.org   http://www.hpcalc.org"
+	Print ""
+	Print "Note that contrast support, a touch-sensitive"
+	Print "screen, and NXT and PREV buttons to the right"
+	Print "and left of the menu are implemented."
+	Print ""
+	Print "=========================================================="
+
+	Author "Eric Rechlin"
+	Model  "E"
+	Class  40
+	Rom    "rom.39g"
+	Patch  "patch.39g"
+	Face "real40g-adaptive-landscape.face"
+	AlternateFace "real40g-adaptive.face"
+	Icon   "39g.ico"
+	Color  0 127 127 127
+	Debug  0

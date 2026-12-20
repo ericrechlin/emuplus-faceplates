@@ -1,0 +1,1461 @@
+face 1
+size 1999 1314
+aspect free
+background #7f7f7f
+color white #f7f5ec
+color orange #e59778
+color blue #94bedc
+color lcd #a8c0b0
+font regular "real48sx-adaptive-heros-regular.ttf"
+font medium "real48sx-adaptive-heros-medium.ttf"
+font bold "real48sx-adaptive-heros-bold.ttf"
+compact-group shell
+rect 0 0 1999 196 radius 44 gradient #49443f #46413c texture grain 22 6 5917 adaptive
+rect 0 0 1999 1314 radius 98 gradient #49443f #201c19 texture grain 22 6 5917 adaptive
+rect 8 6 1983 196 radius 37 fill #2d2825 texture grain 22 6 5917 adaptive
+rect 8 6 1983 1299 radius 90 fill #2d2825 texture grain 22 6 5917 adaptive
+# artwork alignment
+stretch-anchor 390 18
+path #181513 M 371.00 33.00 L 390.00 3.00 L 407.00 33.00
+path #3a3532 M 377.00 31.00 L 391.00 5.00 L 405.00 31.00
+stretch-anchor none
+rect 47 36.5 1905 1220 radius 36 gradient #141210 #282421
+compact-group none
+rect 52 42 1895 1208 radius 28 gradient #514e4b #3d3937
+rect 53 43 1893 419 radius 26 gradient #555150 #4c4948 texture sheen 9 2 4201
+rect 53 435 951 327 gradient #4d4947 #524d4b texture sheen 9 2 4201
+rect 53 758 951 19 radius 3 gradient #504c49 #312e2d texture sheen 9 2 4201
+rect 1004 442 942 19 radius 3 gradient #504c49 #312e2d texture sheen 9 2 4201
+rect 85 73 881 551 radius 29 gradient #666362 #3a3736 horizontal texture sheen 9 2 4201
+rect 88 78 875 541 radius 25 gradient #757271 #3a3736 horizontal texture sheen 9 2 4201
+path #413e3d texture sheen 9 2 4201 M 118.00 78 L 933.00 78 Q 961.00 78 961.00 106 L 932.00 119 L 119.00 119 L 90.00 106 Q 90.00 78 118.00 78
+path #545150 texture sheen 9 2 4201 M 90.00 590 L 119.00 560 L 932.00 560 L 961.00 590 Q 961.00 618 933.00 618 L 118.00 618 Q 90.00 618 90.00 590
+rect 109 100 832 476 radius 18 fill #252221 texture sheen 9 2 4201
+rect 113 105 824 466 radius 15 fill lcd
+rect 113 105 824 26 radius 12 gradient #626b5f48 #626b5f00
+compact-group nameplate
+# artwork emblem
+stretch-anchor 1007 105
+path #faf8f5 uniform 1203 105 M 1150.7 129.9 L 1117.64 129.9 L 1118.88 126.5 C 1133.14 125.63 1139.41 113.75 1139.41 104.56 C 1139.41 94.84 1131.63 83.65 1117.48 83.38 L 1118.66 79.98 L 1151.35 79.98 C 1153.94 79.98 1156.38 82.41 1156.38 84.68 L 1156.38 122.99 C 1156.38 127.47 1154.59 129.9 1150.7 129.9 L 1150.7 129.9
+path #faf8f5 uniform 1203 105 M 1106.53 129.9 L 1080.65 129.9 C 1076.76 129.9 1074.98 127.47 1074.98 122.99 L 1074.98 84.68 C 1074.98 82.41 1077.41 79.98 1080 79.98 L 1107.45 79.98 L 1106.32 83.33 C 1098.1 86.57 1091.78 94.84 1091.78 104.56 C 1091.78 113.75 1097.19 122.66 1107.83 126.17 L 1106.53 129.9
+path #faf8f5 uniform 1203 105 M 1116.34 100.74 C 1116.01 101.72 1111.48 114.47 1111.48 114.47 L 1106.18 114.47 L 1112.02 98.04 L 1109.1 98.04 L 1103.26 114.47 L 1098.13 114.47 L 1110.4 80 L 1115.53 80 L 1110.13 95.18 L 1113.96 95.18 C 1115.8 95.18 1117.09 96.53 1117.09 98.1 C 1117.09 98.85 1116.55 100.15 1116.34 100.74 L 1116.34 100.74
+path #faf8f5 uniform 1203 105 M 1133.47 100.69 C 1133.14 101.66 1130.12 110.2 1129.58 111.66 C 1129.03 113.12 1128.28 115.22 1125.79 115.22 L 1120.01 115.22 L 1114.72 129.92 L 1109.42 129.92 L 1121.8 95.18 L 1131.09 95.18 C 1132.87 95.18 1134.22 96.53 1134.22 98.1 C 1134.22 98.75 1133.84 99.66 1133.47 100.69 M 1126.12 98.04 L 1121.04 112.36 L 1123.96 112.36
+path+ L 1129.03 98.04 L 1126.12 98.04
+path #faf8f5 uniform 1203 105 M 1184.04 114.31 L 1175.18 114.31 L 1175.18 120.36 L 1184.04 120.36 C 1185.29 120.36 1186.1 118.9 1186.1 117.34 C 1186.1 115.82 1185.29 114.31 1184.04 114.31 L 1184.04 114.31 M 1201.98 113.12 L 1197.98 122.36 L 1205.98 122.36 L 1201.98 113.12 M 1271.68 113.34 L 1267.68 122.36 L 1275.57 122.36 L 1271.68 113.34
+path+ M 1299.61 114.36 L 1290.96 114.36 L 1290.96 120.58 L 1299.45 120.58 C 1301.01 120.58 1301.88 119.01 1301.88 117.5 C 1301.88 115.93 1300.85 114.36 1299.61 114.36 L 1299.61 114.36 M 1325.27 114.69 C 1324.73 114.2 1324.03 114.04 1323.22 114.04 L 1314.9 114.04 L 1314.9 125.98 L 1323.22 125.98 C 1323.98 125.98 1324.73 125.87 1325.22 125.44
+path+ C 1325.87 124.79 1326.19 123.12 1326.19 119.82 C 1326.19 116.58 1326.08 115.28 1325.27 114.69 L 1325.27 114.69 M 1185.56 124.36 L 1175.18 124.36 L 1175.18 129.92 L 1170.92 129.92 L 1170.92 110.37 L 1185.07 110.37 C 1188.47 110.37 1190.42 113.12 1190.42 117.44 C 1190.42 121.39 1188.48 124.36 1185.56 124.36 L 1185.56 124.36 M 1209.28 129.92 L 1207.65 126.2
+path+ L 1196.31 126.2 L 1194.63 129.92 L 1190.15 129.92 L 1198.68 110.37 L 1202.74 110.37 C 1204.63 110.37 1205.49 111.07 1206.14 112.42 C 1206.57 113.34 1213.87 129.92 1213.87 129.92 L 1209.28 129.92 M 1234.94 128.36 C 1233.48 129.82 1232.51 130.09 1226.24 130.09 C 1220.19 130.09 1219.11 129.98 1217.6 128.36 C 1216.19 126.9 1215.92 124.52 1215.92 120.09
+path+ C 1215.92 115.82 1216.19 113.45 1217.6 111.99 C 1219.11 110.37 1220.19 110.26 1226.24 110.26 C 1232.51 110.26 1233.48 110.53 1234.94 111.99 C 1235.59 112.64 1235.96 113.77 1235.96 115.01 L 1235.96 116.26 L 1231.86 116.26 C 1231.86 116.26 1231.8 115.07 1231.48 114.63 C 1231.1 114.15 1230.24 113.93 1226.19 113.93 C 1221.92 113.93 1221.27 113.99 1220.84 114.53
+path+ C 1220.4 115.01 1220.24 116.09 1220.24 120.09 C 1220.24 124.14 1220.4 125.22 1220.84 125.71 C 1221.27 126.25 1221.92 126.31 1226.19 126.31 C 1230.24 126.31 1231.1 126.09 1231.48 125.6 C 1231.8 125.17 1231.75 124.58 1231.75 123.98 L 1235.96 123.98 L 1235.96 125.33 C 1235.96 126.58 1235.59 127.71 1234.94 128.36 L 1234.94 128.36 M 1250.82 119.55 L 1258.44 127.28
+path+ L 1258.44 129.92 L 1255.25 129.92 L 1247.04 121.66 L 1244.29 121.66 L 1244.29 129.92 L 1240.02 129.92 L 1240.02 110.37 L 1244.29 110.37 L 1244.29 117.5 L 1247.04 117.5 L 1254.28 110.37 L 1260.06 110.37 L 1250.82 119.55 M 1278.97 129.92 L 1277.24 126.2 L 1266.01 126.2 L 1264.33 129.92 L 1260.93 129.92 L 1260.93 127.28
+path+ L 1268.44 110.37 L 1272.38 110.37 C 1274.33 110.37 1275.19 111.07 1275.78 112.42 C 1276.22 113.34 1283.51 129.92 1283.51 129.92 L 1278.97 129.92 L 1278.97 129.92 M 1303.99 123.77 C 1304.91 124.41 1305.5 125.44 1305.5 126.47 L 1305.5 129.92 L 1301.29 129.92 L 1301.29 126.95 C 1301.29 125.87 1300.37 124.47 1298.15 124.47 L 1290.97 124.47 L 1290.97 129.92
+path+ L 1286.7 129.92 L 1286.7 110.37 L 1300.48 110.37 C 1303.88 110.37 1306.31 113.55 1306.31 117.82 C 1306.31 120.58 1305.5 122.74 1303.99 123.77 L 1303.99 123.77 M 1328.19 128.9 C 1326.89 129.92 1325.49 129.92 1324.46 129.92 L 1310.63 129.92 L 1310.63 110.37 L 1324.46 110.37 C 1325.6 110.37 1327.22 110.53 1328.19 111.39 C 1329.16 112.26 1330.41 113.23 1330.41 119.71
+path+ C 1330.41 126.2 1329.65 127.82 1328.19 128.9 L 1328.19 128.9
+path #faf8f5 uniform 1203 105 M 1330.17 80 L 1330.17 84.15 L 1323.63 84.15 L 1323.63 99.56 L 1319.36 99.56 L 1319.36 84.15 L 1312.87 84.15 L 1312.87 80
+path #faf8f5 uniform 1203 105 M 1309.47 80 L 1309.47 84.15 L 1302.94 84.15 L 1302.94 99.56 L 1298.67 99.56 L 1298.67 84.15 L 1292.18 84.15 L 1292.18 80
+path #faf8f5 uniform 1203 105 M 1273.59 99.57 C 1271.81 99.57 1270.14 98.55 1270.14 96.65 L 1270.14 82.93 C 1270.14 81.26 1271.54 80.01 1273.59 80.01 L 1288.24 80.01 L 1288.24 84.17 L 1274.4 84.17 L 1274.4 87.63 L 1286.51 87.63 L 1286.51 91.36 L 1274.4 91.36 L 1274.4 95.41 L 1288.78 95.41 L 1288.78 99.57 L 1273.59 99.57
+path+ L 1273.59 99.57
+path #faf8f5 uniform 1203 105 M 1254.77 99.57 C 1252.98 99.57 1251.31 98.55 1251.31 96.65 L 1251.31 80.01 L 1255.58 80.01 L 1255.58 95.41 L 1267.9 95.41 L 1267.9 99.57 L 1254.77 99.57 L 1254.77 99.57
+path #faf8f5 uniform 1203 105 M 1241.6 99.57 L 1238.2 99.57 C 1237.33 99.57 1236.09 98.76 1235.66 97.3 C 1235.28 95.79 1232.69 85.74 1232.69 85.74 L 1228.9 99.57 L 1225.66 99.57 C 1224.69 99.57 1223.56 98.92 1222.85 96.82 C 1222.21 94.76 1217.61 80.01 1217.61 80.01 L 1222.04 80.01 L 1226.15 93.52 L 1230.36 80.01 L 1235.12 80.01 L 1239.28 93.52
+path+ L 1243.6 80.01 L 1248.14 80.01 L 1241.6 99.57
+path #faf8f5 uniform 1203 105 M 1199.72 99.57 C 1197.89 99.57 1196.27 98.55 1196.27 96.65 L 1196.27 82.93 C 1196.27 81.26 1197.62 80.01 1199.72 80.01 L 1214.37 80.01 L 1214.37 84.17 L 1200.53 84.17 L 1200.53 87.63 L 1212.64 87.63 L 1212.64 91.36 L 1200.53 91.36 L 1200.53 95.41 L 1214.91 95.41 L 1214.91 99.57 L 1199.72 99.57
+path+ L 1199.72 99.57
+path #faf8f5 uniform 1203 105 M 1191.31 80 L 1191.31 99.56 L 1187.04 99.56 L 1187.04 91.34 L 1175.21 91.34 L 1175.21 99.56 L 1170.94 99.56 L 1170.94 80 L 1175.21 80 L 1175.21 87.62 L 1187.04 87.62 L 1187.04 80
+stretch-anchor none
+# artwork model
+stretch-anchor 1007 172
+path white uniform 1073 159 M 1101.78 179.46 L 1098.52 179.46 L 1097.64 184.00 L 1089.68 184.00 L 1090.56 179.46 L 1073 179.46 L 1074.23 173.14 L 1095.31 159.00 L 1102.5 159.00 L 1099.74 173.21 L 1103 173.21 L 1101.78 179.46 M 1084.26 174.71 L 1091.7 174.71 L 1093.35 166.20 L 1084.26 174.71
+path white uniform 1105 159 M 1122.12 184.00 L 1117.37 184.00 L 1112.36 183.97 Q 1108.31 183.97 1106.37 182.28 Q 1104.44 180.55 1105.23 176.49 Q 1105.85 173.29 1107.25 171.68 Q 1108.68 170.08 1111.08 171.28 L 1110.04 172.89 Q 1108.53 172.39 1107.85 171.41 Q 1107.16 170.42 1107.15 168.94 L 1107.47 166.67 Q 1108.3 162.42 1111.05 160.66 Q 1112.39 159.83 1114.04 159.46
+path+ Q 1115.71 159.09 1117.59 159.09 L 1122.77 159.00 L 1125.64 159.03 Q 1127.27 159.03 1129.85 159.28 Q 1132.44 159.52 1133.95 161.22 Q 1135.47 162.91 1134.79 166.39 Q 1134.56 167.56 1134.4 168.08 Q 1134.25 168.58 1133.93 169.25 Q 1133.24 171.13 1131.57 172.05 Q 1130.68 172.61 1129.36 173.01 L 1127.64 171.32 Q 1131.73 169.68 1132.74 171.35 Q 1133.78 172.98 1133.17 176.12
+path+ Q 1132.3 180.61 1129.58 182.31 Q 1126.9 184.00 1122.12 184.00 M 1120.81 168.17 L 1126.25 168.05 Q 1126.52 168.05 1126.73 166.97 Q 1126.97 165.71 1127.08 165.62 Q 1127.23 165.50 1126.74 165.50 L 1121.42 165.37 L 1115.98 165.50 Q 1115.44 165.50 1115.5 165.62 Q 1115.57 165.74 1115.4 166.64 Q 1115.16 167.87 1115.01 167.99 Q 1114.9 168.08 1115.48 168.08
+path+ L 1120.81 168.17 M 1118.67 177.78 L 1119.37 177.78 L 1120 177.78 Q 1122.12 177.78 1123.62 177.66 Q 1125.14 177.50 1125.07 177.38 Q 1125 177.26 1125.22 176.12 Q 1125.49 174.76 1125.52 174.58 Q 1125.59 174.39 1124.14 174.39 L 1119.62 174.30 L 1114.31 174.42 Q 1113.61 174.42 1113.53 174.70 Q 1113.48 174.95 1113.19 176.43 Q 1113.04 177.20 1113.08 177.44
+path+ Q 1113.13 177.69 1114.28 177.69 L 1118.67 177.78
+path white uniform 1137 160 M 1160.16 166.50 Q 1160.03 166.38 1158.69 166.18 Q 1157.95 166.12 1156.93 166.06 Q 1155.94 166.00 1154.62 166.00 L 1153.74 166.00 Q 1153.15 166.00 1151.72 166.09 Q 1150.29 166.18 1149.54 166.18 Q 1147.85 166.33 1147.6 166.50 Q 1147.35 166.65 1147.31 166.83 Q 1147.31 167.00 1147.18 167.66 Q 1146.76 168.39 1146.8 168.48
+path+ Q 1147.09 168.81 1148.28 168.81 L 1150.55 168.87 L 1155.45 168.84 L 1157.76 168.87 Q 1158.7 168.87 1159.23 168.90 Q 1159.79 168.93 1161.04 169.10 Q 1163.9 169.34 1165.61 171.02 Q 1167.32 172.71 1166.63 176.29 Q 1166.19 178.53 1164.92 180.25 Q 1163.68 181.93 1161.05 182.88 Q 1159.17 183.56 1156.77 183.79 Q 1154.41 184.00 1151.84 184.00 L 1150.18 184.00
+path+ Q 1149.34 184.00 1148.43 183.97 Q 1147.55 183.97 1146.62 183.94 Q 1145.81 183.94 1145 183.88 Q 1144.23 183.82 1141.75 183.53 Q 1139.3 183.23 1137.93 181.40 Q 1136.6 179.57 1137.18 176.58 L 1145.36 176.58 L 1145.32 176.76 Q 1145.22 177.26 1145.07 177.38 Q 1144.93 177.50 1144.91 177.56 Q 1145.45 177.70 1146.05 177.82 Q 1146.66 177.94 1147.44 177.94 L 1151.5 178.03
+path+ Q 1154.51 178.03 1156.24 177.82 Q 1158.01 177.59 1158.08 177.38 Q 1158.19 177.14 1158.36 176.29 Q 1158.55 175.28 1158.55 175.13 Q 1158.55 174.96 1156.8 174.96 L 1151.98 174.90 L 1146.43 174.75 Q 1142.7 174.75 1140.39 173.24 Q 1138.09 171.70 1138.79 168.13 Q 1139.26 165.67 1140.66 163.81 Q 1142.09 161.95 1144.99 161.03 Q 1146.15 160.71 1147.43 160.44
+path+ Q 1148.73 160.18 1149.92 160.18 Q 1152.18 160.00 1155.06 160.00 Q 1156.04 160.00 1156.94 160.00 Q 1157.85 160.00 1158.47 160.06 Q 1159.5 160.06 1161.77 160.33 Q 1163.4 160.33 1164.64 160.89 Q 1165.91 161.42 1166.82 162.42 Q 1168.44 164.23 1167.84 167.33 L 1159.66 167.33 Q 1159.78 166.71 1160.02 166.59 Q 1160.29 166.47 1160.16 166.50
+stretch-anchor none
+# artwork description
+stretch-anchor 1946 172
+path white uniform 1706 159 M 1724.78 162.9 Q 1724.35 162.65 1723.05 162.37 Q 1722.39 162.26 1721.52 162.19 Q 1720.67 162.12 1719.54 162.12 L 1718.83 162.12 Q 1718.28 162.12 1717.12 162.22 Q 1715.96 162.33 1715.33 162.33 Q 1713.55 162.55 1712.75 163.01 Q 1711.96 163.44 1711.58 164.23 Q 1711.22 165.02 1710.99 166.2 Q 1710.6 168.17 1711.18 168.92
+path+ Q 1711.84 169.67 1713.35 169.67 L 1715.18 169.74 L 1719.15 169.71 L 1720.99 169.74 Q 1721.69 169.74 1722.04 169.78 Q 1722.41 169.82 1723.38 170.03 Q 1725.03 170.25 1725.81 171.75 Q 1726.61 173.22 1725.93 176.66 Q 1725.49 178.91 1724.69 180.42 Q 1723.91 181.92 1722.46 182.75 Q 1721.24 183.43 1719.5 183.68 Q 1717.78 183.93 1715.82 183.93 L 1714.48 183.93
+path+ Q 1713.82 183.93 1713.12 183.89 Q 1712.42 183.89 1711.64 183.86 Q 1711.06 183.86 1710.49 183.79 Q 1709.93 183.71 1708.37 183.43 Q 1706.84 183.14 1706.24 181.53 Q 1705.65 179.92 1706.49 175.69 L 1709.04 175.69 L 1708.88 176.48 Q 1708.54 178.23 1708.58 179.02 Q 1708.63 179.81 1709.43 180.2 Q 1709.95 180.42 1710.54 180.6 Q 1711.14 180.74 1711.93 180.74 L 1715.19 180.85
+path+ Q 1717.76 180.85 1719.59 180.53 Q 1721.42 180.2 1722.16 179.42 Q 1722.92 178.63 1723.31 176.66 Q 1723.78 174.26 1723.13 173.61 Q 1722.5 172.97 1720.58 172.97 L 1716.73 172.9 L 1712.25 172.72 Q 1709.85 172.72 1708.71 171.36 Q 1707.59 170 1708.22 166.77 Q 1708.72 164.27 1709.62 162.62 Q 1710.54 160.93 1712.1 160.15 Q 1712.91 159.75 1713.8 159.5
+path+ Q 1714.69 159.21 1715.52 159.21 Q 1717.35 159 1719.57 159 Q 1720.36 159 1721.04 159 Q 1721.72 159 1722.21 159.07 Q 1723.04 159.07 1724.85 159.39 Q 1725.8 159.39 1726.42 159.86 Q 1727.06 160.33 1727.47 161.29 Q 1728.22 162.87 1727.52 166.45 L 1724.97 166.45 Q 1725.34 164.59 1725.24 163.94 Q 1725.14 163.26 1724.78 162.9
+path white uniform 1706 159 M 1742.78 183.86 L 1738.42 183.96 L 1736.55 184 L 1732.84 183.75 Q 1728.25 183.07 1729.52 176.62 L 1730.32 172.07 L 1731.14 168.03 Q 1731.27 167.38 1731.54 166.52 Q 1731.82 165.63 1732.26 164.3 Q 1733.07 161.83 1734.69 160.54 Q 1736.31 159.25 1738.6 159.25 L 1740.53 159.07 L 1742.66 159.04 L 1743.26 159.04 L 1745.69 159
+path+ L 1748.04 159.11 Q 1748.9 159.11 1750.37 159.61 Q 1751.87 160.07 1752.11 162.04 Q 1752.36 163.98 1751.67 167.45 L 1749.15 167.45 L 1749.25 166.95 Q 1749.55 165.41 1749.62 164.44 Q 1749.69 163.44 1749.33 163.08 Q 1749 162.69 1747.68 162.37 Q 1746.99 162.26 1746.07 162.19 Q 1745.18 162.12 1743.92 162.12 L 1741.15 162.22 L 1738.35 162.33
+path+ Q 1737.36 162.33 1736.65 162.62 Q 1735.94 162.9 1735.54 163.37 Q 1734.87 164.09 1734.45 165.59 Q 1734.05 167.09 1733.81 168.06 Q 1733.58 168.99 1733.41 169.85 L 1732.75 173.08 Q 1731.87 177.52 1732.13 179.16 Q 1732.41 180.78 1735.04 180.78 L 1738.96 180.85 L 1742.74 180.78 Q 1744.96 180.78 1745.93 180.06 Q 1746.9 179.34 1747.47 176.48 L 1747.72 175.22
+path+ L 1750.34 175.22 Q 1749.34 180.31 1747.92 182.1 Q 1746.52 183.86 1742.78 183.86
+path white uniform 1706 159 M 1755.25 183.71 L 1752.7 183.71 L 1757.53 159.25 L 1760.08 159.25 L 1755.25 183.71
+path white uniform 1706 159 M 1779.4 169.57 L 1778.81 172.54 L 1764.7 172.54 L 1763.08 180.74 L 1777.9 180.74 L 1777.31 183.71 L 1759.95 183.71 L 1764.77 159.25 L 1781.96 159.25 L 1781.37 162.26 L 1766.73 162.26 L 1765.29 169.57 L 1779.4 169.57
+path white uniform 1706 159 M 1781.35 183.71 L 1786.18 159.25 L 1789.94 159.25 L 1800.92 180.45 L 1805.1 159.25 L 1807.65 159.25 L 1802.83 183.71 L 1799.12 183.71 L 1788.1 162.4 L 1783.9 183.71 L 1781.35 183.71
+path white uniform 1706 159 M 1813.48 183.71 L 1817.71 162.26 L 1809.23 162.26 L 1809.82 159.25 L 1829.38 159.25 L 1828.79 162.26 L 1820.26 162.26 L 1816.03 183.71 L 1813.48 183.71
+path white uniform 1706 159 M 1829.3 183.71 L 1826.75 183.71 L 1831.58 159.25 L 1834.13 159.25 L 1829.3 183.71
+path white uniform 1706 159 M 1852.64 169.67 L 1852.05 172.65 L 1838.73 172.65 L 1836.54 183.71 L 1833.99 183.71 L 1838.82 159.25 L 1855.4 159.25 L 1854.81 162.26 L 1840.78 162.26 L 1839.31 169.67 L 1852.64 169.67
+path white uniform 1706 159 M 1856.66 183.71 L 1854.11 183.71 L 1858.93 159.25 L 1861.48 159.25 L 1856.66 183.71
+path white uniform 1706 159 M 1875.61 183.86 L 1871.25 183.96 L 1869.37 184 L 1865.66 183.75 Q 1861.08 183.07 1862.35 176.62 L 1863.14 172.07 L 1863.97 168.03 Q 1864.09 167.38 1864.37 166.52 Q 1864.64 165.63 1865.08 164.3 Q 1865.9 161.83 1867.51 160.54 Q 1869.13 159.25 1871.43 159.25 L 1873.36 159.07 L 1875.48 159.04 L 1876.09 159.04 L 1878.52 159
+path+ L 1880.87 159.11 Q 1881.73 159.11 1883.19 159.61 Q 1884.69 160.07 1884.93 162.04 Q 1885.18 163.98 1884.5 167.45 L 1881.97 167.45 L 1882.07 166.95 Q 1882.38 165.41 1882.44 164.44 Q 1882.51 163.44 1882.15 163.08 Q 1881.83 162.69 1880.5 162.37 Q 1879.82 162.26 1878.9 162.19 Q 1878 162.12 1876.74 162.12 L 1873.97 162.22 L 1871.17 162.33
+path+ Q 1870.19 162.33 1869.48 162.62 Q 1868.76 162.9 1868.37 163.37 Q 1867.7 164.09 1867.27 165.59 Q 1866.88 167.09 1866.64 168.06 Q 1866.4 168.99 1866.23 169.85 L 1865.57 173.08 Q 1864.69 177.52 1864.95 179.16 Q 1865.24 180.78 1867.86 180.78 L 1871.78 180.85 L 1875.56 180.78 Q 1877.78 180.78 1878.75 180.06 Q 1879.73 179.34 1880.29 176.48 L 1880.54 175.22
+path+ L 1883.17 175.22 Q 1882.16 180.31 1880.75 182.1 Q 1879.34 183.86 1875.61 183.86
+stretch-anchor none
+compact-group none
+display 132 167 786 384 lcd #141410
+matrix 131 64
+annunciator 1 145 121 50 38 25 ""
+annunciator 2 288 121 50 37 25 ""
+annunciator 3 444 120 44 38 25 ""
+annunciator 4 584 120 56 38 25 ""
+annunciator 5 739 121 39 36 25 ""
+annunciator 6 860 120 50 40 25 ""
+key 11 85 665 118 80 cover 82 655 124 117 travel -5
+rect 86 667 116 79 radius 17 gradient #262220 #635c58
+rect 88 668 112 75 radius 16 fill #0d0b0a
+when key 11 0 rect 94 674 100 63 radius 14 gradient #434343 #111111
+when key 11 0 rect 97 678 94 54 radius 11 gradient #272727 #191919
+when key 11 0 rect 98 678 92 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 11 0 rect 97 682 13 45 radius 6 gradient #02020270 #02020200 horizontal
+when key 11 0 rect 178 682 11 44 radius 5 gradient #99999900 #99999942 horizontal
+when key 11 0 rect 105 685 78 38 radius 8 fill white
+when key 11 1 rect 94 674 100 63 radius 14 gradient #434343 #111111
+when key 11 1 rect 97 678 94 54 radius 11 gradient #272727 #191919
+when key 11 1 rect 98 678 92 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 11 1 rect 97 682 13 45 radius 6 gradient #02020270 #02020200 horizontal
+when key 11 1 rect 178 682 11 44 radius 5 gradient #99999900 #99999942 horizontal
+when key 11 1 rect 105 685 78 38 radius 8 fill white
+text 217.5 727.5 21 white center medium yscale 1.35 "A"
+key 12 237 665 118 80 cover 234 655 124 117 travel -5
+rect 238 667 116 79 radius 17 gradient #262220 #635c58
+rect 240 668 112 75 radius 16 fill #0d0b0a
+when key 12 0 rect 246 674 100 63 radius 14 gradient #434343 #111111
+when key 12 0 rect 249 678 94 54 radius 11 gradient #272727 #191919
+when key 12 0 rect 250 678 92 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 12 0 rect 249 682 13 45 radius 6 gradient #02020270 #02020200 horizontal
+when key 12 0 rect 330 682 11 44 radius 5 gradient #99999900 #99999942 horizontal
+when key 12 0 rect 257 685 78 38 radius 8 fill white
+when key 12 1 rect 246 674 100 63 radius 14 gradient #434343 #111111
+when key 12 1 rect 249 678 94 54 radius 11 gradient #272727 #191919
+when key 12 1 rect 250 678 92 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 12 1 rect 249 682 13 45 radius 6 gradient #02020270 #02020200 horizontal
+when key 12 1 rect 330 682 11 44 radius 5 gradient #99999900 #99999942 horizontal
+when key 12 1 rect 257 685 78 38 radius 8 fill white
+text 370 727.5 21 white center medium yscale 1.35 "B"
+key 13 390 665 118 80 cover 387 655 124 117 travel -5
+rect 391 667 116 79 radius 17 gradient #262220 #635c58
+rect 393 668 112 75 radius 16 fill #0d0b0a
+when key 13 0 rect 399 674 100 63 radius 14 gradient #434343 #111111
+when key 13 0 rect 402 678 94 54 radius 11 gradient #272727 #191919
+when key 13 0 rect 403 678 92 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 13 0 rect 402 682 13 45 radius 6 gradient #02020270 #02020200 horizontal
+when key 13 0 rect 483 682 11 44 radius 5 gradient #99999900 #99999942 horizontal
+when key 13 0 rect 410 685 78 38 radius 8 fill white
+when key 13 1 rect 399 674 100 63 radius 14 gradient #434343 #111111
+when key 13 1 rect 402 678 94 54 radius 11 gradient #272727 #191919
+when key 13 1 rect 403 678 92 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 13 1 rect 402 682 13 45 radius 6 gradient #02020270 #02020200 horizontal
+when key 13 1 rect 483 682 11 44 radius 5 gradient #99999900 #99999942 horizontal
+when key 13 1 rect 410 685 78 38 radius 8 fill white
+text 520.5 727 21 white center medium yscale 1.35 "C"
+key 14 543 665 118 80 cover 540 655 124 117 travel -5
+rect 544 667 116 79 radius 17 gradient #262220 #635c58
+rect 546 668 112 75 radius 16 fill #0d0b0a
+when key 14 0 rect 552 674 100 63 radius 14 gradient #434343 #111111
+when key 14 0 rect 555 678 94 54 radius 11 gradient #272727 #191919
+when key 14 0 rect 556 678 92 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 14 0 rect 555 682 13 45 radius 6 gradient #02020270 #02020200 horizontal
+when key 14 0 rect 636 682 11 44 radius 5 gradient #99999900 #99999942 horizontal
+when key 14 0 rect 563 685 78 38 radius 8 fill white
+when key 14 1 rect 552 674 100 63 radius 14 gradient #434343 #111111
+when key 14 1 rect 555 678 94 54 radius 11 gradient #272727 #191919
+when key 14 1 rect 556 678 92 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 14 1 rect 555 682 13 45 radius 6 gradient #02020270 #02020200 horizontal
+when key 14 1 rect 636 682 11 44 radius 5 gradient #99999900 #99999942 horizontal
+when key 14 1 rect 563 685 78 38 radius 8 fill white
+text 673.5 727.5 21 white center medium yscale 1.35 "D"
+key 15 695 665 118 80 cover 692 655 124 117 travel -5
+rect 696 667 116 79 radius 17 gradient #262220 #635c58
+rect 698 668 112 75 radius 16 fill #0d0b0a
+when key 15 0 rect 704 674 100 63 radius 14 gradient #434343 #111111
+when key 15 0 rect 707 678 94 54 radius 11 gradient #272727 #191919
+when key 15 0 rect 708 678 92 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 15 0 rect 707 682 13 45 radius 6 gradient #02020270 #02020200 horizontal
+when key 15 0 rect 788 682 11 44 radius 5 gradient #99999900 #99999942 horizontal
+when key 15 0 rect 715 685 78 38 radius 8 fill white
+when key 15 1 rect 704 674 100 63 radius 14 gradient #434343 #111111
+when key 15 1 rect 707 678 94 54 radius 11 gradient #272727 #191919
+when key 15 1 rect 708 678 92 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 15 1 rect 707 682 13 45 radius 6 gradient #02020270 #02020200 horizontal
+when key 15 1 rect 788 682 11 44 radius 5 gradient #99999900 #99999942 horizontal
+when key 15 1 rect 715 685 78 38 radius 8 fill white
+text 825.5 727 21 white center medium yscale 1.35 "E"
+key 16 845 665 118 80 cover 842 655 124 117 travel -5
+rect 846 667 116 79 radius 17 gradient #262220 #635c58
+rect 848 668 112 75 radius 16 fill #0d0b0a
+when key 16 0 rect 854 674 100 63 radius 14 gradient #434343 #111111
+when key 16 0 rect 857 678 94 54 radius 11 gradient #272727 #191919
+when key 16 0 rect 858 678 92 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 16 0 rect 857 682 13 45 radius 6 gradient #02020270 #02020200 horizontal
+when key 16 0 rect 938 682 11 44 radius 5 gradient #99999900 #99999942 horizontal
+when key 16 0 rect 865 685 78 38 radius 8 fill white
+when key 16 1 rect 854 674 100 63 radius 14 gradient #434343 #111111
+when key 16 1 rect 857 678 94 54 radius 11 gradient #272727 #191919
+when key 16 1 rect 858 678 92 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 16 1 rect 857 682 13 45 radius 6 gradient #02020270 #02020200 horizontal
+when key 16 1 rect 938 682 11 44 radius 5 gradient #99999900 #99999942 horizontal
+when key 16 1 rect 865 685 78 38 radius 8 fill white
+text 977.5 727.5 21 white center medium yscale 1.35 "F"
+key 21 85 818 118 92 cover 82 790 124 147 travel -5
+rect 86 820 116 91 radius 17 gradient #262220 #635c58
+rect 88 821 112 87 radius 16 fill #0d0b0a
+when key 21 0 rect 94 827 100 75 radius 14 gradient #434343 #111111
+when key 21 0 rect 97 831 94 66 radius 11 gradient #272727 #191919
+when key 21 0 rect 98 831 92 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 21 0 rect 97 835 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 21 0 rect 178 835 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 144 864
+when key 21 0 text 105.665 863 35.381 white left bold yscale 1.08558 uniform 144 863 "MTH"
+stretch-anchor none
+when key 21 1 rect 94 827 100 75 radius 14 gradient #434343 #111111
+when key 21 1 rect 97 831 94 66 radius 11 gradient #272727 #191919
+when key 21 1 rect 98 831 92 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 21 1 rect 97 835 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 21 1 rect 178 835 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 144 864
+when key 21 1 text 105.665 863 35.381 white left bold yscale 1.08558 uniform 144 863 "MTH"
+stretch-anchor none
+text 217 891.5 21 white center medium yscale 1.35 "G"
+# artwork legend
+stretch-anchor 144 797
+rect 82 783 124 28 radius 4 fill #383536
+text 143.119 797 24.143 orange center medium yscale 1.13636 "PRINT"
+stretch-anchor none
+key 22 237 818 118 92 cover 234 790 124 147 travel -5
+rect 238 820 116 91 radius 17 gradient #262220 #635c58
+rect 240 821 112 87 radius 16 fill #0d0b0a
+when key 22 0 rect 246 827 100 75 radius 14 gradient #434343 #111111
+when key 22 0 rect 249 831 94 66 radius 11 gradient #272727 #191919
+when key 22 0 rect 250 831 92 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 22 0 rect 249 835 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 22 0 rect 330 835 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 296 864
+when key 22 0 text 261.597 862.5 31.621 white left bold yscale 1.21796 uniform 296 862.5 "PRG"
+stretch-anchor none
+when key 22 1 rect 246 827 100 75 radius 14 gradient #434343 #111111
+when key 22 1 rect 249 831 94 66 radius 11 gradient #272727 #191919
+when key 22 1 rect 250 831 92 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 22 1 rect 249 835 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 22 1 rect 330 835 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 296 864
+when key 22 1 text 261.597 862.5 31.621 white left bold yscale 1.21796 uniform 296 862.5 "PRG"
+stretch-anchor none
+text 368 892 21 white center medium yscale 1.35 "H"
+# artwork legend
+stretch-anchor 296 796.5
+rect 234 782.5 124 28 radius 4 fill #383536
+text 295.227 796.473 24.143 orange center medium yscale 1.13636 "I/O"
+stretch-anchor none
+key 23 390 818 118 92 cover 387 790 124 147 travel -5
+rect 391 820 116 91 radius 17 gradient #262220 #635c58
+rect 393 821 112 87 radius 16 fill #0d0b0a
+when key 23 0 rect 399 827 100 75 radius 14 gradient #434343 #111111
+when key 23 0 rect 402 831 94 66 radius 11 gradient #272727 #191919
+when key 23 0 rect 403 831 92 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 23 0 rect 402 835 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 23 0 rect 483 835 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 449 864
+when key 23 0 text 413.46 863 34.997 white left bold yscale 1.13839 uniform 449 863 "CST"
+stretch-anchor none
+when key 23 1 rect 399 827 100 75 radius 14 gradient #434343 #111111
+when key 23 1 rect 402 831 94 66 radius 11 gradient #272727 #191919
+when key 23 1 rect 403 831 92 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 23 1 rect 402 835 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 23 1 rect 483 835 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 449 864
+when key 23 1 text 413.46 863 34.997 white left bold yscale 1.13839 uniform 449 863 "CST"
+stretch-anchor none
+text 520 892 21 white center medium yscale 1.35 "I"
+# artwork legend
+stretch-anchor 449 796.5
+rect 387 782.5 124 28 radius 4 fill #383536
+text 448.65 796.5 24.143 orange center medium yscale 1.13636 "MODES"
+stretch-anchor none
+key 24 543 818 118 92 cover 540 790 124 147 travel -5
+rect 544 820 116 91 radius 17 gradient #262220 #635c58
+rect 546 821 112 87 radius 16 fill #0d0b0a
+when key 24 0 rect 552 827 100 75 radius 14 gradient #434343 #111111
+when key 24 0 rect 555 831 94 66 radius 11 gradient #272727 #191919
+when key 24 0 rect 556 831 92 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 24 0 rect 555 835 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 24 0 rect 636 835 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 602 864
+when key 24 0 text 568.224 861.5 32.321 white left bold yscale 1.23079 uniform 602 861.5 "VAR"
+stretch-anchor none
+when key 24 1 rect 552 827 100 75 radius 14 gradient #434343 #111111
+when key 24 1 rect 555 831 94 66 radius 11 gradient #272727 #191919
+when key 24 1 rect 556 831 92 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 24 1 rect 555 835 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 24 1 rect 636 835 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 602 864
+when key 24 1 text 568.224 861.5 32.321 white left bold yscale 1.23079 uniform 602 861.5 "VAR"
+stretch-anchor none
+text 671.5 891.5 21 white center medium yscale 1.35 "J"
+# artwork legend
+stretch-anchor 602 796.5
+rect 540 782.5 124 28 radius 4 fill #383536
+text 601.034 796.5 24.143 orange center medium yscale 1.13636 "MEMORY"
+stretch-anchor none
+key 25 695 818 118 92 cover 692 790 124 147 travel -5
+rect 696 820 116 91 radius 17 gradient #262220 #635c58
+rect 698 821 112 87 radius 16 fill #0d0b0a
+when key 25 0 rect 704 827 100 75 radius 14 gradient #434343 #111111
+when key 25 0 rect 707 831 94 66 radius 11 gradient #272727 #191919
+when key 25 0 rect 708 831 92 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 25 0 rect 707 835 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 25 0 rect 788 835 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 754 864
+when key 25 0 text 736 860.737 50.000 white left medium yscale 1.16667 uniform 754 861 "▲"
+stretch-anchor none
+when key 25 1 rect 704 827 100 75 radius 14 gradient #434343 #111111
+when key 25 1 rect 707 831 94 66 radius 11 gradient #272727 #191919
+when key 25 1 rect 708 831 92 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 25 1 rect 707 835 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 25 1 rect 788 835 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 754 864
+when key 25 1 text 736 860.737 50.000 white left medium yscale 1.16667 uniform 754 861 "▲"
+stretch-anchor none
+text 824.5 892 21 white center medium yscale 1.35 "K"
+# artwork legend
+stretch-anchor 754 797
+rect 692 783 124 28 radius 4 fill #383536
+text 752.974 797 24.143 orange center medium yscale 1.13636 "LIBRARY"
+stretch-anchor none
+key 26 845 818 118 92 cover 842 790 124 147 travel -5
+rect 846 820 116 91 radius 17 gradient #262220 #635c58
+rect 848 821 112 87 radius 16 fill #0d0b0a
+when key 26 0 rect 854 827 100 75 radius 14 gradient #434343 #111111
+when key 26 0 rect 857 831 94 66 radius 11 gradient #272727 #191919
+when key 26 0 rect 858 831 92 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 26 0 rect 857 835 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 26 0 rect 938 835 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 904 864
+when key 26 0 text 902.5 862 34.914 white center bold yscale 1.17867 uniform 902.5 862 "NXT"
+stretch-anchor none
+when key 26 1 rect 854 827 100 75 radius 14 gradient #434343 #111111
+when key 26 1 rect 857 831 94 66 radius 11 gradient #272727 #191919
+when key 26 1 rect 858 831 92 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 26 1 rect 857 835 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 26 1 rect 938 835 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 904 864
+when key 26 1 text 902.5 862 34.914 white center bold yscale 1.17867 uniform 902.5 862 "NXT"
+stretch-anchor none
+text 977 892 21 white center medium yscale 1.35 "L"
+# artwork legend
+stretch-anchor 904 797
+text 903.107 797 24.143 orange center medium yscale 1.13636 "PREV"
+stretch-anchor none
+key 31 85 968 118 92 cover 82 940 124 147 travel -5
+rect 86 970 116 91 radius 17 gradient #262220 #635c58
+rect 88 971 112 87 radius 16 fill #0d0b0a
+when key 31 0 rect 94 977 100 75 radius 14 gradient #434343 #111111
+when key 31 0 rect 97 981 94 66 radius 11 gradient #272727 #191919
+when key 31 0 rect 98 981 92 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 31 0 rect 97 985 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 31 0 rect 178 985 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 144 1014
+when key 31 0 path white uniform 144 1009.5 M 147 1008.77 L 145.57 1019 L 142.48 1019 L 141 1008.77 L 141 1000 L 147 1000
+stretch-anchor none
+when key 31 1 rect 94 977 100 75 radius 14 gradient #434343 #111111
+when key 31 1 rect 97 981 94 66 radius 11 gradient #272727 #191919
+when key 31 1 rect 98 981 92 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 31 1 rect 97 985 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 31 1 rect 178 985 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 144 1014
+when key 31 1 path white uniform 144 1009.5 M 147 1008.77 L 145.57 1019 L 142.48 1019 L 141 1008.77 L 141 1000 L 147 1000
+stretch-anchor none
+text 216 1042 21 white center medium yscale 1.35 "M"
+# artwork legend
+stretch-anchor 102.125 948.5
+text 101.703 948.253 24.143 orange center medium yscale 1.13636 "UP"
+stretch-anchor none
+# artwork legend
+stretch-anchor 165.625 947.5
+text 165.275 947.5 24.143 blue center medium yscale 1.13636 "HOME"
+stretch-anchor none
+key 32 237 968 118 92 cover 234 940 124 147 travel -5
+rect 238 970 116 91 radius 17 gradient #262220 #635c58
+rect 240 971 112 87 radius 16 fill #0d0b0a
+when key 32 0 rect 246 977 100 75 radius 14 gradient #434343 #111111
+when key 32 0 rect 249 981 94 66 radius 11 gradient #272727 #191919
+when key 32 0 rect 250 981 92 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 32 0 rect 249 985 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 32 0 rect 330 985 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 296 1014
+when key 32 0 text 262.97 1014 32.193 white left bold yscale 1.23755 uniform 296 1014 "STO"
+stretch-anchor none
+when key 32 1 rect 246 977 100 75 radius 14 gradient #434343 #111111
+when key 32 1 rect 249 981 94 66 radius 11 gradient #272727 #191919
+when key 32 1 rect 250 981 92 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 32 1 rect 249 985 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 32 1 rect 330 985 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 296 1014
+when key 32 1 text 262.97 1014 32.193 white left bold yscale 1.23755 uniform 296 1014 "STO"
+stretch-anchor none
+text 368 1042 21 white center medium yscale 1.35 "N"
+# artwork legend
+stretch-anchor 263.75 948
+text 263.062 948 24.143 orange center medium yscale 1.13636 "DEF"
+stretch-anchor none
+# artwork legend
+stretch-anchor 328.25 948
+text 327.393 948 24.143 blue center medium yscale 1.13636 "RCL"
+stretch-anchor none
+key 33 390 968 118 92 cover 387 940 124 147 travel -5
+rect 391 970 116 91 radius 17 gradient #262220 #635c58
+rect 393 971 112 87 radius 16 fill #0d0b0a
+when key 33 0 rect 399 977 100 75 radius 14 gradient #434343 #111111
+when key 33 0 rect 402 981 94 66 radius 11 gradient #272727 #191919
+when key 33 0 rect 403 981 92 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 33 0 rect 402 985 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 33 0 rect 483 985 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 449 1014
+when key 33 0 text 409.182 1013.5 29.343 white left bold yscale 1.35572 uniform 449 1013.5 "EVAL"
+stretch-anchor none
+when key 33 1 rect 399 977 100 75 radius 14 gradient #434343 #111111
+when key 33 1 rect 402 981 94 66 radius 11 gradient #272727 #191919
+when key 33 1 rect 403 981 92 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 33 1 rect 402 985 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 33 1 rect 483 985 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 449 1014
+when key 33 1 text 409.182 1013.5 29.343 white left bold yscale 1.35572 uniform 449 1013.5 "EVAL"
+stretch-anchor none
+text 520 1041.5 21 white center medium yscale 1.35 "O"
+# artwork legend
+stretch-anchor 406 947.5
+text 381.998 949.526 42.889 orange left medium yscale 0.81810 uniform 394.5 950 "→"
+text 409.117 947.028 23.224 orange left medium yscale 1.12888 uniform 418.5 947.5 "Q"
+stretch-anchor none
+# artwork legend
+stretch-anchor 475.5 948.5
+text 434.840 948.987 45.147 blue left medium yscale 0.84196 uniform 448 949.5 "→"
+text 460.249 948.247 23.035 blue left medium yscale 1.22041 uniform 487.5 948.5 "NUM"
+stretch-anchor none
+key 34 543 968 118 92 cover 540 940 124 147 travel -5
+rect 544 970 116 91 radius 17 gradient #262220 #635c58
+rect 546 971 112 87 radius 16 fill #0d0b0a
+when key 34 0 rect 552 977 100 75 radius 14 gradient #434343 #111111
+when key 34 0 rect 555 981 94 66 radius 11 gradient #272727 #191919
+when key 34 0 rect 556 981 92 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 34 0 rect 555 985 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 34 0 rect 636 985 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 602 1014
+when key 34 0 text 581.5 1014.269 56.944 white left medium yscale 0.90244 uniform 602 1014.5 "◀"
+stretch-anchor none
+when key 34 1 rect 552 977 100 75 radius 14 gradient #434343 #111111
+when key 34 1 rect 555 981 94 66 radius 11 gradient #272727 #191919
+when key 34 1 rect 556 981 92 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 34 1 rect 555 985 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 34 1 rect 636 985 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 602 1014
+when key 34 1 text 581.5 1014.269 56.944 white left medium yscale 0.90244 uniform 602 1014.5 "◀"
+stretch-anchor none
+text 672 1042.5 21 white center medium yscale 1.35 "P"
+# artwork legend
+stretch-anchor 602 948.5
+text 602.41 948.5 24.143 orange center medium yscale 1.13636 "GRAPH"
+stretch-anchor none
+key 35 695 968 118 92 cover 692 940 124 147 travel -5
+rect 696 970 116 91 radius 17 gradient #262220 #635c58
+rect 698 971 112 87 radius 16 fill #0d0b0a
+when key 35 0 rect 704 977 100 75 radius 14 gradient #434343 #111111
+when key 35 0 rect 707 981 94 66 radius 11 gradient #272727 #191919
+when key 35 0 rect 708 981 92 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 35 0 rect 707 985 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 35 0 rect 788 985 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 754 1014
+when key 35 0 text 736 1014.737 50.000 white left medium yscale 1.16667 uniform 754 1015 "▼"
+stretch-anchor none
+when key 35 1 rect 704 977 100 75 radius 14 gradient #434343 #111111
+when key 35 1 rect 707 981 94 66 radius 11 gradient #272727 #191919
+when key 35 1 rect 708 981 92 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 35 1 rect 707 985 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 35 1 rect 788 985 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 754 1014
+when key 35 1 text 736 1014.737 50.000 white left medium yscale 1.16667 uniform 754 1015 "▼"
+stretch-anchor none
+text 823.5 1042 21 white center medium yscale 1.35 "Q"
+# artwork legend
+stretch-anchor 754 948
+text 752.998 948 24.143 orange center medium yscale 1.13636 "REVIEW"
+stretch-anchor none
+key 36 845 968 118 92 cover 842 940 124 147 travel -5
+rect 846 970 116 91 radius 17 gradient #262220 #635c58
+rect 848 971 112 87 radius 16 fill #0d0b0a
+when key 36 0 rect 854 977 100 75 radius 14 gradient #434343 #111111
+when key 36 0 rect 857 981 94 66 radius 11 gradient #272727 #191919
+when key 36 0 rect 858 981 92 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 36 0 rect 857 985 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 36 0 rect 938 985 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 904 1014
+when key 36 0 text 889.000 1013.763 56.944 white left medium yscale 0.92683 uniform 909.5 1014 "▶"
+stretch-anchor none
+when key 36 1 rect 854 977 100 75 radius 14 gradient #434343 #111111
+when key 36 1 rect 857 981 94 66 radius 11 gradient #272727 #191919
+when key 36 1 rect 858 981 92 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 36 1 rect 857 985 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 36 1 rect 938 985 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 904 1014
+when key 36 1 text 889.000 1013.763 56.944 white left medium yscale 0.92683 uniform 909.5 1014 "▶"
+stretch-anchor none
+text 975 1042 21 white center medium yscale 1.35 "R"
+# artwork legend
+stretch-anchor 904 948
+text 904.024 948 24.143 orange center medium yscale 1.13636 "SWAP"
+stretch-anchor none
+key 41 85 1119 118 92 cover 82 1091 124 147 travel -5
+rect 86 1121 116 91 radius 17 gradient #262220 #635c58
+rect 88 1122 112 87 radius 16 fill #0d0b0a
+when key 41 0 rect 94 1128 100 75 radius 14 gradient #434343 #111111
+when key 41 0 rect 97 1132 94 66 radius 11 gradient #272727 #191919
+when key 41 0 rect 98 1132 92 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 41 0 rect 97 1136 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 41 0 rect 178 1136 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 144 1165
+when key 41 0 text 115.382 1165 34.943 white left bold yscale 1.14017 uniform 144 1165 "SIN"
+stretch-anchor none
+when key 41 1 rect 94 1128 100 75 radius 14 gradient #434343 #111111
+when key 41 1 rect 97 1132 94 66 radius 11 gradient #272727 #191919
+when key 41 1 rect 98 1132 92 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 41 1 rect 97 1136 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 41 1 rect 178 1136 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 144 1165
+when key 41 1 text 115.382 1165 34.943 white left bold yscale 1.14017 uniform 144 1165 "SIN"
+stretch-anchor none
+text 216 1193.5 21 white center medium yscale 1.35 "S"
+# artwork legend
+stretch-anchor 123.5 1100
+text 124.285 1100 24.143 orange center medium yscale 1.13636 "ASIN"
+stretch-anchor none
+# artwork legend
+stretch-anchor 186.5 1098.5
+text 179.629 1098.5 26.531 blue left medium yscale 1.15129 uniform 186.5 1098.5 "∂"
+stretch-anchor none
+key 42 237 1119 118 92 cover 234 1091 124 147 travel -5
+rect 238 1121 116 91 radius 17 gradient #262220 #635c58
+rect 240 1122 112 87 radius 16 fill #0d0b0a
+when key 42 0 rect 246 1128 100 75 radius 14 gradient #434343 #111111
+when key 42 0 rect 249 1132 94 66 radius 11 gradient #272727 #191919
+when key 42 0 rect 250 1132 92 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 42 0 rect 249 1136 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 42 0 rect 330 1136 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 296 1165
+when key 42 0 text 259.526 1165 33.509 white left bold yscale 1.18896 uniform 296 1165 "COS"
+stretch-anchor none
+when key 42 1 rect 246 1128 100 75 radius 14 gradient #434343 #111111
+when key 42 1 rect 249 1132 94 66 radius 11 gradient #272727 #191919
+when key 42 1 rect 250 1132 92 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 42 1 rect 249 1136 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 42 1 rect 330 1136 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 296 1165
+when key 42 1 text 259.526 1165 33.509 white left bold yscale 1.18896 uniform 296 1165 "COS"
+stretch-anchor none
+text 367.5 1193 21 white center medium yscale 1.35 "T"
+# artwork legend
+stretch-anchor 275 1099
+text 275.422 1099 24.143 orange center medium yscale 1.13636 "ACOS"
+stretch-anchor none
+# artwork legend
+stretch-anchor 331 1098
+path blue uniform 331.0 1093.5 M 341.00 1083.02 Q 339.33 1080.87 336.00 1081.01 Q 332.67 1081.15 331.00 1084.17 Q 329.33 1086.75 329.89 1092.22 Q 330.44 1097.68 328.78 1100.28 Q 325.73 1104.51 322.67 1100.28 L 321.00 1102.01 Q 327.84 1110.27 332.11 1101.44 Q 333.78 1098.41 333.22 1092.94 Q 332.67 1087.48 334.33 1085.32 Q 336.36 1081.1 339.89 1084.75
+stretch-anchor none
+key 43 390 1119 118 92 cover 387 1091 124 147 travel -5
+rect 391 1121 116 91 radius 17 gradient #262220 #635c58
+rect 393 1122 112 87 radius 16 fill #0d0b0a
+when key 43 0 rect 399 1128 100 75 radius 14 gradient #434343 #111111
+when key 43 0 rect 402 1132 94 66 radius 11 gradient #272727 #191919
+when key 43 0 rect 403 1132 92 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 43 0 rect 402 1136 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 43 0 rect 483 1136 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 449 1165
+when key 43 0 text 417.055 1164.5 31.818 white left bold yscale 1.25024 uniform 449 1164.5 "TAN"
+stretch-anchor none
+when key 43 1 rect 399 1128 100 75 radius 14 gradient #434343 #111111
+when key 43 1 rect 402 1132 94 66 radius 11 gradient #272727 #191919
+when key 43 1 rect 403 1132 92 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 43 1 rect 402 1136 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 43 1 rect 483 1136 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 449 1165
+when key 43 1 text 417.055 1164.5 31.818 white left bold yscale 1.25024 uniform 449 1164.5 "TAN"
+stretch-anchor none
+text 519.5 1193 21 white center medium yscale 1.35 "U"
+# artwork legend
+stretch-anchor 431.75 1099
+text 432.535 1099 24.143 orange center medium yscale 1.13636 "ATAN"
+stretch-anchor none
+# artwork legend
+stretch-anchor 488.25 1097.5
+text 474.725 1097.378 43.210 blue left medium yscale 0.80581 uniform 488.25 1097.5 "Σ"
+stretch-anchor none
+key 44 543 1119 118 92 cover 540 1091 124 147 travel -5
+rect 544 1121 116 91 radius 17 gradient #262220 #635c58
+rect 546 1122 112 87 radius 16 fill #0d0b0a
+when key 44 0 rect 552 1128 100 75 radius 14 gradient #434343 #111111
+when key 44 0 rect 555 1132 94 66 radius 11 gradient #272727 #191919
+when key 44 0 rect 556 1132 92 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 44 0 rect 555 1136 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 44 0 rect 636 1136 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 602 1165
+when key 44 0 text 572.799 1165.083 45.734 white left medium yscale 0.96009 uniform 602 1165.5 ""
+stretch-anchor none
+when key 44 1 rect 552 1128 100 75 radius 14 gradient #434343 #111111
+when key 44 1 rect 555 1132 94 66 radius 11 gradient #272727 #191919
+when key 44 1 rect 556 1132 92 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 44 1 rect 555 1136 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 44 1 rect 636 1136 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 602 1165
+when key 44 1 text 572.799 1165.083 45.734 white left medium yscale 0.96009 uniform 602 1165.5 ""
+stretch-anchor none
+text 671 1193.5 21 white center medium yscale 1.35 "V"
+# artwork legend
+stretch-anchor 563.875 1094
+text 542.452 1095.783 38.462 orange left medium yscale 0.94275 uniform 555.875 1099.5 ""
+text 572.224 1087.26 19.724 orange left medium yscale 1.21566 uniform 577.875 1087.5 "2"
+stretch-anchor none
+# artwork legend
+stretch-anchor 629.875 1092
+text 598.465 1081.114 34.921 blue left medium yscale 0.84371 uniform 611.875 1083.5 ""
+path blue uniform 638.875 1095.5 M 620.915 1092.1 L 621.195 1092.13 L 625.625 1100.85 L 625.875 1100.85 L 625.875 1100.78 Q 629.045 1082.42 629.285 1082 L 658.595 1082 L 658.875 1082.27 L 658.875 1086.7 L 658.695 1087.01 L 656.515 1087.01 L 656.305 1086.7 L 656.305 1084.45 L 631.395 1084.45 L 627.105 1109 L 626.645 1109 L 618.875 1094.16
+path+ L 618.915 1093.89 M 637.485 1103.64 Q 639.195 1102.32 640.795 1100.46 Q 640.545 1099.51 640.175 1098.47 Q 639.745 1097.13 639.265 1095.75 Q 638.655 1093.89 638.255 1092.64 Q 637.925 1091.69 637.815 1091.39 Q 637.775 1091.29 637.815 1091.36 Q 637.855 1091.36 637.055 1092.53 Q 636.255 1093.71 634.035 1091.05 Q 635.055 1088.73 636.395 1087.66 Q 637.595 1086.77 638.905 1086.74
+path+ Q 641.305 1086.77 642.245 1087.99 Q 642.975 1088.97 643.595 1091.08 Q 644.065 1092.64 644.535 1094.1 Q 645.265 1096.61 645.125 1096.18 Q 643.885 1097.13 643.995 1096.95 L 644.615 1096 Q 645.335 1094.99 645.775 1094.17 Q 646.325 1093.13 646.615 1092.36 Q 646.825 1091.57 646.755 1090.99 Q 646.645 1090.35 646.215 1089.77 Q 645.775 1089.03 646.105 1088.24 Q 646.905 1086.77 648.865 1086.77
+path+ Q 651.625 1086.77 652.025 1089.34 Q 652.245 1090.87 650.895 1092.94 Q 649.845 1094.65 648.245 1096.79 Q 646.825 1098.75 645.375 1100.58 Q 642.465 1104.43 640.865 1106.02 Q 639.265 1107.61 636.415 1108.51 Q 633.565 1109.41 632.695 1107.21 Q 631.565 1104.4 634.075 1103.51 Q 635.565 1103.18 637.015 1103.97 Q 637.015 1103.97 637.485 1103.64
+stretch-anchor none
+key 45 695 1119 118 92 cover 692 1091 124 147 travel -5
+rect 696 1121 116 91 radius 17 gradient #262220 #635c58
+rect 698 1122 112 87 radius 16 fill #0d0b0a
+when key 45 0 rect 704 1128 100 75 radius 14 gradient #434343 #111111
+when key 45 0 rect 707 1132 94 66 radius 11 gradient #272727 #191919
+when key 45 0 rect 708 1132 92 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 45 0 rect 707 1136 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 45 0 rect 788 1136 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 754 1165
+when key 45 0 text 725.173 1164.176 47.525 white left medium yscale 0.87910 uniform 740.5 1168.5 ""
+when key 45 0 text 753.967 1150.697 40.210 white left medium yscale 1.04414 uniform 768 1155 ""
+stretch-anchor none
+when key 45 1 rect 704 1128 100 75 radius 14 gradient #434343 #111111
+when key 45 1 rect 707 1132 94 66 radius 11 gradient #272727 #191919
+when key 45 1 rect 708 1132 92 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 45 1 rect 707 1136 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 45 1 rect 788 1136 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 754 1165
+when key 45 1 text 725.173 1164.176 47.525 white left medium yscale 0.87910 uniform 740.5 1168.5 ""
+when key 45 1 text 753.967 1150.697 40.210 white left medium yscale 1.04414 uniform 768 1155 ""
+stretch-anchor none
+text 823 1193 21 white center medium yscale 1.35 "W"
+# artwork legend
+stretch-anchor 720.125 1096
+text 696.82 1098.517 22.593 orange left medium yscale 1.22268 uniform 710.625 1099 "10"
+text 723.363 1087.261 27.972 orange left medium yscale 0.95515 uniform 733.125 1090 ""
+stretch-anchor none
+# artwork legend
+stretch-anchor 784.125 1099.5
+text 783.98 1099.5 24.143 blue center medium yscale 1.13636 "LOG"
+stretch-anchor none
+key 46 845 1119 118 92 cover 842 1091 124 147 travel -5
+rect 846 1121 116 91 radius 17 gradient #262220 #635c58
+rect 848 1122 112 87 radius 16 fill #0d0b0a
+when key 46 0 rect 854 1128 100 75 radius 14 gradient #434343 #111111
+when key 46 0 rect 857 1132 94 66 radius 11 gradient #272727 #191919
+when key 46 0 rect 858 1132 92 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 46 0 rect 857 1136 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 46 0 rect 938 1136 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 904 1165
+when key 46 0 path white uniform 883 1158 M 889 1171 L 883.88 1171 L 883.88 1153.21 L 877 1153.21 L 877 1150.02 Q 879.76 1149.77 881.05 1149.49 Q 882.34 1149.22 883.07 1148.8 Q 883.79 1148.37 884.25 1147.57 Q 884.71 1146.76 885.36 1145 L 889 1145
+when key 46 0 path white uniform 901 1165.5 M 914 1146.08 L 894.28 1185.84 L 893.29 1185.99 Q 888 1186.14 888 1183.93 L 907.05 1145.52 Q 908.53 1145.05 909.29 1145 Q 910.95 1145 912.03 1145.1 Q 912.57 1145.26 914 1146.08
+when key 46 0 path white uniform 919.5 1174.5 M 912.91 1164.51 Q 914.55 1163 915.91 1163 Q 917.02 1163 917.92 1164.32 Q 918.37 1164.91 918.87 1165.91 Q 919.28 1166.75 919.9 1168.14 L 920.92 1170.57 Q 923.47 1166.31 925.07 1164.67 Q 926.68 1163 928.4 1163 Q 930.87 1163 930.99 1165.55 Q 931.07 1166.59 930.33 1167.42 Q 929.68 1168.14 928.94 1168.14
+path+ Q 928.44 1168.14 927.95 1167.62 Q 927.42 1167.15 926.76 1167.15 Q 925.85 1167.15 924.46 1168.86 L 923.18 1170.53 Q 922.48 1171.57 921.87 1172.57 L 924.21 1178.11 Q 925.69 1181.77 926.76 1181.77 Q 927.75 1181.77 928.81 1180.36 Q 929.88 1178.94 930.52 1179.58 Q 931.16 1180.22 930.33 1181.71 Q 929.51 1183.21 927.7 1184.68 Q 926.14 1186 924.62 1186
+path+ Q 922.32 1186 920.35 1181.14 L 918.7 1177.19 Q 917.35 1179.7 916.4 1181.26 Q 915.33 1182.97 914.43 1184.01 Q 912.7 1186 910.85 1186 Q 909.74 1186 908.92 1185.24 Q 908.1 1184.49 908.02 1183.33 Q 907.9 1182.21 908.59 1181.38 Q 909.25 1180.58 910.07 1180.58 Q 910.57 1180.58 911.06 1181.1 Q 911.64 1181.5 912.25 1181.5 Q 914.02 1181.5 917.8 1175
+path+ L 915.83 1170.37 Q 915.05 1168.5 914.55 1167.78 Q 914.14 1167.23 913.73 1167.23 Q 913.32 1167.23 912.7 1167.82 Q 911.96 1168.5 911.49 1169.22 Q 911.02 1169.94 910.34 1169.28 Q 909.66 1168.62 910.46 1167.32 Q 911.27 1166.03 912.91 1164.51
+stretch-anchor none
+when key 46 1 rect 854 1128 100 75 radius 14 gradient #434343 #111111
+when key 46 1 rect 857 1132 94 66 radius 11 gradient #272727 #191919
+when key 46 1 rect 858 1132 92 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 46 1 rect 857 1136 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 46 1 rect 938 1136 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 904 1165
+when key 46 1 path white uniform 883 1158 M 889 1171 L 883.88 1171 L 883.88 1153.21 L 877 1153.21 L 877 1150.02 Q 879.76 1149.77 881.05 1149.49 Q 882.34 1149.22 883.07 1148.8 Q 883.79 1148.37 884.25 1147.57 Q 884.71 1146.76 885.36 1145 L 889 1145
+when key 46 1 path white uniform 901 1165.5 M 914 1146.08 L 894.28 1185.84 L 893.29 1185.99 Q 888 1186.14 888 1183.93 L 907.05 1145.52 Q 908.53 1145.05 909.29 1145 Q 910.95 1145 912.03 1145.1 Q 912.57 1145.26 914 1146.08
+when key 46 1 path white uniform 919.5 1174.5 M 912.91 1164.51 Q 914.55 1163 915.91 1163 Q 917.02 1163 917.92 1164.32 Q 918.37 1164.91 918.87 1165.91 Q 919.28 1166.75 919.9 1168.14 L 920.92 1170.57 Q 923.47 1166.31 925.07 1164.67 Q 926.68 1163 928.4 1163 Q 930.87 1163 930.99 1165.55 Q 931.07 1166.59 930.33 1167.42 Q 929.68 1168.14 928.94 1168.14
+path+ Q 928.44 1168.14 927.95 1167.62 Q 927.42 1167.15 926.76 1167.15 Q 925.85 1167.15 924.46 1168.86 L 923.18 1170.53 Q 922.48 1171.57 921.87 1172.57 L 924.21 1178.11 Q 925.69 1181.77 926.76 1181.77 Q 927.75 1181.77 928.81 1180.36 Q 929.88 1178.94 930.52 1179.58 Q 931.16 1180.22 930.33 1181.71 Q 929.51 1183.21 927.7 1184.68 Q 926.14 1186 924.62 1186
+path+ Q 922.32 1186 920.35 1181.14 L 918.7 1177.19 Q 917.35 1179.7 916.4 1181.26 Q 915.33 1182.97 914.43 1184.01 Q 912.7 1186 910.85 1186 Q 909.74 1186 908.92 1185.24 Q 908.1 1184.49 908.02 1183.33 Q 907.9 1182.21 908.59 1181.38 Q 909.25 1180.58 910.07 1180.58 Q 910.57 1180.58 911.06 1181.1 Q 911.64 1181.5 912.25 1181.5 Q 914.02 1181.5 917.8 1175
+path+ L 915.83 1170.37 Q 915.05 1168.5 914.55 1167.78 Q 914.14 1167.23 913.73 1167.23 Q 913.32 1167.23 912.7 1167.82 Q 911.96 1168.5 911.49 1169.22 Q 911.02 1169.94 910.34 1169.28 Q 909.66 1168.62 910.46 1167.32 Q 911.27 1166.03 912.91 1164.51
+stretch-anchor none
+text 974 1193 21 white center medium yscale 1.35 "X"
+# artwork legend
+stretch-anchor 878.5 1095
+text 856.434 1098.538 36.660 orange left medium yscale 0.77445 uniform 868 1100 ""
+text 879.128 1085.261 29.720 orange left medium yscale 0.89897 uniform 889.5 1088 ""
+stretch-anchor none
+# artwork legend
+stretch-anchor 934.5 1099.5
+text 934.452 1099.5 24.143 blue center medium yscale 1.13636 "LN"
+stretch-anchor none
+key 51 1039 514 271 92 cover 1036 486 277 147 travel -5
+rect 1040 516 269 91 radius 17 gradient #262220 #635c58
+rect 1042 517 265 87 radius 16 fill #0d0b0a
+when key 51 0 rect 1048 523 253 75 radius 14 gradient #434343 #111111
+when key 51 0 rect 1051 527 247 66 radius 11 gradient #272727 #191919
+when key 51 0 rect 1052 527 245 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 51 0 rect 1051 531 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 51 0 rect 1285 531 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 1174.5 560
+when key 51 0 text 1094.298 561.5 46.861 white left bold yscale 0.96600 uniform 1174.5 561.5 "ENTER"
+stretch-anchor none
+when key 51 1 rect 1048 523 253 75 radius 14 gradient #434343 #111111
+when key 51 1 rect 1051 527 247 66 radius 11 gradient #272727 #191919
+when key 51 1 rect 1052 527 245 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 51 1 rect 1051 531 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 51 1 rect 1285 531 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 1174.5 560
+when key 51 1 text 1094.298 561.5 46.861 white left bold yscale 0.96600 uniform 1174.5 561.5 "ENTER"
+stretch-anchor none
+# artwork legend
+stretch-anchor 1117.5 494
+text 1117.331 493.506 24.143 orange center medium yscale 1.13636 "EQUATION"
+stretch-anchor none
+# artwork legend
+stretch-anchor 1248.5 494.5
+text 1247.667 494.5 24.143 blue center medium yscale 1.13636 "MATRIX"
+stretch-anchor none
+key 52 1344 514 118 92 cover 1341 486 124 147 travel -5
+rect 1345 516 116 91 radius 17 gradient #262220 #635c58
+rect 1347 517 112 87 radius 16 fill #0d0b0a
+when key 52 0 rect 1353 523 100 75 radius 14 gradient #434343 #111111
+when key 52 0 rect 1356 527 94 66 radius 11 gradient #272727 #191919
+when key 52 0 rect 1357 527 92 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 52 0 rect 1356 531 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 52 0 rect 1437 531 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 1403 560
+when key 52 0 path white uniform 1403 562.5 M 1415 547.82 L 1396.79 577.88 L 1395.88 577.99 Q 1391 578.11 1391 576.43 L 1408.59 547.39 Q 1409.95 547.04 1410.66 547 Q 1412.19 547 1413.18 547.08 Q 1413.68 547.19 1415 547.82
+when key 52 0 text 1368 551.708 44.118 white left medium yscale 1.04762 uniform 1381.5 557 "+"
+when key 52 0 text 1411 562.536 44.118 white left medium yscale 1.18056 uniform 1424.5 568.5 "−"
+stretch-anchor none
+when key 52 1 rect 1353 523 100 75 radius 14 gradient #434343 #111111
+when key 52 1 rect 1356 527 94 66 radius 11 gradient #272727 #191919
+when key 52 1 rect 1357 527 92 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 52 1 rect 1356 531 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 52 1 rect 1437 531 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 1403 560
+when key 52 1 path white uniform 1403 562.5 M 1415 547.82 L 1396.79 577.88 L 1395.88 577.99 Q 1391 578.11 1391 576.43 L 1408.59 547.39 Q 1409.95 547.04 1410.66 547 Q 1412.19 547 1413.18 547.08 Q 1413.68 547.19 1415 547.82
+when key 52 1 text 1368 551.708 44.118 white left medium yscale 1.04762 uniform 1381.5 557 "+"
+when key 52 1 text 1411 562.536 44.118 white left medium yscale 1.18056 uniform 1424.5 568.5 "−"
+stretch-anchor none
+text 1473 588 21 white center medium yscale 1.35 "Y"
+# artwork legend
+stretch-anchor 1366.25 494
+text 1365.381 494 24.143 orange center medium yscale 1.13636 "EDIT"
+stretch-anchor none
+# artwork legend
+stretch-anchor 1435.75 493.5
+text 1435.678 493.5 24.143 blue center medium yscale 1.13636 "VISIT"
+stretch-anchor none
+key 53 1497 514 118 92 cover 1494 486 124 147 travel -5
+rect 1498 516 116 91 radius 17 gradient #262220 #635c58
+rect 1500 517 112 87 radius 16 fill #0d0b0a
+when key 53 0 rect 1506 523 100 75 radius 14 gradient #434343 #111111
+when key 53 0 rect 1509 527 94 66 radius 11 gradient #272727 #191919
+when key 53 0 rect 1510 527 92 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 53 0 rect 1509 531 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 53 0 rect 1590 531 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 1556 560
+when key 53 0 text 1521.892 560 33.019 white left bold yscale 1.24633 uniform 1556 560 "EEX"
+stretch-anchor none
+when key 53 1 rect 1506 523 100 75 radius 14 gradient #434343 #111111
+when key 53 1 rect 1509 527 94 66 radius 11 gradient #272727 #191919
+when key 53 1 rect 1510 527 92 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 53 1 rect 1509 531 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 53 1 rect 1590 531 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 1556 560
+when key 53 1 text 1521.892 560 33.019 white left bold yscale 1.24633 uniform 1556 560 "EEX"
+stretch-anchor none
+text 1624.5 588 21 white center medium yscale 1.35 "Z"
+# artwork legend
+stretch-anchor 1528.75 494
+text 1529.003 494 24.143 orange center medium yscale 1.13636 "2D"
+stretch-anchor none
+# artwork legend
+stretch-anchor 1583.25 493.5
+text 1583.528 493.294 24.143 blue center medium yscale 1.13636 "3D"
+stretch-anchor none
+key 54 1649 514 118 92 cover 1646 486 124 147 travel -5
+rect 1650 516 116 91 radius 17 gradient #262220 #635c58
+rect 1652 517 112 87 radius 16 fill #0d0b0a
+when key 54 0 rect 1658 523 100 75 radius 14 gradient #434343 #111111
+when key 54 0 rect 1661 527 94 66 radius 11 gradient #272727 #191919
+when key 54 0 rect 1662 527 92 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 54 0 rect 1661 531 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 54 0 rect 1742 531 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 1708 560
+when key 54 0 text 1675.016 559.5 32.258 white left bold yscale 1.23320 uniform 1708 559.5 "DEL"
+stretch-anchor none
+when key 54 1 rect 1658 523 100 75 radius 14 gradient #434343 #111111
+when key 54 1 rect 1661 527 94 66 radius 11 gradient #272727 #191919
+when key 54 1 rect 1662 527 92 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 54 1 rect 1661 531 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 54 1 rect 1742 531 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 1708 560
+when key 54 1 text 1675.016 559.5 32.258 white left bold yscale 1.23320 uniform 1708 559.5 "DEL"
+stretch-anchor none
+# artwork legend
+stretch-anchor 1708 493.5
+text 1707.553 493.5 24.143 orange center medium yscale 1.13636 "PURGE"
+stretch-anchor none
+key 55 1799 514 118 92 cover 1796 486 124 147 travel -5
+rect 1800 516 116 91 radius 17 gradient #262220 #635c58
+rect 1802 517 112 87 radius 16 fill #0d0b0a
+when key 55 0 rect 1808 523 100 75 radius 14 gradient #434343 #111111
+when key 55 0 rect 1811 527 94 66 radius 11 gradient #272727 #191919
+when key 55 0 rect 1812 527 92 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 55 0 rect 1811 531 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 55 0 rect 1892 531 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 1858 560
+when key 55 0 text 1836.057 558.93 49.813 white left medium yscale 0.99471 uniform 1858 559.5 "←"
+stretch-anchor none
+when key 55 1 rect 1808 523 100 75 radius 14 gradient #434343 #111111
+when key 55 1 rect 1811 527 94 66 radius 11 gradient #272727 #191919
+when key 55 1 rect 1812 527 92 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 55 1 rect 1811 531 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 55 1 rect 1892 531 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 1858 560
+when key 55 1 text 1836.057 558.93 49.813 white left medium yscale 0.99471 uniform 1858 559.5 "←"
+stretch-anchor none
+# artwork legend
+stretch-anchor 1830 494
+text 1829.529 494 24.143 orange center medium yscale 1.13636 "DROP"
+stretch-anchor none
+# artwork legend
+stretch-anchor 1896.5 494
+text 1896.428 494 24.143 blue center medium yscale 1.13636 "CLR"
+stretch-anchor none
+key 61 1039 665 118 92 cover 1036 637 124 147 travel -5
+rect 1040 667 116 91 radius 17 gradient #262220 #635c58
+rect 1042 668 112 87 radius 16 fill #0d0b0a
+when key 61 0 rect 1048 674 100 75 radius 14 gradient #434343 #111111
+when key 61 0 rect 1051 678 94 66 radius 11 gradient #272727 #191919
+when key 61 0 rect 1052 678 92 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 61 0 rect 1051 682 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 61 0 rect 1132 682 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 1098 711
+when key 61 0 text 1084 711.095 38.462 white left medium yscale 0.99183 uniform 1098 711 ""
+stretch-anchor none
+when key 61 1 rect 1048 674 100 75 radius 14 gradient #434343 #111111
+when key 61 1 rect 1051 678 94 66 radius 11 gradient #272727 #191919
+when key 61 1 rect 1052 678 92 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 61 1 rect 1051 682 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 61 1 rect 1132 682 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 1098 711
+when key 61 1 text 1084 711.095 38.462 white left medium yscale 0.99183 uniform 1098 711 ""
+stretch-anchor none
+# artwork legend
+stretch-anchor 1058 643.5
+text 1057.481 643.5 24.143 orange center medium yscale 1.13636 "USR"
+stretch-anchor none
+# artwork legend
+stretch-anchor 1133.5 643.5
+text 1132.353 643.5 24.143 blue center medium yscale 1.13636 "ENTRY"
+stretch-anchor none
+key 62 1213 665 150 92 cover 1210 637 156 147 travel -5
+rect 1214 667 148 91 radius 17 gradient #262220 #635c58
+rect 1216 668 144 87 radius 16 fill #0d0b0a
+when key 62 0 rect 1222 674 132 75 radius 14 gradient #434343 #111111
+when key 62 0 rect 1225 678 126 66 radius 11 gradient #272727 #191919
+when key 62 0 rect 1226 678 124 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 62 0 rect 1225 682 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 62 0 rect 1338 682 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 1288 711
+when key 62 0 text 1271.434 711.941 55.777 white left medium yscale 1.08501 uniform 1288 713 "7"
+stretch-anchor none
+when key 62 1 rect 1222 674 132 75 radius 14 gradient #434343 #111111
+when key 62 1 rect 1225 678 126 66 radius 11 gradient #272727 #191919
+when key 62 1 rect 1226 678 124 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 62 1 rect 1225 682 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 62 1 rect 1338 682 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 1288 711
+when key 62 1 text 1271.434 711.941 55.777 white left medium yscale 1.08501 uniform 1288 713 "7"
+stretch-anchor none
+# artwork legend
+stretch-anchor 1288 643.5
+rect 1210 629.5 156 28 radius 4 fill #383536
+text 1288.072 643.5 24.143 orange center medium yscale 1.13636 "SOLVE"
+stretch-anchor none
+key 63 1398 665 150 92 cover 1395 637 156 147 travel -5
+rect 1399 667 148 91 radius 17 gradient #262220 #635c58
+rect 1401 668 144 87 radius 16 fill #0d0b0a
+when key 63 0 rect 1407 674 132 75 radius 14 gradient #434343 #111111
+when key 63 0 rect 1410 678 126 66 radius 11 gradient #272727 #191919
+when key 63 0 rect 1411 678 124 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 63 0 rect 1410 682 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 63 0 rect 1523 682 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 1473 711
+when key 63 0 text 1455.802 710.509 59.406 white left medium yscale 0.95327 uniform 1473 711.5 "8"
+stretch-anchor none
+when key 63 1 rect 1407 674 132 75 radius 14 gradient #434343 #111111
+when key 63 1 rect 1410 678 126 66 radius 11 gradient #272727 #191919
+when key 63 1 rect 1411 678 124 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 63 1 rect 1410 682 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 63 1 rect 1523 682 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 1473 711
+when key 63 1 text 1455.802 710.509 59.406 white left medium yscale 0.95327 uniform 1473 711.5 "8"
+stretch-anchor none
+# artwork legend
+stretch-anchor 1473 643.5
+rect 1395 629.5 156 28 radius 4 fill #383536
+text 1472.119 643.5 24.143 orange center medium yscale 1.13636 "PLOT"
+stretch-anchor none
+key 64 1581 665 150 92 cover 1578 637 156 147 travel -5
+rect 1582 667 148 91 radius 17 gradient #262220 #635c58
+rect 1584 668 144 87 radius 16 fill #0d0b0a
+when key 64 0 rect 1590 674 132 75 radius 14 gradient #434343 #111111
+when key 64 0 rect 1593 678 126 66 radius 11 gradient #272727 #191919
+when key 64 0 rect 1594 678 124 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 64 0 rect 1593 682 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 64 0 rect 1706 682 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 1656 711
+when key 64 0 text 1638.72 710.509 60.000 white left medium yscale 0.94383 uniform 1656 711.5 "9"
+stretch-anchor none
+when key 64 1 rect 1590 674 132 75 radius 14 gradient #434343 #111111
+when key 64 1 rect 1593 678 126 66 radius 11 gradient #272727 #191919
+when key 64 1 rect 1594 678 124 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 64 1 rect 1593 682 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 64 1 rect 1706 682 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 1656 711
+when key 64 1 text 1638.72 710.509 60.000 white left medium yscale 0.94383 uniform 1656 711.5 "9"
+stretch-anchor none
+# artwork legend
+stretch-anchor 1656 643.5
+rect 1578 629.5 156 28 radius 4 fill #383536
+text 1655.976 643.5 24.143 orange center medium yscale 1.13636 "ALGEBRA"
+stretch-anchor none
+key 65 1767 665 150 92 cover 1764 637 156 147 travel -5
+rect 1768 667 148 91 radius 17 gradient #262220 #635c58
+rect 1770 668 144 87 radius 16 fill #0d0b0a
+when key 65 0 rect 1776 674 132 75 radius 14 gradient #434343 #111111
+when key 65 0 rect 1779 678 126 66 radius 11 gradient #272727 #191919
+when key 65 0 rect 1780 678 124 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 65 0 rect 1779 682 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 65 0 rect 1892 682 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 1842 711
+when key 65 0 path white uniform 1842 711.5 M 1859.5 715.25 L 1824.5 715.25 L 1824.5 707.75 L 1859.5 707.75 M 1846.85 697.17 Q 1846.85 699.33 1845.46 700.88 Q 1844.06 702.42 1842 702.42 Q 1839.94 702.42 1838.54 700.88 Q 1837.15 699.33 1837.15 697.17 Q 1837.15 695 1838.54 693.5 Q 1839.94 692 1842 692 Q 1844.06 692 1845.46 693.5
+path+ Q 1846.85 695 1846.85 697.17 M 1846.85 725.83 Q 1846.85 728 1845.46 729.5 Q 1844.06 731 1842 731 Q 1839.94 731 1838.54 729.5 Q 1837.15 728 1837.15 725.83 Q 1837.15 723.67 1838.54 722.12 Q 1839.94 720.58 1842 720.58 Q 1844.06 720.58 1845.46 722.12 Q 1846.85 723.67 1846.85 725.83
+stretch-anchor none
+when key 65 1 rect 1776 674 132 75 radius 14 gradient #434343 #111111
+when key 65 1 rect 1779 678 126 66 radius 11 gradient #272727 #191919
+when key 65 1 rect 1780 678 124 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 65 1 rect 1779 682 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 65 1 rect 1892 682 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 1842 711
+when key 65 1 path white uniform 1842 711.5 M 1859.5 715.25 L 1824.5 715.25 L 1824.5 707.75 L 1859.5 707.75 M 1846.85 697.17 Q 1846.85 699.33 1845.46 700.88 Q 1844.06 702.42 1842 702.42 Q 1839.94 702.42 1838.54 700.88 Q 1837.15 699.33 1837.15 697.17 Q 1837.15 695 1838.54 693.5 Q 1839.94 692 1842 692 Q 1844.06 692 1845.46 693.5
+path+ Q 1846.85 695 1846.85 697.17 M 1846.85 725.83 Q 1846.85 728 1845.46 729.5 Q 1844.06 731 1842 731 Q 1839.94 731 1838.54 729.5 Q 1837.15 728 1837.15 725.83 Q 1837.15 723.67 1838.54 722.12 Q 1839.94 720.58 1842 720.58 Q 1844.06 720.58 1845.46 722.12 Q 1846.85 723.67 1846.85 725.83
+stretch-anchor none
+# artwork legend
+stretch-anchor 1817 641.5
+text 1794.453 638.909 34.884 orange left medium yscale 0.70067 uniform 1801.5 641.5 "("
+text 1828.16 638.909 31.128 orange left medium yscale 0.78520 uniform 1833 641.5 ")"
+stretch-anchor none
+# artwork legend
+stretch-anchor 1877.5 643.5
+text 1867.522 642.811 34.173 blue left medium yscale 0.77545 uniform 1877.5 643.5 "#"
+stretch-anchor none
+key 71 1039 816 118 92 cover 1036 788 124 147 travel -5
+rect 1040 818 116 91 radius 17 gradient #262220 #635c58
+rect 1042 819 112 87 radius 16 fill #0d0b0a
+when key 71 0 rect 1048 825 100 75 radius 14 gradient #434343 #111111
+when key 71 0 rect 1051 829 94 66 radius 11 gradient #272727 #191919
+when key 71 0 rect 1052 829 92 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 71 0 rect 1051 833 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 71 0 rect 1132 833 11 56 radius 5 gradient #99999900 #99999942 horizontal
+when key 71 0 rect 1060.5 835 75 52 radius 10.4748 fill orange
+when key 71 0 path #202020 uniform 1098 887 M 1113.36 887 L 1113.36 870.79 C 1113.36 868.25 1111.31 866.31 1108.89 866.31 L 1083.42 866.31 L 1091.17 874.06 C 1095.22 878.17 1089.29 883.61 1085.42 879.74 L 1067.52 862.02 L 1085.48 844.06 C 1089.41 840.12 1095.22 845.87 1091.23 849.86 L 1083.48 857.6 L 1115.06 857.6
+path+ C 1118.93 857.6 1122.07 860.75 1122.07 864.62 L 1122.07 887 L 1113.36 887
+when key 71 1 rect 1048 825 100 75 radius 14 gradient #434343 #111111
+when key 71 1 rect 1051 829 94 66 radius 11 gradient #272727 #191919
+when key 71 1 rect 1052 829 92 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 71 1 rect 1051 833 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 71 1 rect 1132 833 11 56 radius 5 gradient #99999900 #99999942 horizontal
+when key 71 1 rect 1060.5 835 75 52 radius 10.4748 fill orange
+when key 71 1 path #202020 uniform 1098 887 M 1113.36 887 L 1113.36 870.79 C 1113.36 868.25 1111.31 866.31 1108.89 866.31 L 1083.42 866.31 L 1091.17 874.06 C 1095.22 878.17 1089.29 883.61 1085.42 879.74 L 1067.52 862.02 L 1085.48 844.06 C 1089.41 840.12 1095.22 845.87 1091.23 849.86 L 1083.48 857.6 L 1115.06 857.6
+path+ C 1118.93 857.6 1122.07 860.75 1122.07 864.62 L 1122.07 887 L 1113.36 887
+key 72 1213 816 150 92 cover 1210 788 156 147 travel -5
+rect 1214 818 148 91 radius 17 gradient #262220 #635c58
+rect 1216 819 144 87 radius 16 fill #0d0b0a
+when key 72 0 rect 1222 825 132 75 radius 14 gradient #434343 #111111
+when key 72 0 rect 1225 829 126 66 radius 11 gradient #272727 #191919
+when key 72 0 rect 1226 829 124 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 72 0 rect 1225 833 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 72 0 rect 1338 833 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 1288 862
+when key 72 0 text 1268.615 861.922 67.308 white left medium yscale 0.85916 uniform 1288 862.5 "4"
+stretch-anchor none
+when key 72 1 rect 1222 825 132 75 radius 14 gradient #434343 #111111
+when key 72 1 rect 1225 829 126 66 radius 11 gradient #272727 #191919
+when key 72 1 rect 1226 829 124 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 72 1 rect 1225 833 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 72 1 rect 1338 833 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 1288 862
+when key 72 1 text 1268.615 861.922 67.308 white left medium yscale 0.85916 uniform 1288 862.5 "4"
+stretch-anchor none
+# artwork legend
+stretch-anchor 1288 795
+rect 1210 781 156 28 radius 4 fill #383536
+text 1288.398 795 24.143 orange center medium yscale 1.13636 "TIME"
+stretch-anchor none
+key 73 1398 816 150 92 cover 1395 788 156 147 travel -5
+rect 1399 818 148 91 radius 17 gradient #262220 #635c58
+rect 1401 819 144 87 radius 16 fill #0d0b0a
+when key 73 0 rect 1407 825 132 75 radius 14 gradient #434343 #111111
+when key 73 0 rect 1410 829 126 66 radius 11 gradient #272727 #191919
+when key 73 0 rect 1411 829 124 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 73 0 rect 1410 833 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 73 0 rect 1523 833 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 1473 862
+when key 73 0 text 1456.68 861.519 56.863 white left medium yscale 1.04178 uniform 1473 863 "5"
+stretch-anchor none
+when key 73 1 rect 1407 825 132 75 radius 14 gradient #434343 #111111
+when key 73 1 rect 1410 829 126 66 radius 11 gradient #272727 #191919
+when key 73 1 rect 1411 829 124 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 73 1 rect 1410 833 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 73 1 rect 1523 833 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 1473 862
+when key 73 1 text 1456.68 861.519 56.863 white left medium yscale 1.04178 uniform 1473 863 "5"
+stretch-anchor none
+# artwork legend
+stretch-anchor 1473 795.5
+rect 1395 781.5 156 28 radius 4 fill #383536
+text 1472.638 795.5 24.143 orange center medium yscale 1.13636 "STAT"
+stretch-anchor none
+key 74 1581 816 150 92 cover 1578 788 156 147 travel -5
+rect 1582 818 148 91 radius 17 gradient #262220 #635c58
+rect 1584 819 144 87 radius 16 fill #0d0b0a
+when key 74 0 rect 1590 825 132 75 radius 14 gradient #434343 #111111
+when key 74 0 rect 1593 829 126 66 radius 11 gradient #272727 #191919
+when key 74 0 rect 1594 829 124 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 74 0 rect 1593 833 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 74 0 rect 1706 833 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 1656 862
+when key 74 0 text 1638.415 861.509 60.120 white left medium yscale 0.94194 uniform 1656 862.5 "6"
+stretch-anchor none
+when key 74 1 rect 1590 825 132 75 radius 14 gradient #434343 #111111
+when key 74 1 rect 1593 829 126 66 radius 11 gradient #272727 #191919
+when key 74 1 rect 1594 829 124 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 74 1 rect 1593 833 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 74 1 rect 1706 833 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 1656 862
+when key 74 1 text 1638.415 861.509 60.120 white left medium yscale 0.94194 uniform 1656 862.5 "6"
+stretch-anchor none
+# artwork legend
+stretch-anchor 1656 794.5
+rect 1578 780.5 156 28 radius 4 fill #383536
+text 1655.529 794.5 24.143 orange center medium yscale 1.13636 "UNITS"
+stretch-anchor none
+key 75 1767 816 150 92 cover 1764 788 156 147 travel -5
+rect 1768 818 148 91 radius 17 gradient #262220 #635c58
+rect 1770 819 144 87 radius 16 fill #0d0b0a
+when key 75 0 rect 1776 825 132 75 radius 14 gradient #434343 #111111
+when key 75 0 rect 1779 829 126 66 radius 11 gradient #272727 #191919
+when key 75 0 rect 1780 829 124 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 75 0 rect 1779 833 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 75 0 rect 1892 833 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 1842 862
+when key 75 0 path white uniform 1842 863 M 1859 874.28 L 1853.28 880 L 1842 868.72 L 1830.72 880 L 1825 874.28 L 1836.28 863 L 1825 851.72 L 1830.72 846 L 1842 857.28 L 1853.28 846 L 1859 851.72 L 1847.72 863
+stretch-anchor none
+when key 75 1 rect 1776 825 132 75 radius 14 gradient #434343 #111111
+when key 75 1 rect 1779 829 126 66 radius 11 gradient #272727 #191919
+when key 75 1 rect 1780 829 124 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 75 1 rect 1779 833 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 75 1 rect 1892 833 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 1842 862
+when key 75 1 path white uniform 1842 863 M 1859 874.28 L 1853.28 880 L 1842 868.72 L 1830.72 880 L 1825 874.28 L 1836.28 863 L 1825 851.72 L 1830.72 846 L 1842 857.28 L 1853.28 846 L 1859 851.72 L 1847.72 863
+stretch-anchor none
+# artwork legend
+stretch-anchor 1816.5 794.5
+text 1795.206 792.134 28.037 orange left medium yscale 0.79596 uniform 1801.5 794.5 "["
+text 1827.43 792.747 24.768 orange left medium yscale 0.85813 uniform 1832 795 "]"
+stretch-anchor none
+# artwork legend
+stretch-anchor 1876.5 803.5
+text 1866.736 751.85 33.439 blue left medium yscale 2.99048 uniform 1876.5 803.5 "_"
+stretch-anchor none
+key 81 1039 968 118 92 cover 1036 940 124 147 travel -5
+rect 1040 970 116 91 radius 17 gradient #262220 #635c58
+rect 1042 971 112 87 radius 16 fill #0d0b0a
+when key 81 0 rect 1048 977 100 75 radius 14 gradient #434343 #111111
+when key 81 0 rect 1051 981 94 66 radius 11 gradient #272727 #191919
+when key 81 0 rect 1052 981 92 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 81 0 rect 1051 985 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 81 0 rect 1132 985 11 56 radius 5 gradient #99999900 #99999942 horizontal
+when key 81 0 rect 1060.5 985 75 52 radius 10.4748 fill blue
+when key 81 0 path #202020 uniform 1098 1037 M 1082.64 1037 L 1082.64 1020.79 C 1082.64 1018.25 1084.69 1016.31 1087.11 1016.31 L 1112.58 1016.31 L 1104.83 1024.06 C 1100.78 1028.17 1106.71 1033.61 1110.58 1029.74 L 1128.48 1012.02 L 1110.52 994.06 C 1106.59 990.12 1100.78 995.87 1104.77 999.86 L 1112.52 1007.6 L 1080.94 1007.6
+path+ C 1077.07 1007.6 1073.93 1010.75 1073.93 1014.62 L 1073.93 1037 L 1082.64 1037
+when key 81 1 rect 1048 977 100 75 radius 14 gradient #434343 #111111
+when key 81 1 rect 1051 981 94 66 radius 11 gradient #272727 #191919
+when key 81 1 rect 1052 981 92 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 81 1 rect 1051 985 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 81 1 rect 1132 985 11 56 radius 5 gradient #99999900 #99999942 horizontal
+when key 81 1 rect 1060.5 985 75 52 radius 10.4748 fill blue
+when key 81 1 path #202020 uniform 1098 1037 M 1082.64 1037 L 1082.64 1020.79 C 1082.64 1018.25 1084.69 1016.31 1087.11 1016.31 L 1112.58 1016.31 L 1104.83 1024.06 C 1100.78 1028.17 1106.71 1033.61 1110.58 1029.74 L 1128.48 1012.02 L 1110.52 994.06 C 1106.59 990.12 1100.78 995.87 1104.77 999.86 L 1112.52 1007.6 L 1080.94 1007.6
+path+ C 1077.07 1007.6 1073.93 1010.75 1073.93 1014.62 L 1073.93 1037 L 1082.64 1037
+key 82 1213 968 150 92 cover 1210 940 156 147 travel -5
+rect 1214 970 148 91 radius 17 gradient #262220 #635c58
+rect 1216 971 144 87 radius 16 fill #0d0b0a
+when key 82 0 rect 1222 977 132 75 radius 14 gradient #434343 #111111
+when key 82 0 rect 1225 981 126 66 radius 11 gradient #272727 #191919
+when key 82 0 rect 1226 981 124 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 82 0 rect 1225 985 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 82 0 rect 1338 985 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 1288 1014
+when key 82 0 text 1275.788 1013.408 51.095 white left medium yscale 1.15938 uniform 1288 1014 "1"
+stretch-anchor none
+when key 82 1 rect 1222 977 132 75 radius 14 gradient #434343 #111111
+when key 82 1 rect 1225 981 126 66 radius 11 gradient #272727 #191919
+when key 82 1 rect 1226 981 124 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 82 1 rect 1225 985 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 82 1 rect 1338 985 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 1288 1014
+when key 82 1 text 1275.788 1013.408 51.095 white left medium yscale 1.15938 uniform 1288 1014 "1"
+stretch-anchor none
+# artwork legend
+stretch-anchor 1247.5 946
+text 1247.029 946 24.143 orange center medium yscale 1.13636 "RAD"
+stretch-anchor none
+# artwork legend
+stretch-anchor 1327 945.5
+text 1326.409 945.5 24.143 blue center medium yscale 1.13636 "POLAR"
+stretch-anchor none
+key 83 1398 968 150 92 cover 1395 940 156 147 travel -5
+rect 1399 970 148 91 radius 17 gradient #262220 #635c58
+rect 1401 971 144 87 radius 16 fill #0d0b0a
+when key 83 0 rect 1407 977 132 75 radius 14 gradient #434343 #111111
+when key 83 0 rect 1410 981 126 66 radius 11 gradient #272727 #191919
+when key 83 0 rect 1411 981 124 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 83 0 rect 1410 985 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 83 0 rect 1523 985 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 1473 1014
+when key 83 0 text 1456.612 1012.922 57.199 white left medium yscale 1.01099 uniform 1473 1013.5 "2"
+stretch-anchor none
+when key 83 1 rect 1407 977 132 75 radius 14 gradient #434343 #111111
+when key 83 1 rect 1410 981 126 66 radius 11 gradient #272727 #191919
+when key 83 1 rect 1411 981 124 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 83 1 rect 1410 985 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 83 1 rect 1523 985 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 1473 1014
+when key 83 1 text 1456.612 1012.922 57.199 white left medium yscale 1.01099 uniform 1473 1013.5 "2"
+stretch-anchor none
+# artwork legend
+stretch-anchor 1437.375 945.5
+text 1436.699 945.5 24.143 orange center medium yscale 1.13636 "STACK"
+stretch-anchor none
+# artwork legend
+stretch-anchor 1523.875 945
+text 1524.563 945 24.143 blue center medium yscale 1.13636 "ARG"
+stretch-anchor none
+key 84 1581 968 150 92 cover 1578 940 156 147 travel -5
+rect 1582 970 148 91 radius 17 gradient #262220 #635c58
+rect 1584 971 144 87 radius 16 fill #0d0b0a
+when key 84 0 rect 1590 977 132 75 radius 14 gradient #434343 #111111
+when key 84 0 rect 1593 981 126 66 radius 11 gradient #272727 #191919
+when key 84 0 rect 1594 981 124 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 84 0 rect 1593 985 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 84 0 rect 1706 985 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 1656 1014
+when key 84 0 text 1639.151 1011.985 59.642 white left medium yscale 0.97265 uniform 1656 1013 "3"
+stretch-anchor none
+when key 84 1 rect 1590 977 132 75 radius 14 gradient #434343 #111111
+when key 84 1 rect 1593 981 126 66 radius 11 gradient #272727 #191919
+when key 84 1 rect 1594 981 124 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 84 1 rect 1593 985 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 84 1 rect 1706 985 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 1656 1014
+when key 84 1 text 1639.151 1011.985 59.642 white left medium yscale 0.97265 uniform 1656 1013 "3"
+stretch-anchor none
+# artwork legend
+stretch-anchor 1622.5 946
+text 1622.572 946 24.143 orange center medium yscale 1.13636 "CMD"
+stretch-anchor none
+# artwork legend
+stretch-anchor 1700 945.5
+text 1700.012 945.253 24.143 blue center medium yscale 1.13636 "MENU"
+stretch-anchor none
+key 85 1767 968 150 92 cover 1764 940 156 147 travel -5
+rect 1768 970 148 91 radius 17 gradient #262220 #635c58
+rect 1770 971 144 87 radius 16 fill #0d0b0a
+when key 85 0 rect 1776 977 132 75 radius 14 gradient #434343 #111111
+when key 85 0 rect 1779 981 126 66 radius 11 gradient #272727 #191919
+when key 85 0 rect 1780 981 124 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 85 0 rect 1779 985 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 85 0 rect 1892 985 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 1842 1014
+when key 85 0 path white uniform 1842 1011 M 1860.5 1015 L 1823.5 1015 L 1823.5 1007 L 1860.5 1007
+stretch-anchor none
+when key 85 1 rect 1776 977 132 75 radius 14 gradient #434343 #111111
+when key 85 1 rect 1779 981 126 66 radius 11 gradient #272727 #191919
+when key 85 1 rect 1780 981 124 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 85 1 rect 1779 985 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 85 1 rect 1892 985 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 1842 1014
+when key 85 1 path white uniform 1842 1011 M 1860.5 1015 L 1823.5 1015 L 1823.5 1007 L 1860.5 1007
+stretch-anchor none
+# artwork legend
+stretch-anchor 1811.875 945
+text 1781.875 944.986 25.692 orange left medium yscale 1.08791 uniform 1794.875 945 "≪"
+text 1815.875 945.487 25.692 orange left medium yscale 1.02747 uniform 1828.875 945.5 "≫"
+stretch-anchor none
+# artwork legend
+stretch-anchor 1880.875 939.5
+text 1859.875 943.963 27.397 blue left medium yscale 1.25245 uniform 1865.875 940 "″"
+text 1888.875 943.397 29.680 blue left medium yscale 0.99095 uniform 1895.375 940 "″"
+stretch-anchor none
+key 91 1039 1117 118 92 cover 1036 1089 124 147 travel -5
+rect 1040 1119 116 91 radius 17 gradient #262220 #635c58
+rect 1042 1120 112 87 radius 16 fill #0d0b0a
+when key 91 0 rect 1048 1126 100 75 radius 14 gradient #434343 #111111
+when key 91 0 rect 1051 1130 94 66 radius 11 gradient #272727 #191919
+when key 91 0 rect 1052 1130 92 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 91 0 rect 1051 1134 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 91 0 rect 1132 1134 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 1098 1163
+when key 91 0 text 1071.491 1166.000 35.836 white left bold yscale 1.13749 uniform 1098 1166 "ON"
+stretch-anchor none
+when key 91 1 rect 1048 1126 100 75 radius 14 gradient #434343 #111111
+when key 91 1 rect 1051 1130 94 66 radius 11 gradient #272727 #191919
+when key 91 1 rect 1052 1130 92 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 91 1 rect 1051 1134 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 91 1 rect 1132 1134 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 1098 1163
+when key 91 1 text 1071.491 1166.000 35.836 white left bold yscale 1.13749 uniform 1098 1166 "ON"
+stretch-anchor none
+# artwork legend
+stretch-anchor 1066.75 1096.5
+text 1066.388 1096.5 24.143 orange center medium yscale 1.13636 "CONT"
+stretch-anchor none
+# artwork legend
+stretch-anchor 1139.75 1096.5
+text 1139.678 1096.5 24.143 blue center medium yscale 1.13636 "OFF"
+stretch-anchor none
+key 92 1213 1117 150 92 cover 1210 1089 156 147 travel -5
+rect 1214 1119 148 91 radius 17 gradient #262220 #635c58
+rect 1216 1120 144 87 radius 16 fill #0d0b0a
+when key 92 0 rect 1222 1126 132 75 radius 14 gradient #434343 #111111
+when key 92 0 rect 1225 1130 126 66 radius 11 gradient #272727 #191919
+when key 92 0 rect 1226 1130 124 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 92 0 rect 1225 1134 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 92 0 rect 1338 1134 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 1288 1163
+when key 92 0 text 1269.796 1164.509 62.880 white left medium yscale 0.90060 uniform 1288 1165.5 "0"
+stretch-anchor none
+when key 92 1 rect 1222 1126 132 75 radius 14 gradient #434343 #111111
+when key 92 1 rect 1225 1130 126 66 radius 11 gradient #272727 #191919
+when key 92 1 rect 1226 1130 124 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 92 1 rect 1225 1134 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 92 1 rect 1338 1134 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 1288 1163
+when key 92 1 text 1269.796 1164.509 62.880 white left medium yscale 0.90060 uniform 1288 1165.5 "0"
+stretch-anchor none
+# artwork legend
+stretch-anchor 1250.625 1097
+text 1238.411 1091.234 39.916 orange left medium yscale 1.26164 uniform 1250.625 1097 "="
+stretch-anchor none
+# artwork legend
+stretch-anchor 1322.625 1097.5
+text 1306.175 1096.829 56.433 blue left medium yscale 0.88082 uniform 1322.625 1097.5 "→"
+stretch-anchor none
+key 93 1398 1117 150 92 cover 1395 1089 156 147 travel -5
+rect 1399 1119 148 91 radius 17 gradient #262220 #635c58
+rect 1401 1120 144 87 radius 16 fill #0d0b0a
+when key 93 0 rect 1407 1126 132 75 radius 14 gradient #434343 #111111
+when key 93 0 rect 1410 1130 126 66 radius 11 gradient #272727 #191919
+when key 93 0 rect 1411 1130 124 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 93 0 rect 1410 1134 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 93 0 rect 1523 1134 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 1473 1163
+when key 93 0 text 1464.162 1163.588 46.763 white left medium yscale 1.00000 uniform 1473 1164.5 "•"
+stretch-anchor none
+when key 93 1 rect 1407 1126 132 75 radius 14 gradient #434343 #111111
+when key 93 1 rect 1410 1130 126 66 radius 11 gradient #272727 #191919
+when key 93 1 rect 1411 1130 124 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 93 1 rect 1410 1134 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 93 1 rect 1523 1134 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 1473 1163
+when key 93 1 text 1464.162 1163.588 46.763 white left medium yscale 1.00000 uniform 1473 1164.5 "•"
+stretch-anchor none
+# artwork legend
+stretch-anchor 1432 1099
+text 1424.024 1099.009 20.478 orange left medium yscale 0.91563 uniform 1432 1099 ""
+stretch-anchor none
+# artwork legend
+stretch-anchor 1501 1098
+text 1483.446 1097.758 39.851 blue left medium yscale 0.52750 uniform 1501 1098 "←"
+rect 1513 1090 4 9 fill blue
+stretch-anchor none
+key 94 1581 1117 150 92 cover 1578 1089 156 147 travel -5
+rect 1582 1119 148 91 radius 17 gradient #262220 #635c58
+rect 1584 1120 144 87 radius 16 fill #0d0b0a
+when key 94 0 rect 1590 1126 132 75 radius 14 gradient #434343 #111111
+when key 94 0 rect 1593 1130 126 66 radius 11 gradient #272727 #191919
+when key 94 0 rect 1594 1130 124 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 94 0 rect 1593 1134 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 94 0 rect 1706 1134 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 1656 1163
+when key 94 0 text 1620.905 1164.5 34.222 white left bold yscale 1.12536 uniform 1656 1164.5 "SPC"
+stretch-anchor none
+when key 94 1 rect 1590 1126 132 75 radius 14 gradient #434343 #111111
+when key 94 1 rect 1593 1130 126 66 radius 11 gradient #272727 #191919
+when key 94 1 rect 1594 1130 124 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 94 1 rect 1593 1134 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 94 1 rect 1706 1134 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 1656 1163
+when key 94 1 text 1620.905 1164.5 34.222 white left bold yscale 1.12536 uniform 1656 1164.5 "SPC"
+stretch-anchor none
+# artwork legend
+stretch-anchor 1620.5 1095.5
+text 1606.828 1091.392 39.062 orange left medium yscale 1.02595 uniform 1620.5 1095.5 "π"
+stretch-anchor none
+# artwork legend
+stretch-anchor 1692.5 1095.5
+text 1681 1095.516 31.944 blue left medium yscale 0.99605 uniform 1692.5 1095.5 "∠"
+stretch-anchor none
+key 95 1767 1117 150 92 cover 1764 1089 156 147 travel -5
+rect 1768 1119 148 91 radius 17 gradient #262220 #635c58
+rect 1770 1120 144 87 radius 16 fill #0d0b0a
+when key 95 0 rect 1776 1126 132 75 radius 14 gradient #434343 #111111
+when key 95 0 rect 1779 1130 126 66 radius 11 gradient #272727 #191919
+when key 95 0 rect 1780 1130 124 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 95 0 rect 1779 1134 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 95 0 rect 1892 1134 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 1842 1163
+when key 95 0 path white uniform 1842 1164 M 1862 1168.24 L 1846.03 1168.24 L 1846.03 1185 L 1837.97 1185 L 1837.97 1168.24 L 1822 1168.24 L 1822 1159.76 L 1837.97 1159.76 L 1837.97 1143 L 1846.03 1143 L 1846.03 1159.76 L 1862 1159.76
+stretch-anchor none
+when key 95 1 rect 1776 1126 132 75 radius 14 gradient #434343 #111111
+when key 95 1 rect 1779 1130 126 66 radius 11 gradient #272727 #191919
+when key 95 1 rect 1780 1130 124 8 radius 4 gradient #5e5e5ea0 #5e5e5e00
+when key 95 1 rect 1779 1134 13 57 radius 6 gradient #02020270 #02020200 horizontal
+when key 95 1 rect 1892 1134 11 56 radius 5 gradient #99999900 #99999942 horizontal
+# artwork primary
+stretch-anchor 1842 1163
+when key 95 1 path white uniform 1842 1164 M 1862 1168.24 L 1846.03 1168.24 L 1846.03 1185 L 1837.97 1185 L 1837.97 1168.24 L 1822 1168.24 L 1822 1159.76 L 1837.97 1159.76 L 1837.97 1143 L 1846.03 1143 L 1846.03 1159.76 L 1862 1159.76
+stretch-anchor none
+# artwork legend
+stretch-anchor 1810.75 1094.5
+text 1787.624 1091.909 26.190 orange left medium yscale 0.93324 uniform 1794.25 1094.5 "{"
+text 1820.99 1091.909 26.190 orange left medium yscale 0.93324 uniform 1827.25 1094.5 "}"
+stretch-anchor none
+# artwork legend
+stretch-anchor 1876.75 1096
+rect 1858.75 1086 7 7 radius 3.5 fill blue
+rect 1858.75 1099 7 7 radius 3.5 fill blue
+rect 1887.75 1087 7 7 radius 3.5 fill blue
+rect 1887.75 1099 7 7 radius 3.5 fill blue
+stretch-anchor none
+key 101 132 503 126 48
+key 102 264 503 126 48
+key 103 396 503 126 48
+key 104 528 503 126 48
+key 105 660 503 126 48
+key 106 792 503 126 48
+compact-group edge107
+key 107 54 503 65 48
+compact-group none
+compact-group edge108
+key 108 937 503 66 48
+compact-group none
+# artwork legend
+stretch-anchor 1564.5 920
+text 1540.07 920 17.871 white left medium yscale 1.17031 uniform 1564 920 "LAST"
+rect 1380.5 918 148 2 fill white
+rect 1600.5 918 148 2 fill white
+rect 1380.5 918 2 11 fill white
+rect 1746.5 918 2 11 fill white
+stretch-anchor none
+text 1068.758 1225.5 21.978 white left medium yscale 1.18587 uniform 1098 1225.5 "ATTN"
+compact 66 57 1867 1186
+compact-move edge107 12 0
+compact-hide shell
+compact-move nameplate 0 50

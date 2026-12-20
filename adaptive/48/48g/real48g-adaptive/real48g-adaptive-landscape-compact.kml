@@ -1,0 +1,7 @@
+Global
+	Title "Eric's Real HP 48G, Adaptive Landscape (Compact)"
+	Include "real48g-adaptive-landscape-global.kmi"
+	Compact
+End
+
+Include "real48gx-adaptive-body.kmi"
