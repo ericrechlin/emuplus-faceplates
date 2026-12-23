@@ -1,0 +1,301 @@
+# The LCD colours and the keys of Eric Rechlin's real71b-xl.kml, as the script has them.
+# The face draws the rest: the rectangles of the keys (their "key" lines), where a pressed
+# key lies, and the annunciators.
+Lcd
+	Color  1 113 113 109	# character color table
+	Color  2  98  98  94
+	Color  3  84  84  81
+	Color  4  70  70  67
+	Color  5  56  56  54
+	Color  6  42  42  40
+	Color  7  28  28  27
+	Color  8  14  14  13
+	Color  9   0   0   0	# default
+	Color 10   0   0   0
+	Color 11   0   0   0
+	Color 12   0   0   0
+	Color 13   0   0   0
+	Color 14   0   0   0
+	Color 15   0   0   0
+	Color 26 126 127 121	# background color table
+	Color 27 120 121 115
+	Color 28 114 115 109
+	Color 29 108 109 103
+	Color 30 102 103  97
+	Color 31  96  97  91
+End
+
+Button 401
+	Type 0
+	OutIn 0 32769
+End
+
+Button 101
+	Type 0
+	OutIn 3 1
+End
+
+Button 102
+	Type 0
+	OutIn 3 2
+End
+
+Button 103
+	Type 0
+	OutIn 3 4
+End
+
+Button 104
+	Type 0
+	OutIn 3 8
+End
+
+Button 105
+	Type 0
+	OutIn 3 16
+End
+
+Button 106
+	Type 0
+	OutIn 3 32
+End
+
+Button 107
+	Type 0
+	OutIn 3 64
+End
+
+Button 108
+	Type 0
+	OutIn 3 128
+End
+
+Button 109
+	Type 0
+	OutIn 3 256
+End
+
+Button 110
+	Type 0
+	OutIn 3 512
+End
+
+Button 111
+	Type 0
+	OutIn 3 1024
+End
+
+Button 112
+	Type 0
+	OutIn 3 2048
+End
+
+Button 113
+	Type 0
+	OutIn 3 4096
+End
+
+Button 114
+	Type 0
+	OutIn 3 8192
+End
+
+Button 201
+	Type 0
+	OutIn 2 1
+End
+
+Button 202
+	Type 0
+	OutIn 2 2
+End
+
+Button 203
+	Type 0
+	OutIn 2 4
+End
+
+Button 204
+	Type 0
+	OutIn 2 8
+End
+
+Button 205
+	Type 0
+	OutIn 2 16
+End
+
+Button 206
+	Type 0
+	OutIn 2 32
+End
+
+Button 207
+	Type 0
+	OutIn 2 64
+End
+
+Button 208
+	Type 0
+	OutIn 2 128
+End
+
+Button 209
+	Type 0
+	OutIn 2 256
+End
+
+Button 210
+	Type 0
+	OutIn 2 512
+End
+
+Button 211
+	Type 0
+	OutIn 2 1024
+End
+
+Button 212
+	Type 0
+	OutIn 2 2048
+End
+
+Button 213
+	Type 0
+	OutIn 2 4096
+End
+
+Button 214
+	Type 0
+	OutIn 2 8192
+End
+
+Button 301
+	Type 0
+	OutIn 1 1
+End
+
+Button 302
+	Type 0
+	OutIn 1 2
+End
+
+Button 303
+	Type 0
+	OutIn 1 4
+End
+
+Button 304
+	Type 0
+	OutIn 1 8
+End
+
+Button 305
+	Type 0
+	OutIn 1 16
+End
+
+Button 306
+	Type 0
+	OutIn 1 32
+End
+
+Button 307
+	Type 0
+	OutIn 1 64
+End
+
+Button 308
+	Type 0
+	OutIn 1 128
+End
+
+Button 309
+	Type 0
+	OutIn 1 256
+End
+
+Button 310
+	Type 0
+	OutIn 1 512
+End
+
+Button 311
+	Type 0
+	OutIn 1 1024
+End
+
+Button 312
+	Type 0
+	OutIn 1 2048
+End
+
+Button 313
+	Type 0
+	OutIn 1 4096
+End
+
+Button 314
+	Type 0
+	OutIn 1 8192
+End
+
+Button 402
+	Type 0
+	OutIn 0 2
+End
+
+Button 403
+	Type 0
+	OutIn 0 4
+End
+
+Button 404
+	Type 0
+	OutIn 0 8
+End
+
+Button 405
+	Type 0
+	OutIn 0 16
+End
+
+Button 406
+	Type 0
+	OutIn 0 32
+End
+
+Button 407
+	Type 0
+	OutIn 0 64
+End
+
+Button 408
+	Type 0
+	OutIn 0 128
+End
+
+Button 409
+	Type 0
+	OutIn 0 256
+End
+
+Button 411
+	Type 0
+	OutIn 0 1024
+End
+
+Button 412
+	Type 0
+	OutIn 0 2048
+End
+
+Button 413
+	Type 0
+	OutIn 0 4096
+End
+
+Button 414
+	Type 0
+	OutIn 0 8192
+End
