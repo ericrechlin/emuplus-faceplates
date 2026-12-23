@@ -1,0 +1,52 @@
+{
+  "adaptive": {
+    "28": {
+      "Faceplate-credits.md": "shared/28/CREDITS.md",
+      "README-TeX-Gyre-Heros.txt": "adaptive/28/28c/real28c-adaptive/README-TeX-Gyre-Heros.txt",
+      "GUST-FONT-LICENSE.txt": "adaptive/28/28c/real28c-adaptive/GUST-FONT-LICENSE.txt",
+      "LPPL-1.3c.txt": "adaptive/28/28c/real28c-adaptive/LPPL-1.3c.txt"
+    },
+    "42": {
+      "Faceplate-credits.md": "shared/42/CREDITS.md",
+      "adaptive-skins.txt": "adaptive/42/notices/README-ADAPTIVE-SKINS.txt",
+      "README-TeX-Gyre-Heros.txt": "adaptive/42/10b-new/real10b-new-adaptive/README-TeX-Gyre-Heros.txt",
+      "GUST-FONT-LICENSE.txt": "adaptive/42/10b-new/real10b-new-adaptive/GUST-FONT-LICENSE.txt",
+      "LPPL-1.3c.txt": "adaptive/42/10b-new/real10b-new-adaptive/LPPL-1.3c.txt"
+    },
+    "48": {
+      "Faceplate-credits.md": "shared/48/CREDITS.md",
+      "README-TeX-Gyre-Heros.txt": "adaptive/48/38g/real38g-adaptive/README-TeX-Gyre-Heros.txt",
+      "GUST-FONT-LICENSE.txt": "adaptive/48/38g/real38g-adaptive/GUST-FONT-LICENSE.txt",
+      "LPPL-1.3c.txt": "adaptive/48/38g/real38g-adaptive/LPPL-1.3c.txt",
+      "README-Bezel-Sans.txt": "adaptive/48/49gplus/real49gp-adaptive/README-Bezel-Sans.txt",
+      "OFL-Jost.txt": "adaptive/48/39g/real39g-adaptive/OFL-Jost.txt"
+    },
+    "71": {
+      "Faceplate-credits.md": "shared/71/CREDITS.md",
+      "ROMS-NOTICE.txt": "adaptive/71/71b/real71b-adaptive/ROMS-NOTICE.txt",
+      "README-TeX-Gyre-Heros.txt": "adaptive/71/71b/real71b-adaptive/README-TeX-Gyre-Heros.txt",
+      "GUST-FONT-LICENSE.txt": "adaptive/71/71b/real71b-adaptive/GUST-FONT-LICENSE.txt",
+      "LPPL-1.3c.txt": "adaptive/71/71b/real71b-adaptive/LPPL-1.3c.txt",
+      "OFL-Terminus.txt": "adaptive/71/71b/real71b-adaptive/OFL-Terminus.txt",
+      "LICENSE-Spleen.txt": "adaptive/71/71b/real71b-adaptive/LICENSE-Spleen.txt",
+      "OFL-Inconsolata.txt": "adaptive/71/71b/real71b-adaptive/OFL-Inconsolata.txt",
+      "OFL-JetBrainsMono.txt": "adaptive/71/71b/real71b-adaptive/OFL-JetBrainsMono.txt",
+      "OFL-Cascadia.txt": "adaptive/71/71b/real71b-adaptive/OFL-Cascadia.txt"
+    }
+  },
+  "photo": {
+    "28": {
+      "Faceplate-credits.md": "shared/28/CREDITS.md"
+    },
+    "42": {
+      "Faceplate-credits.md": "shared/42/CREDITS.md",
+      "photo-skins.txt": "photo/42/notices/README-PHOTO-SKINS.txt"
+    },
+    "48": {
+      "Faceplate-credits.md": "shared/48/CREDITS.md"
+    },
+    "71": {
+      "Faceplate-credits.md": "shared/71/CREDITS.md"
+    }
+  }
+}

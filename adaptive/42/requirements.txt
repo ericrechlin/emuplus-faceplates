@@ -1,0 +1,7 @@
+# Python packages for the skin generators and the skin checks (Python 3.11+).
+# Install with: python3 -m pip install -r adaptive/42/requirements.txt
+fonttools>=4.46
+Pillow>=10.0
+# Only for refreshing the nameplate outlines from a local design font
+# (adaptive/42/nameplate.py with a font path):
+freetype-py>=2.4
