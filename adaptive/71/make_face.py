@@ -526,19 +526,16 @@ def draw_case(f, compact_layout):
     f.rect(0, 1205, W, 7, 'gradient #00000030 #00000000 vertical' + GRAIN)
     f.rect(0, 1215, W, 4, 'fill #2e2a26' + GRAIN)
 
-
-def draw_corners(f, width, height, r):
-    """Outside the rounded case: the transparent colour of the KML. Compact crops
-    inside the case, past the corners, so its window is square."""
     f.raw('')
     f.raw('# Outside the rounded body: the transparent colour again')
-    c = r * (1 - 0.5522)                         # cubic control, from the edge
-    for name, x, y, sx, sy in (('top-left', 0, 0, 1, 1), ('top-right', width, 0, -1, 1),
-                               ('bottom-left', 0, height, 1, -1), ('bottom-right', width, height, -1, -1)):
-        f.raw('compact-group %s-corner' % name)
-        f.raw('path clear M %g %g C %g %g %g %g %g %g L %g %g' % (
-            x + sx * r, y, x + sx * c, y, x, y + sy * c, x, y + sy * r, x, y))
-    f.raw('compact-group none')
+    r = 15
+    for sx, sy in ((1, 1), (-1, 1), (1, -1), (-1, -1)):
+        cx, cy = (0 if sx > 0 else W), (0 if sy > 0 else H)
+        arc = []
+        for k in range(9):
+            t = k / 8.0 * np.pi / 2
+            arc.append((cx + sx * r * (1 - np.sin(t)), cy + sy * r * (1 - np.cos(t))))
+        f.path([arc + [(cx, cy)]], 'clear')     # with the corner itself, so that all of it is cleared
 
 
 def draw_display(f, dx=0, dy=0):
@@ -822,8 +819,6 @@ def generate_face(bmp, filename, compact_layout):
     draw_annunciators(f)
     draw_nameplate(f, bmp)
     draw_keys(f, bmp)
-    if not compact_layout:                      # Compact crops inside the case: square corners
-        draw_corners(f, W, H, 54)
     if compact_layout:
         f.raw('')
         f.raw('# Compact removes the separator and joins the display panel to the keyboard.')

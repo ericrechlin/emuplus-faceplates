@@ -136,6 +136,12 @@ rect 1500 1205 891 10 gradient #4f4e4d #6e6c6e horizontal texture grain 22 6 591
 rect 0 1205 2391 7 gradient #00000030 #00000000 vertical texture grain 22 6 5917 adaptive
 rect 0 1215 2391 4 fill #2e2a26 texture grain 22 6 5917 adaptive
 
+# Outside the rounded body: the transparent colour again
+path clear M 15.00 0.00 L 12.07 0.29 L 9.26 1.14 L 6.67 2.53 L 4.39 4.39 L 2.53 6.67 L 1.14 9.26 L 0.29 12.07 L 0.00 15.00 L 0.00 0.00
+path clear M 2376.00 0.00 L 2378.93 0.29 L 2381.74 1.14 L 2384.33 2.53 L 2386.61 4.39 L 2388.47 6.67 L 2389.86 9.26 L 2390.71 12.07 L 2391.00 15.00 L 2391.00 0.00
+path clear M 15.00 1219.00 L 12.07 1218.71 L 9.26 1217.86 L 6.67 1216.47 L 4.39 1214.61 L 2.53 1212.33 L 1.14 1209.74 L 0.29 1206.93 L 0.00 1204.00 L 0.00 1219.00
+path clear M 2376.00 1219.00 L 2378.93 1218.71 L 2381.74 1217.86 L 2384.33 1216.47 L 2386.61 1214.61 L 2388.47 1212.33 L 2389.86 1209.74 L 2390.71 1206.93 L 2391.00 1204.00 L 2391.00 1219.00
+
 # The display: 132 x 8 dots in the glass, as the Lcd block of the KML has them
 display 448 205 924 72 #9c9b8f #0a0a0a
 matrix 132 8
@@ -1743,9 +1749,3 @@ when key 414 1 text 2173.50 1033.38 58.41 wide_ink center ""
 stretch-anchor none
 text 2173.09 979.00 24.65 orange center "CONT"
 text 208.31 1120.00 25.27 white center "ATTN"
-
-# Outside the rounded body: the transparent colour again
-path clear M 54 0 C 24.1812 0 0 24.1812 0 54 L 0 0
-path clear M 2337 0 C 2366.82 0 2391 24.1812 2391 54 L 2391 0
-path clear M 54 1219 C 24.1812 1219 0 1194.82 0 1165 L 0 1219
-path clear M 2337 1219 C 2366.82 1219 2391 1194.82 2391 1165 L 2391 1219

@@ -1614,16 +1614,5 @@ when key 414 1 text 1336.00 1770.38 58.41 wide_ink center ""
 stretch-anchor none
 text 1335.59 1716.00 24.65 orange center "CONT"
 
-# Outside the rounded body: the transparent colour again
-compact-group top-left-corner
-path clear M 44 0 C 19.7032 0 0 19.7032 0 44 L 0 0
-compact-group top-right-corner
-path clear M 1492 0 C 1516.3 0 1536 19.7032 1536 44 L 1536 0
-compact-group bottom-left-corner
-path clear M 44 1930 C 19.7032 1930 0 1910.3 0 1886 L 0 1930
-compact-group bottom-right-corner
-path clear M 1492 1930 C 1516.3 1930 1536 1910.3 1536 1886 L 1536 1930
-compact-group none
-
 compact 48 22 1440 1858
 compact-collapse y 264 170

@@ -4,7 +4,7 @@ from pathlib import Path
 import sys
 
 from make_face import (BRUSHED, GRAIN, HERE, Bitmap, BUTTONS, CAP_HEIGHT, Face, KEY_BORDER, KEY_LEGENDS, ROW_TOPS,
-                       bitmap_cap, draw_annunciators, draw_corners, draw_display, draw_glass, draw_key_cap,
+                       bitmap_cap, draw_annunciators, draw_display, draw_glass, draw_key_cap,
                        draw_key_legends, draw_nameplate, face_header)
 
 WIDTH, HEIGHT = 1536, 1930  # Bottom clearance for ATTN beneath ON.
@@ -100,10 +100,8 @@ def generate(bmp):
         raise ValueError('portrait must place every HP-71B key exactly once')
     for key in keys:
         draw_key(f, bmp, *key)
-    draw_corners(f, WIDTH, HEIGHT, 44)
-    compact = (48, 22, 1440, HEIGHT - 72)
     f.raw('')
-    f.raw('compact %d %d %d %d' % compact)
+    f.raw(f'compact 48 22 1440 {HEIGHT - 72}')
     # Join the glass surround directly to the keyboard in Compact.
     f.raw('compact-collapse y 264 170')
     return '\n'.join(f.lines) + '\n'
