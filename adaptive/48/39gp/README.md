@@ -1,6 +1,6 @@
 # Eric’s Real HP 39g+
 
-Extract the Photo and Adaptive skin ZIPs beside Emu48.exe and supply the
+Extract the Photo and Adaptive skin ZIPs beside Emu48Plus.exe and supply the
 Model E firmware as `rom.39g`. File › New offers **Eric's Real HP 39g+, Photo**,
 **Adaptive** and **Adaptive (Compact)**. The Photo entry uses the Large Full skin with the updated chooser title and RGB 127 transparency key. All three layouts use Class 39,
 the standard `patch.39g`, the six touchscreen menu cells and the

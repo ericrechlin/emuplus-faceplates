@@ -1,6 +1,6 @@
 # Eric’s Real HP 48gII
 
-Extract the combined Adaptive ZIP beside Emu48.exe. Supply the model’s
+Extract the combined Adaptive ZIP beside Emu48Plus.exe. Supply the model’s
 firmware as `rom.49g` and choose **Eric's Real HP 48gII, Adaptive** or
 **Adaptive (Compact)** in File › New. The 49G, 49g+ and 50g also use this
 ROM filename. Keep each firmware in its own install or ROM directory.

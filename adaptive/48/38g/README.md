@@ -1,6 +1,6 @@
 # Eric’s Real HP 38G
 
-Extract either skin archive beside Emu48.exe and supply your HP 38G ROM as
+Extract either skin archive beside Emu48Plus.exe and supply your HP 38G ROM as
 `rom.38g`. File › New offers **Eric's Real HP 38G, Photo**, **Adaptive** and
 **Adaptive (Compact)** when both archives are installed.
 

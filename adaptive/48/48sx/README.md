@@ -1,6 +1,6 @@
 # Eric’s Real HP 48SX
 
-Extract the skin folder beside Emu48.exe. Supply your own SX ROM as
+Extract the skin folder beside Emu48Plus.exe. Supply your own SX ROM as
 `rom.48s` in the skin folder, beside the executable, or in your configured
 ROM directory. Select **Eric's Real HP 48SX, Photo**, **Adaptive** or
 **Adaptive (Compact)** in File › New.

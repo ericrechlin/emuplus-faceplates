@@ -1,7 +1,7 @@
 Emu42+ Photo skins
 ==================
 
-Extract this archive into the folder that holds Emu42.exe. Then choose a
+Extract this archive into the folder that holds Emu42Plus.exe. Then choose a
 calculator in File > New.
 
 ROMs

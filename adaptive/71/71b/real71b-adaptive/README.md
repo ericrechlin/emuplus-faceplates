@@ -25,7 +25,7 @@ face is and how Emu71+ shows one.
 | `make_fonts.py` | builds the font subsets from the generator's lettering inventory |
 | `real71b-adaptive-heros-*.ttf` | Regular, Bold and Medium subsets of TeX Gyre Heros with the RealCalcs keycap glyphs ([`FONTS.md`](FONTS.md)) |
 
-Extract `emu71plus-adaptive-skins-<version>.zip` into a folder beside `Emu71.exe`. The pack
+Extract `emu71plus-adaptive-skins-<version>.zip` into a folder beside `Emu71Plus.exe`. The pack
 includes `HP71B.ROM`. In **File → New**, choose an Adaptive
 skin. Each entry lists its LCD pixel ratio. The three compact entries include
 “compact” after the screen ratio. The chooser searches the configured Emu71+

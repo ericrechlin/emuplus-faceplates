@@ -1,6 +1,6 @@
 # Eric's Real HP 50g Blue
 
-Extract the combined Emu48+ Adaptive skin ZIP beside Emu48.exe. Supply your own
+Extract the combined Emu48+ Adaptive skin ZIP beside Emu48Plus.exe. Supply your own
 50g ROM as `rom.49g` in the skin folder or configured ROM directory. File › New
 offers **Eric's Real HP 50g Blue, Adaptive**, **Adaptive (Compact)**, **Adaptive Landscape** and
 **Adaptive Landscape (Compact)**. There is no Photo entry: the variant is a faceplate, not a photograph.
@@ -24,7 +24,7 @@ The colors follow the blue HP 50g in the photograph
 Wikimedia Commons (CC BY-SA 3.0), white-balanced to the paper beside the calculator.
 The photograph itself is not part of the skin.
 
-`python3 tests/check_skin_theme.py` compares the Blue faces with the 50g faces and reports
+`python3 adaptive/tests/48/check_skin_theme.py` compares the Blue faces with the 50g faces and reports
 any difference that is not a color.
 
 ## Regenerating the artwork

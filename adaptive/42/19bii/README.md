@@ -1,6 +1,6 @@
 # Eric's Real HP 19BII
 
-Put this folder alongside Emu42.exe. Supply your HP19BII.ROM in this
+Put this folder alongside Emu42Plus.exe. Supply your HP19BII.ROM in this
 folder or beside the executable. In File › New, choose Photo, Adaptive,
 or Adaptive (Compact).
 

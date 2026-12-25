@@ -1,6 +1,6 @@
 # Eric’s Real HP-42S
 
-Put this folder alongside `Emu42.exe`. Supply `HP42S.ROM` here or beside
+Put this folder alongside `Emu42Plus.exe`. Supply `HP42S.ROM` here or beside
 the executable. Choose a layout in **File › New**. The Full Adaptive layout has a raised,
 lined HP badge in a recessed well.
 

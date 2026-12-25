@@ -1,6 +1,6 @@
 # Eric's Real HP-28C skins
 
-Extract the skin folder alongside `Emu28.exe`. Put your `HP28C.ROM` beside
+Extract the skin folder alongside `Emu28Plus.exe`. Put your `HP28C.ROM` beside
 the executable or in the skin folder. Select a skin under **File › New**.
 The chooser also accepts the skin folder itself. **Allow Scaling** is on in the
 style settings unless you turned it off; **View › Zoom** needs it.

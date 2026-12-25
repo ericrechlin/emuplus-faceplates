@@ -1,6 +1,6 @@
 # Eric's Real HP-28S
 
-Put this folder alongside Emu42.exe. Supply your HP28S.ROM in this
+Put this folder alongside Emu42Plus.exe. Supply your HP28S.ROM in this
 folder or beside the executable. In File › New, choose Photo, Adaptive,
 or Adaptive (Compact).
 

@@ -1,7 +1,7 @@
 # Eric’s Real HP-28S and 19BII skins
 
 Extract `emu42plus-adaptive-skins-<version>.zip`, `emu42plus-photo-skins-<version>.zip` or both alongside
-`Emu42.exe`. Supply your own calculator ROMs in the same folder. **File › New**
+`Emu42Plus.exe`. Supply your own calculator ROMs in the same folder. **File › New**
 opens Adaptive by default. Adaptive (Compact) uses the same materials.
 Enable **Allow Scaling** to
 use **View › Zoom**. An Adaptive zoom of 1x draws one client pixel per LCD
@@ -76,15 +76,16 @@ python3 adaptive/42/make_pioneer_bert.py /path/to/realcalcs/42 /path/to/nonparei
 ```
 
 Use Nonpareil commit `dea36d4072086134b99555621b419b981e149c99` for the
-Voyager outlines. The nameplate generator uses the checked-in Eurostile
-outlines.
+Voyager outlines. The nameplate generator needs the Eurostile outlines of
+`nameplate-outlines.json`, which is not in the repository (see [the Adaptive
+faceplates](../README.md)).
 
 ## Opening documents that name a RealCalcs skin
 
 A document saved by Christoph's Emu42 with Eric Rechlin's RealCalcs skin
 `real14b50th-xxxl.kml` or `real32siinew-xxxl.kml` opens with the renamed
 `real14b-50th-xxxl` or `real32sii-new-xxxl` script when the RealCalcs file
-itself is not installed: flat beside Emu42.exe or in the package folder of
+itself is not installed: flat beside Emu42Plus.exe or in the package folder of
 that name. File › Save records the resolved path.
 
 ## Staging open test

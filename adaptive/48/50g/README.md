@@ -1,6 +1,6 @@
 # Eric’s Real HP 50g
 
-Extract either combined Emu48+ skin ZIP beside Emu48.exe. Supply your own
+Extract either combined Emu48+ skin ZIP beside Emu48Plus.exe. Supply your own
 50g ROM as `rom.49g` in the skin folder or configured ROM directory. File › New
 offers **Eric's Real HP 50g, Photo**, **Adaptive**, **Adaptive (Compact)**, **Adaptive Landscape** and **Adaptive Landscape (Compact)**
 when both archives are installed.

@@ -1,6 +1,6 @@
 # Eric’s Real HP-14B
 
-Put this folder alongside `Emu42.exe` and supply `HP14B.ROM` here or
+Put this folder alongside `Emu42Plus.exe` and supply `HP14B.ROM` here or
 beside the executable. **File › New** offers Photo, Adaptive, and Adaptive
 (Compact). Both Adaptive layouts retain the Photo keyboard mappings.
 Compact starts just above the screen and removes the band between the

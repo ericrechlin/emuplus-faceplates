@@ -1,6 +1,6 @@
 # Eric’s Real HP 48GX
 
-Extract this folder beside Emu48.exe. Supply your HP 48GX ROM as
+Extract this folder beside Emu48Plus.exe. Supply your HP 48GX ROM as
 `rom.48g` in the skin folder, beside the executable, or in your configured
 ROM directory. In File › New, select **Eric's Real HP 48GX, Photo**,
 **Eric's Real HP 48GX, Adaptive** or **Eric's Real HP 48GX, Adaptive (Compact)**.

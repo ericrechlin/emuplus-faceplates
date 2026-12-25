@@ -1,6 +1,6 @@
 # Eric’s Real HP 49g+
 
-Extract the Photo and Adaptive skin ZIPs beside Emu48.exe. Supply the HP 49g+ ROM as `rom.49g`. File › New offers **Eric's Real HP 49g+, Photo**, **Adaptive**, **Adaptive (Compact)**, **Adaptive Landscape** and **Adaptive Landscape (Compact)**. The 49g+ and 50g KMLs both use that ROM filename. Use separate install folders when switching between their firmware images.
+Extract the Photo and Adaptive skin ZIPs beside Emu48Plus.exe. Supply the HP 49g+ ROM as `rom.49g`. File › New offers **Eric's Real HP 49g+, Photo**, **Adaptive**, **Adaptive (Compact)**, **Adaptive Landscape** and **Adaptive Landscape (Compact)**. The 49g+ and 50g KMLs both use that ROM filename. Use separate install folders when switching between their firmware images.
 
 Emu48+ recognizes the 49G 1.19-6 and the 2.10 and 2.15 ROM images by
 SHA-256 over their unpacked nibbles. On a match, the skin disables automatic

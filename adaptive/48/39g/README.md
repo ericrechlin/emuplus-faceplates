@@ -1,6 +1,6 @@
 # Eric’s Real HP 39G
 
-Extract the Photo and Adaptive skin archives beside Emu48.exe and supply the Model E firmware as `rom.39g`. File › New offers **Eric's Real HP 39G, Photo**, **Adaptive** and **Adaptive (Compact)**. All three use Eric Rechlin’s Large Full Model E wiring, Class 39, six touchscreen menu cells and the original keyboard include.
+Extract the Photo and Adaptive skin archives beside Emu48Plus.exe and supply the Model E firmware as `rom.39g`. File › New offers **Eric's Real HP 39G, Photo**, **Adaptive** and **Adaptive (Compact)**. All three use Eric Rechlin’s Large Full Model E wiring, Class 39, six touchscreen menu cells and the original keyboard include.
 
 The Adaptive layouts share the HP 49G case, keyboard moulds, travel and metallic finish. The four-path emblem comes from the 49G Hewlett-Packard wordmark. The model name uses positioned Bookman Old Style Bold Italic outlines. The key legends use the 49G’s custom glyphs and Jost Italic. The keyboard and its ink colours follow Eric’s Real Calcs Large skin.
 

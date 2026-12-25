@@ -1,6 +1,6 @@
 # Eric’s Real HP 40gs
 
-Extract the Emu48+ skin packages beside Emu48.exe and supply the Model E firmware as `rom.39g`. File › New offers **Eric's Real HP 40gs, Photo**, **Adaptive** and **Adaptive (Compact)**. All three use Eric Rechlin’s Class 40 wiring, keyboard mapping and ROM patch.
+Extract the Emu48+ skin packages beside Emu48Plus.exe and supply the Model E firmware as `rom.39g`. File › New offers **Eric's Real HP 40gs, Photo**, **Adaptive** and **Adaptive (Compact)**. All three use Eric Rechlin’s Class 40 wiring, keyboard mapping and ROM patch.
 
 The Photo entry preserves the Large Full photograph and pressed sprites. Both Adaptive layouts use the 39g+ keyboard geometry, 48gII display, 50g emblem and Jost lettering.
 

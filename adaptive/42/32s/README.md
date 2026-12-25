@@ -1,6 +1,6 @@
 # Eric’s Real HP-32S
 
-Put this folder alongside `Emu42.exe` and supply `HP32S.ROM` here or beside
+Put this folder alongside `Emu42Plus.exe` and supply `HP32S.ROM` here or beside
 the executable. **File › New** offers Photo, Adaptive, and Adaptive (Compact).
 
 Both Adaptive layouts preserve the 32S keyboard mapping and the twelve
