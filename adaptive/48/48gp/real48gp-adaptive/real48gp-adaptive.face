@@ -915,7 +915,7 @@ when key 54 0 rect 707 1519 13 57 radius 6 gradient #02020270 #02020200 horizont
 when key 54 0 rect 788 1519 11 56 radius 5 gradient #99999900 #99999942 horizontal
 # artwork primary
 stretch-anchor 754.0 1548
-when key 54 0 text 727.016 1547.500 32.258 white left bold yscale 1.23320 uniform 760.0 1547.5 "DEL"
+when key 54 0 text 721.016 1547.500 32.258 white left bold yscale 1.23320 uniform 754 1547.5 "DEL"
 stretch-anchor none
 when key 54 1 rect 704 1511 100 75 radius 14 gradient #35423f #111a19
 when key 54 1 rect 707 1515 94 66 radius 11 gradient #24302e #192423
@@ -924,7 +924,7 @@ when key 54 1 rect 707 1519 13 57 radius 6 gradient #02020270 #02020200 horizont
 when key 54 1 rect 788 1519 11 56 radius 5 gradient #99999900 #99999942 horizontal
 # artwork primary
 stretch-anchor 754.0 1548
-when key 54 1 text 727.016 1547.500 32.258 white left bold yscale 1.23320 uniform 760.0 1547.5 "DEL"
+when key 54 1 text 721.016 1547.500 32.258 white left bold yscale 1.23320 uniform 754 1547.5 "DEL"
 stretch-anchor none
 # artwork legend
 stretch-anchor 754.375 1478

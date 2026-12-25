@@ -1,5 +1,9 @@
 # Changelog of the Adaptive faceplates
 
+## 1.1
+
+- HP 48G, 48G+ and 48GX: the DEL legend is centered on its key.
+
 ## 1.0
 
 The first release, with these faceplates:

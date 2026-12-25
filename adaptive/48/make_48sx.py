@@ -174,7 +174,7 @@ SHIFT_OFFSET = {
 }
 
 
-def centre_print(start, dx, anchors=False):
+def centre_print(start, dx, anchors=False, limit=CENTRING):
     """Move the print added since start across by dx, if it is within
     CENTRING units of centre.
 
@@ -182,7 +182,7 @@ def centre_print(start, dx, anchors=False):
     sits up to seven units right of the centre of its KML key; its stretch
     anchor stays at the centre of the key. The print above a key moves
     with its stretch anchors."""
-    if abs(dx) > CENTRING:
+    if abs(dx) > limit:
         return
     keep = ('#', 'stretch-anchor none') if anchors else ('#', 'stretch-anchor')
     f.lines[start:] = ['\n'.join(line if line.startswith(keep) else translate(line, (dx, 0))
@@ -641,7 +641,10 @@ for code, block in keys:
                 elif label == 'ON':
                     restyle(label)
         if code != 26:      # NXT is already placed
-            centre_print(start, own_mid - (ink_span[0]+ink_span[1])/2)
+            # DEL is a plain word on a plain cap: centred even where the GX's photo
+            # has it further off than CENTRING.
+            centre_print(start, own_mid - (ink_span[0]+ink_span[1])/2,
+                         limit=2*CENTRING if code == 54 else CENTRING)
             shift_print(start, move, keep=('#', 'stretch-anchor'))     # the cap's anchor stays
         if isinstance(move, float) and move:     # written like the print moved with it
             f.lines[start:] = [re.sub(r'^(stretch-anchor )(\d+)( )', r'\1\2.0\3', line)
