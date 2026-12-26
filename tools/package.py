@@ -77,13 +77,15 @@ def write(bundle, name, data, epoch, mode=0o644):
     bundle.writestr(info, data, compress_type=ZIP_DEFLATED)
 
 
-def faceplates(number, style):
+def faceplates(number, style, allowed):
     """{file name: the repository files with these contents} of one faceplate ZIP."""
     layout = Layout(number)
     skins, files = layout.view(), {}
 
     def collect(path):
         origin = layout.origin(path)
+        if origin not in allowed:
+            raise SystemExit(f'{origin}: missing from the source list')
         origins = files.setdefault(path.name, [])
         if origin in origins:
             return
@@ -96,13 +98,16 @@ def faceplates(number, style):
                 collect(path.with_name(name))
 
     for script in sorted(skins.glob('real*/*.kml')):
+        if layout.origin(script) not in allowed:
+            continue
         terminal = '-terminal' in script.stem
         if ('-adaptive' in script.stem or terminal) == (style == 'adaptive'):
             collect(script)
             for name in TERMINAL_FILES if terminal else ():
                 collect(script.with_name(name))
             for text in script.parent.glob('*.txt') if style == 'adaptive' else ():
-                collect(text)
+                if layout.origin(text) in allowed:
+                    collect(text)
     if number in READ_FIRST:
         name, source = READ_FIRST[number](style)
         files[name] = [ROOT / source]
@@ -114,14 +119,24 @@ def notices(number, style):
 
 
 def source_files(style):
-    """The files of one source ZIP: everything but the other kind of faceplates."""
+    """Only tracked files, or the list that travelled with this source ZIP."""
     if in_git():
-        names = [ROOT / name for name in git('ls-files', '-z').decode().split('\0') if name]
+        names = git('ls-files', '-z').decode().split('\0')
     else:
-        names = [path for path in ROOT.rglob('*') if path.is_file() and '__pycache__' not in path.parts
-                 and path.relative_to(ROOT).parts[0] not in ('build', 'dist')]
-    other = [ROOT / s for s in STYLES if s != style]
-    return sorted(path for path in names if not any(path.is_relative_to(o) for o in other))
+        manifest = ROOT / style / 'SOURCES.txt'
+        if not manifest.is_file():
+            raise SystemExit(f'Unpack the source ZIP again: {manifest} is missing.')
+        names = manifest.read_text(encoding='utf-8').splitlines()
+    paths = []
+    for name in names:
+        if not name or any(name.startswith(other + '/') for other in STYLES if other != style):
+            continue
+        path = ROOT / name
+        if (not path.is_relative_to(ROOT) or path.resolve() != path or not path.is_file()
+                or name.endswith('nameplate-outlines.json') or name == f'{style}/SOURCES.txt'):
+            raise SystemExit(f'Cannot package source file {name!r}')
+        paths.append(path)
+    return sorted(paths)
 
 
 def version(style):
@@ -129,6 +144,8 @@ def version(style):
 
 
 def package(style, destination):
+    paths = source_files(style)
+    allowed = set(paths)
     folder = destination / f'{style}-{version(style)}'
     folder.mkdir(parents=True, exist_ok=True)
     if any(folder.iterdir()):
@@ -136,18 +153,19 @@ def package(style, destination):
     made = []
     for number in EMULATORS:
         made.append(folder / f'emu{number}plus-{style}-skins-{version(style)}.zip')
-        files = faceplates(number, style)
+        files = faceplates(number, style, allowed)
         with ZipFile(made[-1], 'w') as bundle:
             for name, origins in [*sorted(files.items()), *notices(number, style).items()]:
                 write(bundle, name, origins[0].read_bytes(), max(map(changed, origins)))
         print(f'{made[-1].name}: {len(files)} files, {sum(n.endswith(".kml") for n in files)} entries in File > New')
     made.append(folder / f'emuplus-{style}-skins-{version(style)}-source.zip')
     with ZipFile(made[-1], 'w') as bundle:
-        paths = source_files(style)
+        listing = ''.join(path.relative_to(ROOT).as_posix() + '\n' for path in paths)
+        write(bundle, f'{TOP}/{style}/SOURCES.txt', listing.encode('utf-8'), max(map(changed, paths)))
         for path in paths:
             write(bundle, f'{TOP}/{path.relative_to(ROOT).as_posix()}', path.read_bytes(), changed(path),
                   0o755 if path.stat().st_mode & 0o100 else 0o644)
-    print(f'{made[-1].name}: {len(paths)} files')
+    print(f'{made[-1].name}: {len(paths) + 1} files')
     (folder / 'SHA256SUMS').write_text(''.join(
         f'{hashlib.sha256(path.read_bytes()).hexdigest()}  {path.name}\n' for path in made))
     return made

@@ -64,6 +64,9 @@ The check of the 48 generators needs more than the other checks:
 
 - the inputs from outside that `adaptive/tests/48/check_generators.py` lists.
 
+In the source ZIP, `adaptive/SOURCES.txt` lists the files used for repacking. Edits to those files are included.
+Local files such as calculator saves are left out.
+
 In an unpacked source package every file has the date of its own last change, and the packages are made with these dates.
 Use a program that keeps them, such as `unzip`.
 

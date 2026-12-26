@@ -104,6 +104,25 @@ def compare(archive, released):
     return len(faces[0]), texts, moved
 
 
+def check_repack(source, work):
+    """An edited listed file belongs to the repack. Local working files do not."""
+    root = unpack(source, work / 'edited')
+    face = next((root / 'adaptive/48/48gx').glob('*/*-adaptive.face'))
+    face.write_bytes(face.read_bytes() + b'# edit\n')
+    extras = ['notes.e42', 'adaptive/42/nameplate-outlines.json', 'adaptive/48/48sx-nameplate-outlines.json',
+              'local.ROM', 'backup.kml~', (face.parent / 'notes.txt').relative_to(root).as_posix()]
+    for name in extras:
+        (root / name).write_bytes(b'private')
+    repacked = make(root, work / 'repacked')
+    with ZipFile(next(path for path in repacked.values() if path.name == source.name)) as bundle:
+        prefix = 'emuplus-faceplates/'
+        assert bundle.read(prefix + face.relative_to(root).as_posix()) == face.read_bytes()
+        unexpected = [name for name in extras if prefix + name in bundle.namelist()]
+        assert not unexpected, unexpected
+    with ZipFile(next(path for path in repacked.values() if path.name.startswith('emu48plus-'))) as bundle:
+        assert bundle.read(face.name) == face.read_bytes() and 'notes.txt' not in bundle.namelist()
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument('--released', type=Path)
@@ -120,6 +139,8 @@ def main():
                 check_times(source, {info.filename: entry_time(info) for info in bundle.infolist()})
             again = make(unpack(source, work / f'source-{style}'), work / f'again-{style}')
             same(own, again, f'made from {source.name}')
+            if style == 'adaptive':
+                check_repack(source, work)
         print(f'{len(first)} files: twice the same, and the same from the source packages')
         for number in EMULATORS:
             for style in styles:
