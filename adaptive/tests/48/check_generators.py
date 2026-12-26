@@ -64,6 +64,13 @@ def check(name, commands):
             shutil.copytree(ROOT / folder, copy / folder, ignore=shutil.ignore_patterns('__pycache__'))
         subprocess.run([sys.executable, '-B', copy / 'tools/skin_layout.py', '48', view],
                        check=True, stdout=subprocess.DEVNULL)
+        if name == 'make_landscape.py':
+            # An unchanged face alone cannot tell us that the driver visited it.
+            portraits = list((copy / 'adaptive/48').glob('*/*/*-adaptive.face'))
+            assert len(portraits) == 16
+            for portrait in portraits:
+                partner = portrait.with_name(portrait.stem + '-landscape.face')
+                partner.write_bytes(b'stale landscape\n')
         for script, *arguments in commands:
             run = subprocess.run([sys.executable if script == 'make_landscape.py' else PYTHON, '-B',
                                   copy / 'adaptive/48' / script, *(a.format(view=view) for a in arguments)],

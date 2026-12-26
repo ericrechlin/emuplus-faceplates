@@ -3,6 +3,7 @@
 Run directly to rebuild the landscapes from the committed portraits.
 No source photos or outline fonts are needed.
 """
+from decimal import Decimal
 from math import exp
 from pathlib import Path
 
@@ -15,7 +16,7 @@ KEYPAD = (954, -988)
 BADGE = (954, 0)
 
 
-def translate(line, offset):
+def translate(line, offset, *, keep_x=False, keep_label=False):
     """Move geometry, including path controls, per-key covers and stretch pivots."""
     words = line.split()
     start = 4 if words[0] == 'when' else 0
@@ -24,7 +25,14 @@ def translate(line, offset):
     def point(index):
         for axis, shift in enumerate(offset):
             if shift:
-                words[index + axis] = f'{float(words[index + axis]) + shift:.6f}'.rstrip('0').rstrip('.')
+                value = words[index + axis]
+                # The graph uses fixed decimals. On the keypad only the
+                # single trailing .0 on whole-number X positions is retained.
+                fixed_x = keep_x and axis == 0 and (offset == BADGE or value.endswith('.0'))
+                if fixed_x or (keep_label and index == start + 1):
+                    words[index + axis] = str(Decimal(value) + shift)
+                else:
+                    words[index + axis] = f'{float(value) + shift:.6f}'.rstrip('0').rstrip('.')
 
     if command in ('rect', 'ellipse', 'text', 'display', 'stretch-anchor') and words[start+1] != 'none':
         point(start+1)
@@ -49,7 +57,7 @@ def translate(line, offset):
     return ' '.join(words)
 
 
-def case48(source):
+def case48(source, model):
     """Widen the case, stepping the upper faceplate down beneath the menu row."""
     def rect(prefix, geometry):
         original = next(line for line in source if line.startswith('rect ' + prefix + ' '))
@@ -64,7 +72,9 @@ def case48(source):
         art.append(rect(prefix, geometry))
     if '# artwork alignment' in source:
         i = source.index('# artwork alignment')
-        art.extend(source[i:source.index('stretch-anchor none', i)+1])
+        # The 48S draws the alignment mark before the inset rim.
+        position = len(art) - (model == '48s')
+        art[position:position] = source[i:source.index('stretch-anchor none', i)+1]
     art.extend(['compact-group none', rect('52 42', '52 42 1895 1208'),
                 rect('53 43', '53 43 1893 419'),
                 rect('53 852', '53 435 951 327'),
@@ -90,11 +100,15 @@ def case38():
     ]
 
 
-def landscape(source, is38):
+def landscape(source, model):
+    is38 = model == '38g'
+    # Keep the original decimal precision of the 48G and 48G+ artwork
+    # and the ON label on all three variants that share a folder.
+    g_series = model in ('48g', '48gp')
     first_rect = next(i for i, line in enumerate(source) if line.startswith('rect '))
     art = source[:first_rect]
     art[art.index('size 1045 2326')] = 'size 1999 1314'
-    art.extend(case38() if is38 else case48(source))
+    art.extend(case38() if is38 else case48(source, model))
     # Screen bevel and nameplate are independent on all three models.
     bevel = 'rect 54 169 ' if is38 else 'rect 85 199 '
     start = next(i for i, line in enumerate(source) if line.startswith(bevel))
@@ -104,7 +118,11 @@ def landscape(source, is38):
     end = source.index('compact-group none', nameplate)
     if not is38:
         art.append('compact-group nameplate')   # lowered in Compact: the shell above it is hidden there
-    art.extend(translate(line, BADGE) for line in source[nameplate+1:end])
+    keep_x = False
+    for line in source[nameplate+1:end]:
+        if line.startswith('# artwork '):
+            keep_x = g_series and line in ('# artwork graph', '# artwork description: 32K RAM')
+        art.append(translate(line, BADGE, keep_x=keep_x))
     if not is38:
         art.append('compact-group none')
     offset = LCD
@@ -134,7 +152,8 @@ def landscape(source, is38):
         elif offset == LCD and (line.startswith('text ') or line == '# artwork legend'):
             # The standalone CANCEL, ATTN and LAST legends follow the LCD hits.
             offset = KEYPAD
-        art.append(translate(line, offset))
+        on_label = (g_series or model == '48s') and line.startswith('when key 91 ') and ' text ' in line
+        art.append(translate(line, offset, keep_x=g_series and offset == KEYPAD, keep_label=on_label))
     if is38:
         art.append('compact 48 34 1912 1228')
     else:
@@ -359,7 +378,7 @@ def write_landscape(skin, prefix):
         compact_left = 99 if skin.name in ('real39gp-l', 'real39gs-l', 'real40gs-l') else 72
         wide = landscape50(source, compact_left)
     else:
-        wide = landscape(source, '38g' in prefix)
+        wide = landscape(source, prefix.removeprefix('real').removesuffix('-adaptive'))
     (skin / (partner + '.face')).write_text(wide, encoding='utf-8')
     # Both orientations run the original button program. Keep the portrait
     # entry points intact and derive both Global includes from one source.
@@ -379,8 +398,6 @@ def write_landscape(skin, prefix):
 
 
 if __name__ == '__main__':
-    skins = layout.stage()
-    for size, models in [('xxxl', ('48sx', '48gx', '38g', '49gp', '50g', '50gblue', '49g')),
-                         ('l', ('48gii', '39gp', '39gs', '40gs', '39g', '40g'))]:
-        for model in models:
-            write_landscape(skins / f'real{model}-{size}', f'real{model}-adaptive')
+    # The SX and GX folders also hold the S, G and G+ portraits.
+    for portrait in sorted(layout.stage().glob('real*/*-adaptive.face')):
+        write_landscape(portrait.parent, portrait.stem)
