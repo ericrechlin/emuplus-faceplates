@@ -60,6 +60,27 @@ resource.setrlimit(resource.RLIMIT_FSIZE, (256, 256))
         self.assertEqual(run.returncode, 2)
         self.assertEqual(self.face.read_bytes(), b'original' * 128)
 
+    def test_external_edit_to_input(self):
+        run = self.run_generator("face.write_bytes(b'edited')")
+        self.assertEqual(run.returncode, 0, run.stderr)
+        self.assertEqual(self.face.read_bytes(), b'edited')
+
+    def test_external_edit_to_output(self):
+        run = self.run_generator("""
+copy.write_bytes(b'generated')
+face.write_bytes(b'edited')
+(stage / 'real48gx-xxxl/real48gx-adaptive-new.txt').write_bytes(b'new')
+""")
+        self.assertNotEqual(run.returncode, 0)
+        self.assertIn(self.face.name, run.stderr)
+        self.assertEqual(self.face.read_bytes(), b'edited')
+        self.assertFalse(self.face.with_name('real48gx-adaptive-new.txt').exists())
+
+    def test_deleted_output(self):
+        run = self.run_generator("copy.write_bytes(b'generated')\nface.unlink()")
+        self.assertNotEqual(run.returncode, 0)
+        self.assertFalse(self.face.exists())
+
 
 if __name__ == '__main__':
     unittest.main()

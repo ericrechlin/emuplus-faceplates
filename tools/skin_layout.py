@@ -17,6 +17,7 @@ import sys
 import tempfile
 from contextlib import ExitStack
 from functools import cached_property
+from hashlib import sha256
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -193,6 +194,8 @@ class Layout:
         directory = Path(tempfile.mkdtemp(prefix=f'skins-{self.number}-'))
         self._discard = atexit.register(lambda: shutil.rmtree(directory, ignore_errors=True))
         self._origins = self.assemble(directory)
+        self._original = {path: sha256(path.read_bytes()).digest()
+                          for path in directory.rglob('*') if path.is_file()}
         self._stage = directory
         return directory
 
@@ -206,15 +209,15 @@ class Layout:
     def _keep(self, stage, origins):
         """Put what a generator wrote into the view back where it belongs.
 
-        Several views can hold the same shared file, so only the copies that differ from the
-        checked-in file count. Nothing is written if two of them were changed differently.
+        Several views can hold the same shared file. Only edits to the staged
+        copies count. Refuse conflicts with another copy or an outside save.
         """
         written = {}        # path in the repository: (new contents, the copy they come from)
         clashes = []
 
         def keep(path, target):
             data = path.read_bytes()
-            if target.is_file() and target.read_bytes() == data:
+            if self._original.get(path) == sha256(data).digest():
                 return
             if written.setdefault(target, (data, path))[0] != data:
                 clashes.append((target, written[target][1], path))
@@ -239,6 +242,12 @@ class Layout:
             raise SystemExit(f'Nothing was written back. The files are in {stage}')
         with ExitStack() as stack:
             ready = {target: prepare(stack, target, data) for target, (data, _) in written.items()}
+            # Check all destinations after the slow writes, before replacing any.
+            for target, (_, path) in written.items():
+                current = sha256(target.read_bytes()).digest() if target.is_file() else None
+                if target.is_symlink() or current != self._original.get(path):
+                    raise SystemExit(f'{target}: changed during generation. Nothing was written back. '
+                                     f'The generated files are in {stage}')
             for target, temporary in ready.items():
                 temporary.replace(target)
                 print('wrote', target.relative_to(ROOT))
