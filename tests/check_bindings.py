@@ -71,8 +71,21 @@ def check_28(read):
     print('28C and 28S: division, braces and quotes on the German, UK and US maps')
 
 
+def check_bert(read):
+    script = read('42', 'common', 'keyb10b.kmi')
+    # The 20S and 21S share this map. Only the 20S has HEX mode.
+    normal = [[12], [], [24], [], [51, 32], []]
+    for memory in ({}, {0xa022: 7}):
+        assert [stroke(script, k, memory=memory) for k in range(65, 71)] == normal
+    assert stroke(script, 69, memory={0xa002: 8}) == [32]
+    letters = [stroke(script, k, memory={0xa022: 8}) for k in range(65, 71)]
+    assert letters == [stroke(script, k) for k in range(112, 118)] == [[n] for n in range(11, 17)], letters
+    print('20S HEX: ABCDEF matches F1 to F6, normal 20S and 21S shortcuts preserved')
+
+
 if __name__ == '__main__':
     def read(family, folder, name):
         return (ROOT / 'shared' / family / folder / name).read_text('latin1')
 
     check_28(read)
+    check_bert(read)
