@@ -504,6 +504,18 @@ Scancode 203	# ^
 	End
 End
 
+Scancode 205	# "
+	IfPressed 205
+		IfMem 786702 1 1
+		Else
+			Press 21
+			Release 21
+		End
+		Press 153
+		Release 153
+	End
+End
+
 Scancode 219	# [
 	IfPressed 219
 		IfPressed 16

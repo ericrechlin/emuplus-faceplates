@@ -42,6 +42,7 @@ def main():
     # name: (command, emulator whose painter it needs)
     checks = {'packages': (['tests/check_packages.py', *(['--released', str(arguments.released)] if arguments.released else [])], None),
               'layout': (['tests/check_layout.py'], None),
+              'PC keys': (['tests/check_bindings.py'], None),
               '42 key codes': (['tests/42/check_key_codes.py'], None)}
     if (ROOT / 'adaptive').is_dir():
         a = 'adaptive/tests'

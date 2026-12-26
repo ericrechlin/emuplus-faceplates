@@ -148,7 +148,11 @@ Scancode 55	# 7
 		IfPressed 18
 			SetFlag 3
 		Else
-			Map 55 42
+			IfPressed 16
+				SetFlag 12
+			Else
+				Map 55 42
+			End
 		End
 	Else
 		IfFlag 3
@@ -156,7 +160,13 @@ Scancode 55	# 7
 			Press 154
 			Release 154
 		Else
-			Map 55 42
+			IfFlag 12
+				ResetFlag 12
+				Press 45
+				Release 45
+			Else
+				Map 55 42
+			End
 		End
 	End
 End
@@ -554,6 +564,18 @@ Scancode 203	# ^
 		End
 		Press 55
 		Release 55
+	End
+End
+
+Scancode 205	# "
+	IfPressed 205
+		IfMem 323850 1 1
+		Else
+			Press 21
+			Release 21
+		End
+		Press 153
+		Release 153
 	End
 End
 
