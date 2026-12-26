@@ -8,6 +8,7 @@ from skin_layout import Layout, main
 
 _layout = Layout('71')
 SKINS, view, stage = _layout.SKINS, _layout.view, _layout.stage
+finish = _layout.finish
 
 if __name__ == '__main__':
     main('71')

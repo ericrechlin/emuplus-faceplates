@@ -3,6 +3,7 @@
 from pathlib import Path
 import sys
 
+import layout
 from make_face import (BRUSHED, GRAIN, HERE, Bitmap, BUTTONS, CAP_HEIGHT, Face, KEY_BORDER, KEY_LEGENDS, ROW_TOPS,
                        bitmap_cap, draw_annunciators, draw_display, draw_glass, draw_key_cap,
                        draw_key_legends, draw_nameplate, face_header)
@@ -112,3 +113,4 @@ if __name__ == '__main__':
         sys.exit('usage: make_portrait.py /path/to/real71b-xl.png')
     (Path(HERE) / 'real71b-adaptive-portrait.face').write_text(
         generate(Bitmap(sys.argv[1])), encoding='utf-8')
+    layout.finish()

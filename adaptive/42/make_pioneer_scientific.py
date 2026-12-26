@@ -18,6 +18,7 @@ from make_42s import (ANGLE_BOX, ANN_INK,
                       OPERATORS, PRIMARY_HEIGHT, SHIFT_CAP_HEIGHT, ScreenBezel, add_compact_layout, copy_pioneer_fonts, draw_case,
                       draw_pioneer_emblem, draw_shift_power, draw_shift_text, fit_glyph,
                       shift_text_width, write_ann_font)
+import layout
 from make_face import (HERE, coords, draw_triangle,
                        font, photo_kml_bytes, read_blocks, write_kml)
 from make_fonts import EXCHANGE, source
@@ -436,3 +437,4 @@ if __name__ == '__main__':
     generate(args.model, args.reference, args.nonpareil_tools, args.destination, '-recessed')
     if args.model == '32s':
         generate(args.model, args.reference, args.nonpareil_tools, args.destination, '-50th')
+    layout.finish()

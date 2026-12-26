@@ -12,10 +12,10 @@ by itself. A generator needs both.
     python3 tools/skin_layout.py 42 [DIR]      writes the view (default: build/skins/42)
 """
 import atexit
-import os
 import shutil
 import sys
 import tempfile
+from contextlib import ExitStack
 from functools import cached_property
 from pathlib import Path
 
@@ -114,11 +114,23 @@ VIEWS['71'] = {
 EMULATORS = tuple(VIEWS)
 
 
+def prepare(stack, target, data):
+    """Close a complete sibling file before touching the destination."""
+    with tempfile.NamedTemporaryFile(dir=target.parent, delete=False) as output:
+        temporary = Path(output.name)
+        stack.callback(temporary.unlink, missing_ok=True)
+        output.write(data)
+    if target.is_file():
+        shutil.copymode(target, temporary)
+    return temporary
+
+
 class Layout:
     def __init__(self, number):
         self.number = number
         self.views = VIEWS[number]
         self.SKINS = ROOT / 'adaptive' / number      # the generators are here
+        self._stage = None
 
     def folders(self, name):
         found = [ROOT / part / self.number / name for part in PARTS]
@@ -170,19 +182,26 @@ class Layout:
         """The checked-in file behind a file of the view."""
         return ROOT / self.origins[path.parent.name, path.name]
 
-    @cached_property
-    def _stage(self):
+    def stage(self):
+        """Private working copy. Call finish() only after successful generation."""
+        if self._stage is not None:
+            return self._stage
         absent = [style for style in STYLES if not (ROOT / style / self.number).is_dir()]
         if absent:
             raise SystemExit('A generator needs both kinds of faceplates. Unpack the source package for '
                              f'{absent[0]} over this one.')
         directory = Path(tempfile.mkdtemp(prefix=f'skins-{self.number}-'))
-        atexit.register(self._keep, directory, self.assemble(directory))
+        self._discard = atexit.register(lambda: shutil.rmtree(directory, ignore_errors=True))
+        self._origins = self.assemble(directory)
+        self._stage = directory
         return directory
 
-    def stage(self):
-        """A private view for a generator; what it changes is written back when it ends."""
-        return self._stage
+    def finish(self):
+        """Write back on the normal path, so a failure reaches the caller."""
+        if self._stage is not None:
+            atexit.unregister(self._discard)
+            stage, self._stage = self._stage, None
+            self._keep(stage, self._origins)
 
     def _keep(self, stage, origins):
         """Put what a generator wrote into the view back where it belongs.
@@ -217,13 +236,12 @@ class Layout:
             for target, first, second in clashes:
                 print(f'{target.relative_to(ROOT)}: changed differently in {first.parent.name} and '
                       f'{second.parent.name}', file=sys.stderr)
-            print(f'Nothing was written back. The files are in {stage}', file=sys.stderr)
-            sys.stdout.flush()
-            sys.stderr.flush()
-            os._exit(1)     # this runs at exit, where an exception would not change the status
-        for target, (data, _) in written.items():
-            target.write_bytes(data)
-            print('wrote', target.relative_to(ROOT))
+            raise SystemExit(f'Nothing was written back. The files are in {stage}')
+        with ExitStack() as stack:
+            ready = {target: prepare(stack, target, data) for target, (data, _) in written.items()}
+            for target, temporary in ready.items():
+                temporary.replace(target)
+                print('wrote', target.relative_to(ROOT))
         if unknown:
             print('NOT written back, add these to VIEWS in tools/skin_layout.py:', unknown, 'in', stage)
         else:

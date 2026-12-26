@@ -459,3 +459,4 @@ for name in ('GUST-FONT-LICENSE.txt','LPPL-1.3c.txt','README-TeX-Gyre-Heros.txt'
 for name in ('38g.ico','keyb38.kmi'):
     shutil.copyfile(args.support / name,skin / name)
 write_scripts(args.source,skin,photo,prefix,src,'38G')
+layout.finish()

@@ -207,3 +207,4 @@ def generate(portrait):
 if __name__ == '__main__':
     for portrait in sorted(SKINS.glob('real*/*-adaptive.face')):
         generate(portrait)
+    layout.finish()

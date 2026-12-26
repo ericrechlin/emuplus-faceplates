@@ -14,6 +14,7 @@ from fontTools.pens.ttGlyphPen import TTGlyphPen
 from fontTools.ttLib import TTFont
 from freetype import FT_Outline, FT_Outline_EmboldenXY, FT_Vector
 
+import layout
 from make_face import FONT_FILES, HERE, MEDIUM_LETTERS, lettering
 
 
@@ -236,3 +237,4 @@ if __name__ == '__main__':
     if len(sys.argv) != 2:
         sys.exit(__doc__)
     main(Path(sys.argv[1]).resolve())
+    layout.finish()

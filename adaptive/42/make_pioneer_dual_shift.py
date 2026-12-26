@@ -22,6 +22,7 @@ from fontTools.ttLib import TTFont
 from make_42s import (DEEPER_SCREEN_TONES, NEW_STYLE_GREEN_CASE,
                       HYBRID_SCREEN_TONES,
                       PlateFinish, ScreenBezel, add_compact_layout, copy_pioneer_fonts, draw_case, draw_pioneer_emblem, fit_glyph)
+import layout
 from make_face import (FONTS, HERE, coords, draw_triangle, font,
                        nameplate_roman_two, photo_kml_bytes, read_blocks, svg_paths, write_kml)
 from make_fonts import EXCHANGE, outline, set_glyph, source
@@ -691,3 +692,4 @@ if __name__ == '__main__':
     parser.add_argument('--destination', type=Path, default=HERE)
     args = parser.parse_args()
     generate(args.reference, args.nonpareil_tools, args.destination)
+    layout.finish()

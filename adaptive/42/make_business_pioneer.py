@@ -21,6 +21,7 @@ from make_42s import (ANGLE_BOX, ANN_INK, BLACK_CASE, OPERATORS,
                       PlateFinish, ScreenBezel, add_compact_layout, case_tone, copy_pioneer_fonts, draw_case,
                       draw_pioneer_emblem, draw_shift_power, draw_shift_text, fit_glyph,
                       shift_text_width)
+import layout
 from make_face import (FONTS, HERE, coords, draw_triangle, font,
                        nameplate_roman_two, photo_kml_bytes, read_blocks, write_kml)
 from make_fonts import EXCHANGE, LCD_PATHS, outline, set_glyph, source
@@ -402,3 +403,4 @@ if __name__ == '__main__':
     voyager = source(args.nonpareil_tools, 'voyager', '15c', '-Bold')
     for model in ('14b', '14b-50th', '17b', '17bii', '17bii-new'):
         generate(args.reference, model, voyager)
+    layout.finish()

@@ -519,3 +519,4 @@ for line in base.splitlines():
 (output/f'{prefix}.face').write_text('\n'.join(f.lines)+'\n',encoding='utf-8')
 write_scripts(args.realcalcs,output,photo_name,prefix,kml,args.model,original_size='Large Full')
 
+layout.finish()

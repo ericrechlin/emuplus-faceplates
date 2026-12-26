@@ -745,3 +745,4 @@ shutil.copyfile(args.jost/'OFL.txt',skin/'OFL-Jost.txt')
 for name in ('49g.ico','keyb49g.kmi'):
     shutil.copyfile(args.emulator_assets/name,skin/name)
 write_scripts(args.source,skin,photo,prefix,src,'49G')
+layout.finish()

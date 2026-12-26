@@ -421,3 +421,4 @@ if __name__ == '__main__':
     write_face('real71b-terminal-tall.face', 2528)
     for size in ((40, 25), (80, 25), (80, 43), (80, 50), (80, 60)):
         write_side_face(*size)
+    layout.finish()

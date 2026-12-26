@@ -19,6 +19,7 @@ from fontTools.pens.ttGlyphPen import TTGlyphPen
 from fontTools.svgLib.path import parse_path
 from fontTools.ttLib import TTFont
 
+import layout
 from make_face import (FONTS, GRAIN, HERE, SHEEN, coords,
                        draw_triangle, font, photo_kml_bytes, read_blocks, svg_paths, write_kml)
 from make_fonts import EXCHANGE, LCD_PATHS, outline, set_glyph, source
@@ -521,3 +522,4 @@ if __name__ == '__main__':
     args = parser.parse_args()
     generate(args.reference, args.nonpareil_tools)
     generate(args.reference, args.nonpareil_tools, ScreenBezel.DEEPER)
+    layout.finish()

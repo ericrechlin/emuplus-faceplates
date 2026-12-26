@@ -10,6 +10,7 @@ from fontTools.misc.transform import Identity
 
 from make_42s import (BLACK_CASE, HYBRID_SCREEN_TONES, NEW_STYLE_BLACK_KEYBOARD,
                       PlateFinish, ScreenBezel, add_compact_layout, copy_pioneer_fonts, draw_case, fit_glyph)
+import layout
 from make_face import HERE, font, photo_kml_bytes, read_blocks, svg_paths, write_kml
 from make_fonts import source
 from make_pioneer_dual_shift import (SHIFT_X_SCALE, bert_annunciators, button_boxes,
@@ -224,3 +225,4 @@ if __name__ == '__main__':
     parser.add_argument('--destination', type=Path, default=HERE)
     args = parser.parse_args()
     generate(args.reference, args.nonpareil_tools, args.destination)
+    layout.finish()

@@ -814,3 +814,4 @@ else:
 # Remove the previous variant's generated subsets after switching the face.
 for weight in fonts:
     (skin / font_filename(weight, not args.plain_jost)).unlink(missing_ok=True)
+layout.finish()

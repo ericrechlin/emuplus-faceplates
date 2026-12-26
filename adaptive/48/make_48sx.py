@@ -700,3 +700,4 @@ for name in ('GUST-FONT-LICENSE.txt','LPPL-1.3c.txt','README-TeX-Gyre-Heros.txt'
     shutil.copyfile(donor / name, skin / name)
 shutil.copyfile(f'{font_master}-heros-bold.ttf',skin / f'{prefix}-heros-bold.ttf')
 write_scripts(source, skin, photo, prefix, src, model)
+layout.finish()

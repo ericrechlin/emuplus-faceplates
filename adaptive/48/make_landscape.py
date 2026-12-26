@@ -401,3 +401,4 @@ if __name__ == '__main__':
     # The SX and GX folders also hold the S, G and G+ portraits.
     for portrait in sorted(layout.stage().glob('real*/*-adaptive.face')):
         write_landscape(portrait.parent, portrait.stem)
+    layout.finish()

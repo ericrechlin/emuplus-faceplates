@@ -56,3 +56,4 @@ if __name__ == '__main__':
     args = parser.parse_args()
     for source, output, family in FONTS:
         build(args.upstream_fonts / source, layout.stage() / 'real71b-adaptive' / output, family)
+    layout.finish()

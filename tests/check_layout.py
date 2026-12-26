@@ -20,11 +20,13 @@ GENERATOR = '''
 import sys
 sys.path.insert(0, sys.argv[1] + '/tools')
 from skin_layout import Layout
-stage = Layout(sys.argv[2]).stage()
+layout = Layout(sys.argv[2])
+stage = layout.stage()
 for change in sys.argv[3:]:
     name, text = change.split('=')
     with open(stage / name, 'ab') as file:
         file.write(text.encode())
+layout.finish()
 '''
 
 

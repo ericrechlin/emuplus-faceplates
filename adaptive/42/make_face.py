@@ -751,3 +751,4 @@ def write_kml(src, directory, name, photo, model, keyboard, lcd, *, compact=True
 
 if __name__ == '__main__':
     main()
+    layout.finish()

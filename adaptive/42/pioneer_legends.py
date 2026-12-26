@@ -191,3 +191,4 @@ def unify(directory, check=False):
 
 if __name__ == "__main__":
     main()
+    layout.finish()
