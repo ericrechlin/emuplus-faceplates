@@ -12,6 +12,7 @@ by itself. A generator needs both.
     python3 tools/skin_layout.py 42 [DIR]      writes the view (default: build/skins/42)
 """
 import atexit
+import json
 import shutil
 import sys
 import tempfile
@@ -147,26 +148,60 @@ class Layout:
                 found.update((path.name, path.relative_to(ROOT)) for path in sorted(folder.iterdir()) if path.is_file())
         return found
 
-    def assemble(self, destination):
+    def assemble(self, destination, *, private=False):
         """Write the view; returns {(view, name): its path in the repository}."""
         origins = {}
+        record = destination / '.skin-layout.json'
+        if record.is_symlink() or destination.is_symlink():
+            raise SystemExit(f'Cannot refresh a linked view: {destination}')
+        previous = {}
+        if record.exists():
+            saved = json.loads(record.read_text(encoding='utf-8'))
+            if saved.get('emulator') != self.number or not isinstance(saved.get('files'), dict):
+                raise SystemExit(f'Unrecognised view record: {record}')
+            previous = saved['files']
+        fingerprints = {}
+
+        def update(target, real):
+            data = real.read_bytes()
+            name = target.relative_to(destination).as_posix()
+            if private:     # a fresh temporary folder
+                target.write_bytes(data)
+                return
+            fingerprints[name] = sha256(data).hexdigest()
+            if target.is_symlink():
+                raise SystemExit(f'Refusing to replace a link: {target}')
+            if target.is_file():
+                current = target.read_bytes()
+                if current == data:
+                    return
+                if previous.get(name) != sha256(current).hexdigest():
+                    raise SystemExit(f'File changed outside the generator: {target}. Use a new view folder.')
+            with ExitStack() as stack:
+                prepare(stack, target, data).replace(target)
+
         for view in self.views:
+            if (destination / view).is_symlink():
+                raise SystemExit(f'Refusing to refresh a linked folder: {destination / view}')
             (destination / view).mkdir(parents=True, exist_ok=True)
             files = self.sources(view)
             for stale in (destination / view).iterdir():
                 if stale.is_file() and stale.name not in files:
+                    key = stale.relative_to(destination).as_posix()
+                    if stale.is_symlink() or previous.get(key) != sha256(stale.read_bytes()).hexdigest():
+                        raise SystemExit(f'Unrecognised or edited file: {stale}. Use a new view folder.')
                     stale.unlink()
             for name, real in files.items():
-                data, target = (ROOT / real).read_bytes(), destination / view / name
-                if not target.is_file() or target.read_bytes() != data:
-                    target.write_bytes(data)
+                update(destination / view / name, ROOT / real)
                 origins[view, name] = real
         if self.SKINS.is_dir():
             for path in self.SKINS.iterdir():    # the scripts beside the model folders
-                target = destination / path.name
-                if path.is_file() and path.name != 'layout.py' and not (
-                        target.is_file() and target.read_bytes() == path.read_bytes()):
-                    shutil.copyfile(path, target)
+                if path.is_file() and path.name != 'layout.py':
+                    update(destination / path.name, path)
+        if not private and fingerprints != previous:
+            with ExitStack() as stack:
+                data = json.dumps({'emulator': self.number, 'files': fingerprints}, sort_keys=True)
+                prepare(stack, record, data.encode()).replace(record)
         return origins
 
     @cached_property
@@ -193,7 +228,7 @@ class Layout:
                              f'{absent[0]} over this one.')
         directory = Path(tempfile.mkdtemp(prefix=f'skins-{self.number}-'))
         self._discard = atexit.register(lambda: shutil.rmtree(directory, ignore_errors=True))
-        self._origins = self.assemble(directory)
+        self._origins = self.assemble(directory, private=True)
         self._original = {path: sha256(path.read_bytes()).digest()
                           for path in directory.rglob('*') if path.is_file()}
         self._stage = directory

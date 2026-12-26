@@ -81,6 +81,38 @@ face.write_bytes(b'edited')
         self.assertNotEqual(run.returncode, 0)
         self.assertFalse(self.face.exists())
 
+    def test_refresh(self):
+        view = self.root / 'view'
+        tool = [sys.executable, '-B', '-c', """
+from pathlib import Path
+import sys
+sys.path.insert(0, sys.argv[1])
+import skin_layout
+skin_layout.ROOT = Path.cwd()
+skin_layout.Layout('48').assemble(Path('view'))
+""", TOOLS]
+
+        def refresh():
+            return subprocess.run(tool, cwd=self.root, capture_output=True, text=True)
+
+        self.assertEqual(refresh().returncode, 0)
+        directory = view / 'real48gx-xxxl'
+        generated = directory / self.face.name
+        self.face.write_bytes(b'revised')
+        self.assertEqual(refresh().returncode, 0)
+        self.assertEqual(generated.read_bytes(), b'revised')
+        personal = directory / 'my.face'
+        personal.write_bytes(b'personal')
+        refresh()
+        self.assertEqual(personal.read_bytes(), b'personal')
+        personal.unlink()
+        generated.write_bytes(b'edited')
+        self.assertNotEqual(refresh().returncode, 0)
+        self.assertEqual(generated.read_bytes(), b'edited')
+        self.face.unlink()
+        refresh()
+        self.assertEqual(generated.read_bytes(), b'edited')
+
 
 if __name__ == '__main__':
     unittest.main()
