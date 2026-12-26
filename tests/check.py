@@ -51,6 +51,7 @@ def main():
             '42 fonts': ([f'{a}/42/check_skin_fonts.py'], None),
             '42 titles': ([f'{a}/42/check_skin_titles.py'], None),
             '42 keyboard': ([f'{a}/42/check_keyb42s.py'], None),
+            '42 generated keyboards': ([f'{a}/42/check_bert.py'], None),
             '42 clamshell': ([f'{a}/42/check_clamshell_finishes.py'], '42'),
             '48 keys': ([f'{a}/48/check_48_keys.py'], None),
             '48 scripts': ([f'{a}/48/check_adaptive_scripts.py'], None),

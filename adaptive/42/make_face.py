@@ -695,9 +695,11 @@ def write_skin(reference, model, keyboard, fonts, *, international=False):
         return
 
     (directory / photo_kml.name).write_bytes(photo_kml_bytes(photo_kml.read_bytes(), model.upper()))
-    dependencies = {f'{photo}.png', f'{model}.ico', keyboard}
-    dependencies.update(re.findall(r'^[ \t]*Include "([^"]+)"',
-                                   (reference / keyboard).read_text(encoding='cp1252'), re.M))
+    dependencies = {f'{photo}.png', f'{model}.ico'}
+    if model != '28s':  # Keep the maintained national keyboard scripts.
+        dependencies.add(keyboard)
+        dependencies.update(re.findall(r'^[ \t]*Include "([^"]+)"',
+                                       (reference / keyboard).read_text(encoding='cp1252'), re.M))
     for filename in dependencies:
         copyfile(reference / filename, directory / filename)
     if directory != fonts:

@@ -673,8 +673,12 @@ def generate(reference, nonpareil, destination):
                                 encoding='cp1252')
             (directory / f'{photo}.kml').write_bytes(photo_kml_bytes(bitmap_script, title))
             copyfile(reference / source_photo, directory / f'{photo}.png')
-            for filename in (keyboard, f'{geometry}.ico'):
-                copyfile(reference / filename, directory / filename)
+            copyfile(reference / f'{geometry}.ico', directory / f'{geometry}.ico')
+            if is_21s:  # Shares the maintained 20S keyboard.
+                if destination != HERE:
+                    copyfile(HERE / directory.name / keyboard, directory / keyboard)
+            else:
+                copyfile(reference / keyboard, directory / keyboard)
             if model != geometry:
                 copyfile(annex, directory / f'{name}-annunciators-regular.ttf')
             copy_pioneer_fonts(directory, name)

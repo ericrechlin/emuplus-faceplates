@@ -206,7 +206,9 @@ def generate(reference, nonpareil, destination):
             keyboard = 'keyb10b-single-shift.kmi' if model == '10b' else 'keyb10b.kmi'
             write_kml(script, directory, name, photo, model, keyboard, lcd, model_title=title)
             copy_pioneer_fonts(directory, name)
-            copyfile(reference / 'keyb10b.kmi', directory / keyboard)
+            # The original maps predate the separate single- and dual-shift scripts.
+            if destination != HERE:
+                copyfile(HERE / directory.name / keyboard, directory / keyboard)
             copyfile(reference / f'{model}.ico', directory / f'{model}.ico')
             if not new_style:
                 photo_script = photo_kml_bytes(bitmap_script, title)
