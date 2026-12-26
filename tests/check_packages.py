@@ -61,7 +61,15 @@ def check_faceplates(archive, number, style):
         names = bundle.namelist()
         assert len(names) == len({name.casefold() for name in names}), f'{archive.name}: a name twice'
         flat = {name for name in names if '/' not in name}
+        # Both styles unpack beside the program and its own notices.
+        for name in flat:
+            assert name.casefold() not in {'notice.md', 'readme.md', 'readme.txt', 'copying', 'copying.txt'}, (
+                f'{archive.name}: would replace the program file {name}')
         assert {name for name in names if '/' in name} == {f'LICENSES/{style}/{name}' for name in NOTICES[style][number]}
+        for name, source in NOTICES[style][number].items():
+            assert bundle.read(f'LICENSES/{style}/{name}') == (ROOT / source).read_bytes(), (archive.name, name)
+        if number == '28':
+            assert bundle.read(f'NOTICE-{style.upper()}-SKINS.md') == bundle.read(f'LICENSES/{style}/Faceplate-credits.md')
         for name in flat:
             if name.lower().endswith(('.kml', '.kmi', '.face')):
                 for wanted in REFERENCES.findall(bundle.read(name).decode('latin1')):

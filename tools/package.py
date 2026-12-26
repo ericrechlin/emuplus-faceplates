@@ -36,7 +36,7 @@ REFERENCES = re.compile(
 TERMINAL_FILES = ('Inconsolata-Regular.ttf', 'JetBrainsMono-Terminal.ttf', 'Emu71TerminalCode-Regular.ttf',
                   'HP71B.ROM', 'Hpilrom.bin')
 # Beside the faceplates: what to know before installing them.
-READ_FIRST = {'28': lambda style: ('NOTICE.md', 'shared/28/CREDITS.md'),
+READ_FIRST = {'28': lambda style: (f'NOTICE-{style.upper()}-SKINS.md', 'shared/28/CREDITS.md'),
               '42': lambda style: (f'README-{style.upper()}-SKINS.txt', f'{style}/42/notices/README-{style.upper()}-SKINS.txt')}
 
 
