@@ -73,6 +73,13 @@ def check_faceplates(archive, number, style):
                 assert number == '48', font
                 licence = 'OFL-Jost.txt'
             assert licence in texts, f'{archive.name}: {font} without {licence}'
+        if number == '42' and style == 'photo':
+            script = bundle.read('real27s-xxxl.kml')
+            size = re.search(rb'Background\s+Offset\s+0\s+0\s+Size\s+(\d+)\s+(\d+)', script)
+            width, height = struct.unpack('>II', bundle.read('real27s-xxxl.png')[16:24])
+            assert int(size[1]) == width and int(size[2]) == height - 42, (archive.name, size.groups(), width, height)
+            assert len(re.findall(rb"Down\s+\d+\s+2510\b", script)) == 7  # seven annunciator sprites
+            assert archive.name != 'emu42plus-photo-skins-1.0.zip', '27S correction needs a new Photo version'
         times = {info.filename: entry_time(info) for info in bundle.infolist()}
     check_times(archive, times)
 

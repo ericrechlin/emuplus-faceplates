@@ -3,7 +3,8 @@
 ## 1.1
 
 - HP 48G, 48G+ and 48GX: the DEL legend is centered on its key.
-- Photo HP-27S: no dark stripe at the right edge of the window.
+- On the HP-28C and HP-28S, German Shift+7 divides. The German, UK and US keyboards type double quotes.
+- In HP-20S HEX mode, A through F work like F1 through F6.
 - The READMEs name the programs' files, `Emu42Plus.exe` and the like.
 
 ## 1.0

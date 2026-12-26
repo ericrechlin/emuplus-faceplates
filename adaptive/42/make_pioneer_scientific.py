@@ -351,6 +351,9 @@ def generate(model, reference, nonpareil_tools, destination, variant=''):
     recessed = variant == '-recessed'
     directory.mkdir(parents=True, exist_ok=True)
     photo_script = (reference / f'{photo}.kml').read_bytes()
+    if model == '27s':
+        # The bitmap is 1348 pixels wide. Its bottom 42 rows hold the annunciators.
+        photo_script = photo_script.replace(b'1352 2510', b'1348 2510', 1)
     icon = f'{model}.ico'
     if model in ALPHA and not re.search(rb'^\s*Icon\s', photo_script, re.M | re.I):
         photo_script = re.sub(rb'(?m)^([ \t]*)Bitmap[^\r\n]*(\r?\n)',

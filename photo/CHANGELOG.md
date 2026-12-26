@@ -1,5 +1,11 @@
 # Changelog of the Photo faceplates
 
+## 1.1
+
+- The HP-27S background fits the photo, removing the dark stripe at the right edge.
+- On the HP-28C and HP-28S, German Shift+7 divides. The German, UK and US keyboards type double quotes.
+- In HP-20S HEX mode, A through F work like F1 through F6.
+
 ## 1.0
 
 The first release, with these faceplates:
