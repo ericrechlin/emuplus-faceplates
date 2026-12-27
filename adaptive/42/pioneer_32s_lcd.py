@@ -89,7 +89,11 @@ def draw_annunciators(face, blocks, lx, ly, filename, *, text=TEXT, symbols=SYMB
             width, height = w - 2, h - 2
             invert = False
         offset = 0
-        if code in (41, 42):
+        if code == 32:
+            # The narrow 1 sits two pixels left of the center of its KML
+            # cell in the scan. Keep the same stem weight as the other flags.
+            offset, width = 3, 14
+        elif code in (41, 42):
             x, y, w, gx, gw, rx, rw = angle
             offset, width = (gx, gw) if code == 41 else (rx, rw)
 
