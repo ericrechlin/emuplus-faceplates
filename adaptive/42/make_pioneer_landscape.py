@@ -57,7 +57,8 @@ def stepped_panel(inset, bottom_left, bottom_right, paint, flat):
                   f'L {left+radius} {bottom_left} Q {left} {bottom_left} {left} {bottom_left-radius}')
     else:
         bottom = (f'L {right} {bottom_right} L 1330 {bottom_right} '
-                  f'Q 1300 {bottom_right} 1300 {bottom_right+30} L 1300 {bottom_left} L {left} {bottom_left}')
+                  f'Q 1300 {bottom_right} 1300 {bottom_right+30} L 1300 {bottom_left-30} '
+                  f'Q 1300 {bottom_left} 1270 {bottom_left} L {left} {bottom_left}')
     colors, texture, parameters = paint.partition(' texture ')
     color = colors.split()[1] + texture + parameters
     # Flat wordmarks are printed on the panel across the full upper band.
@@ -72,10 +73,29 @@ def stepped_panel(inset, bottom_left, bottom_right, paint, flat):
             f'L {left} {top+radius}')
 
 
+def shade(start, end, fraction):
+    a, b = bytes.fromhex(start[1:]), bytes.fromhex(end[1:])
+    return '#' + bytes(round(x + (y-x) * fraction) for x, y in zip(a, b)).hex()
+
+
+def shadow_bends(paint):
+    # Paths have solid fills. Nest the two curves at two-unit intervals,
+    # sampling the straight gradient halfway through each band. The straight
+    # runs overlap their ends and the upper panel covers their inner edges.
+    _, start, end, *texture = paint.split()
+    for depth in range(34, 0, -2):
+        color = shade(start, end, (depth - 1) / 34)
+        fill = ' '.join([color, *texture])
+        right, left = 452 + depth, 646 + depth
+        yield (f'path {fill} M 1330 {right} Q 1300 {right} 1300 {right+30} '
+               f'L 1296 {right+30} L 1296 450 L 1334 450 L 1334 {right} '
+               f'M 1300 {left-30} Q 1300 {left} 1270 {left} L 1266 {left} L 1266 614 L 1300 614')
+
+
 def landscape(lines, *, wide_legends):
     shell = next(i for i, line in enumerate(lines) if line.startswith('rect '))
     sep = lines.index('compact-group separator')
-    panel = lines[shell+4:sep]
+    panel = lines[next(i for i in range(shell, sep) if lines[i].startswith('rect 64 ')):sep]
     trim = next((s for s in panel if s.startswith('rect 64 910 ')), None)
     keyboard = material(panel[panel.index(trim)+1] if trim else panel[0])
     upper = material(next((s for s in panel if s.startswith('rect 70 ')), panel[0]))
@@ -92,9 +112,14 @@ def landscape(lines, *, wide_legends):
     # The 32SII's two-color shift legends extend beyond the normal crop.
     # Its deeper bezel also needs more clearance above the left keyboard.
     left, right, top = (52, 2520, 232) if wide_legends else (76, 2496, 246)
+    # Both parts of the Compact trim share one gradient. End the shorter
+    # part at the same shade and overlap the edges to cover the keyboard.
+    _, start, end, *texture = upper.split()
+    short = ' '.join(['gradient', start, shade(start, end, (486-top)/(680-top)), *texture])
     result += [f'rect {left} {top} {right-left} {1318-top} {keyboard}',
                f'rect {left} {top} {1300-left} {680-top} {upper}',
-               f'rect 1300 {top} {right-1300} {486-top} {upper}']
+               f'rect 1300 {top} {right-1300} {486-top} {short}',
+               f'rect 1296 {top} 8 {486-top} {short}']
     # Compact begins 48 (or 62) pixels farther down the source. Its rim
     # fits between that edge and the glass. Cropping through Full's upper
     # corner arcs used to expose a horizontal shelf inside each corner.
@@ -116,10 +141,12 @@ def landscape(lines, *, wide_legends):
     if trim:
         result += [stepped_panel(8, 1316, 1316, material(trim), flat),
                    stepped_panel(15, 1309, 1309, keyboard, flat)]
-    result += [stepped_panel(14, 680, 486, material(lines[sep+1]), flat),
+    shadow = material(lines[sep+1])
+    result += [stepped_panel(14, 680, 486, shadow, flat),
+               *shadow_bends(shadow),
                stepped_panel(15, 646, 452, upper, flat),
-               f'rect 70 646 1230 34 {material(lines[sep+1])}',
-               f'rect 1330 452 1175 34 {material(lines[sep+1])}', 'compact-group none']
+               f'rect 70 646 1200 34 {shadow}',
+               f'rect 1330 452 1175 34 {shadow}', 'compact-group none']
     if row:
         result.append(row.replace('70 962 1214 211', '70 680 1230 211'))
     result.append('compact-group screen-trim')

@@ -4,6 +4,7 @@
 
 - In gradians mode on the HP-22S, 32S and 32SII, the web display shows the G in GRAD.
 - On the HP-22S, 32S and 32SII, flag 1 is lighter and evenly spaced between 0 and 2.
+- On Pioneer models in landscape, the shading follows the bend above the keys and the trim joins smoothly in Compact.
 - HP 48G, 48G+ and 48GX: the DEL legend is centered on its key.
 - On the HP-28C and HP-28S, German Shift+7 divides. The German, UK and US keyboards type double quotes.
 - In HP-20S HEX mode, A through F work like F1 through F6.
