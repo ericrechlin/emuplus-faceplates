@@ -366,6 +366,19 @@ def main():
     assert len(faces) == 43
     print('Package\tLayout\tComponents\tPrimitives\tNatural RGB SHA256\tPressed RGB SHA256')
     with TemporaryDirectory() as temp:
+        # Both ends of the stepped lip should darken like the straight runs.
+        frame = Path(temp) / 'panel.ppm'
+        paint(args.painter, SKINS / 'real10b-xxxl/real10b-adaptive-landscape.face', frame, (2572, 1404), [])
+        with Image.open(frame) as image:
+            for x, y in ((1320, 460), (1280, 650)):
+                assert image.getpixel((x, y))[0] > image.getpixel((x, y + 18))[0] + 10, (x, y)
+        # At a fractional scale the gold Compact trim must still cover its backing.
+        paint(args.painter, SKINS / 'real17bii-xxxl/real17bii-adaptive-landscape.face', frame,
+              (2255, 954), ['--compact'])
+        with Image.open(frame) as image:
+            x = round((1300 - 76) * image.width / 2420)
+            red = [sum(image.getpixel((i, j))[0] for j in range(40, 140)) / 100 for i in range(x-3, x+4)]
+            assert max(red) - min(red) < 5, red
         for face in faces:
             lines = face.read_text().splitlines()
             for compact in (False, True):
