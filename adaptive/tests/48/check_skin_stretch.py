@@ -262,6 +262,14 @@ def main():
         columns += '\tNatural RGB SHA256\tPressed RGB SHA256'
     print(columns)
     with TemporaryDirectory() as temp:
+        # The 38G triangle above the badge needs clear shell above its point.
+        from PIL import Image
+        face = SKINS / 'real38g-xxxl/real38g-adaptive-landscape.face'
+        frame = Path(temp) / 'mark.ppm'
+        paint(args.painter, face, frame, (1912, 1228), ['--compact'], measure=False)
+        with Image.open(frame) as image:
+            top = next(y for y in range(40) if image.crop((1273, y, 1310, y + 1)).getextrema()[0][0] < 45)
+            assert top >= 3, ('38G triangle clipped', top)
         for model in ('48sx', '48gx', '50g'):
             name = f'real{model}-xxxl/real{model}-adaptive.face'
             for compact in (False, True):
