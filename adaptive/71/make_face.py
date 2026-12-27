@@ -487,8 +487,9 @@ def draw_case(f, compact_layout):
     f.raw('')
     f.raw('compact-group none')
     f.raw('# The keyboard field, lighter to the right, and the lit line at its right')
-    f.rect(126, 449, 1374, 685, 'gradient #322d2c #3d3a3b horizontal')
-    f.rect(1500, 449, 630, 685, 'gradient #3d3a3b #48474a horizontal')
+    # Eight units span a pixel even at 1:1 (1/7 scale). Overlap to keep the dark case covered.
+    f.rect(126, 449, 1382, 685, 'gradient #322d2c #3d3a3b horizontal')
+    f.rect(1500, 449, 638, 685, 'gradient #3d3a3b #48474a horizontal')
     f.rect(2130, 449, 134, 685, 'gradient #48474a #504e4f horizontal')
     f.rect(2256, 447, 4, 687, 'fill #504e50')
     f.rect(2260, 447, 5, 687, 'fill #6a6c6e')
