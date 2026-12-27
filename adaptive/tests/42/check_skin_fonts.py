@@ -14,6 +14,14 @@ def check_flags(face):
     from PIL import ImageFont
     text = face.read_text(encoding='utf-8')
     filename = re.search(r'^font regular "([^"]+)"', text, re.M)[1]
+    # These two segments light together in GRAD mode. The web LCD copies
+    # each whole rectangle, including the blank space beside its letters.
+    boxes = {}
+    for code in (41, 42):
+        line = re.search(rf'^annunciator {code} .*$', text, re.M)[0].split()
+        x, w = int(line[2]), int(line[4])
+        boxes[code] = (x, x + w)
+    assert boxes[41][1] <= boxes[42][0], (face, boxes)
     centers, heights, stems = [], [], []
     for code in (31, 32, 36, 38):  # flags 0, 1, 2, 3
         line = re.search(rf'^annunciator {code} .*$', text, re.M)[0].split()

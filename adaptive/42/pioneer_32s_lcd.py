@@ -40,9 +40,6 @@ SYMBOLS = {
     **dict.fromkeys((5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55, 60), 'dot'),
 }
 UNUSED = {16, 21, 22, 28, 33, 46, 51, 56}
-# Destination boxes use the same uniform anchor for both angular segments.
-ANGLE_OFFSET = (670, 12)
-ANGLE_WIDTH = 120
 # The 32SII has the narrower of the two dual-shift LCD apertures.
 DUAL_SHIFT_LCD_WIDTH = 58
 
@@ -61,7 +58,7 @@ def record_text(text):
 
 
 def draw_annunciators(face, blocks, lx, ly, filename, *, text=TEXT, symbols=SYMBOLS,
-                      paths=PATHS, placement=None, angle=(*ANGLE_OFFSET, ANGLE_WIDTH, 6, 25, 37, 73)):
+                      paths=PATHS, placement=None):
     assert {code for code, _ in blocks} == symbols.keys() | text.keys() | UNUSED
     tt = TTFont(HERE / 'real28s-xl' / FONTS['regular'])
     cap = outline(tt, 'H')[0].yMax
@@ -94,8 +91,9 @@ def draw_annunciators(face, blocks, lx, ly, filename, *, text=TEXT, symbols=SYMB
             # cell in the scan. Keep the same stem weight as the other flags.
             offset, width = 3, 14
         elif code in (41, 42):
-            x, y, w, gx, gw, rx, rw = angle
-            offset, width = (gx, gw) if code == 41 else (rx, rw)
+            # Use the separate G and RAD rectangles from the Photo script.
+            # Copying a second opaque tile over the first would erase the G.
+            offset, width = 4, 25 if code == 41 else 73
 
         bounds = BoundsPen(None)
         recording.replay(bounds)
