@@ -88,6 +88,16 @@ def check_faceplates(archive, number, style):
             assert int(size[1]) == width and int(size[2]) == height - 42, (archive.name, size.groups(), width, height)
             assert len(re.findall(rb"Down\s+\d+\s+2510\b", script)) == 7  # seven annunciator sprites
             assert archive.name != 'emu42plus-photo-skins-1.0.zip', '27S correction needs a new Photo version'
+            # The minus, down triangle and six chevrons include the white
+            # top row for color-key transparency. Their ink stays in place.
+            for model in ('14b', '14b-50th', '22s', '32s', '32sii', '32sii-new'):
+                script = bundle.read(f'real{model}-xxxl.kml')
+                pattern = rb'Size (\d+) (\d+)\s+Offset \d+ (\d+)\s+Down (\d+) (\d+)'
+                sprites = [tuple(map(int, m)) for m in re.findall(pattern, script)]
+                assert sprites.count((40, 13, 120, 736, 2569)) == 1, model
+                assert sprites.count((36, 41, 13, 8, 2511)) == 1, model
+                assert sprites.count((38, 70, 206, 1105, 2511)) == 4, model
+                assert sprites.count((38, 70, 210, 1105, 2511)) == 2, model
         times = {info.filename: entry_time(info) for info in bundle.infolist()}
     check_times(archive, times)
 

@@ -717,7 +717,18 @@ def skin_title(model_title, style):
 
 
 def photo_kml_bytes(script, model_title):
-    # Match the unmodified RealCalcs title. Keep all other bytes and line endings.
+    if model_title.split()[0] in {'14B', '22S', '32S', '32SII'}:
+        # The resizable window uses the top left pixel as the transparent
+        # color. Include the white row above the minus, down triangle and
+        # six chevrons. Move both origins up so the ink stays in place.
+        def pad(match):
+            size, height, offset, y, down, row = match.groups()
+            return b'%s%d%s%d%s%d' % (size, int(height) + 1, offset, int(y) - 1, down, int(row) - 1)
+
+        sprites = (rb'(Size (?:40|36|38) )(12|40|69)(\r?\n\tOffset \d+ )(\d+)'
+                   rb'(\r?\n\tDown (?:736|8|1105) )(2570|2512)\b')
+        script, count = re.subn(sprites, pad, script)
+        assert count == 8, model_title
     original = f'"Eric\'s Real HP {model_title}"'.encode('cp1252')
     assert script.count(original) == 1, model_title
     title = skin_title(model_title, 'Photo')

@@ -59,21 +59,21 @@ Digit
 End
 
 Annunciator 1
-	Size 40 12
-	Offset 0 121
-	Down 736 2570	# minus
+	Size 40 13
+	Offset 0 120
+	Down 736 2569	# minus
 End
 
 Annunciator 2
-	Size 36 40
-	Offset 7 14
-	Down 8 2512		# up arrow
+	Size 36 41
+	Offset 7 13
+	Down 8 2511		# up arrow
 End
 
 Annunciator 3
-	Size 38 69
-	Offset 16 207
-	Down 1105 2512	# softkey 1 chevron
+	Size 38 70
+	Offset 16 206
+	Down 1105 2511	# softkey 1 chevron
 End
 
 Annunciator 4
@@ -119,9 +119,9 @@ Annunciator 10
 End
 
 Annunciator 11
-	Size 38 69
-	Offset 198 207
-	Down 1105 2512	# softkey 2 chevron
+	Size 38 70
+	Offset 198 206
+	Down 1105 2511	# softkey 2 chevron
 End
 
 Annunciator 12
@@ -173,9 +173,9 @@ Annunciator 20
 End
 
 Annunciator 23
-	Size 38 69
-	Offset 391 207
-	Down 1105 2512	# softkey 3 chevron
+	Size 38 70
+	Offset 391 206
+	Down 1105 2511	# softkey 3 chevron
 End
 
 Annunciator 24
@@ -245,9 +245,9 @@ Annunciator 36
 End
 
 Annunciator 37
-	Size 38 69
-	Offset 586 207
-	Down 1105 2512	# softkey 4 chevron
+	Size 38 70
+	Offset 586 206
+	Down 1105 2511	# softkey 4 chevron
 End
 
 Annunciator 38
@@ -299,9 +299,9 @@ Annunciator 45
 End
 
 Annunciator 47
-	Size 38 69
-	Offset 795 211
-	Down 1105 2512	# softkey 5 chevron
+	Size 38 70
+	Offset 795 210
+	Down 1105 2511	# softkey 5 chevron
 End
 
 Annunciator 48
@@ -347,9 +347,9 @@ Annunciator 55
 End
 
 Annunciator 57
-	Size 38 69
-	Offset 977 211
-	Down 1105 2512	# softkey 6 chevron
+	Size 38 70
+	Offset 977 210
+	Down 1105 2511	# softkey 6 chevron
 End
 
 Annunciator 58
