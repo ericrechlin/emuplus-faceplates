@@ -107,8 +107,8 @@ rect 113 422 1469 8 fill #000000
 rect 113 430 1469 11 gradient #12100e #5a4f4a vertical
 
 # The keyboard field, lighter to the right, and the lit line at its right
-rect 126 449 1374 685 gradient #322d2c #3d3a3b horizontal
-rect 1500 449 630 685 gradient #3d3a3b #48474a horizontal
+rect 126 449 1382 685 gradient #322d2c #3d3a3b horizontal
+rect 1500 449 638 685 gradient #3d3a3b #48474a horizontal
 rect 2130 449 134 685 gradient #48474a #504e4f horizontal
 rect 2256 447 4 687 fill #504e50
 rect 2260 447 5 687 fill #6a6c6e

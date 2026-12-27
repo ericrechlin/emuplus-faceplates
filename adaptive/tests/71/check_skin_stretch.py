@@ -181,6 +181,17 @@ def check_face(args, face, compact, tmp):
     old = args.reference / face.relative_to(SKINS) if args.reference else None
     design, natural_ann, _ = paint(args.painter, face, after, size, flags, image=bool(old))
     assert len(design) == count, (face, count, len(design))
+    if compact and 'portrait' not in face.name:
+        # At the 4:5 script's raster size both joins fall between pixels.
+        # The keyboard should grow lighter across them, even between keys.
+        source = (ceil(w * 4 / 7), ceil(h * 4 / 7))
+        keyboard = tmp / "keyboard.ppm"
+        paint(args.painter, face, keyboard, source, [*layout_flags, '--source', *map(str, source)], measure=False)
+        with Image.open(keyboard) as field:
+            for join, row in ((1500, .973), (2130, .62)):
+                x, y = round((join - 140) * field.width / w), round(row * field.height)
+                strip = [sum(field.getpixel((i, y))) for i in range(x - 3, x + 4)]
+                assert min(strip) >= strip[0] - 3, (join, strip)
     reference_painter = args.reference_painter or args.painter
     # Only the f and g cap glyphs changed from text to key-scaled outlines.
     if 'portrait' in face.name:
