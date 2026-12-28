@@ -154,7 +154,7 @@ Scancode 57	# 9
 	End
 End
 
-# The 20S and 21S have the letters A to F on their top row.
+# The 20S and 21S have the letters A to F on their top row. Shift+E is E, the exponent.
 Scancode 65	# A
 	Map 65 11
 End
@@ -172,7 +172,25 @@ Scancode 68	# D
 End
 
 Scancode 69	# E
-	Map 69 15
+	IfPressed 69
+		IfPressed 16
+			IfMem 40962 8 8
+			Else
+				Press 51
+				Release 51
+			End
+			Press 32
+			Release 32
+		Else
+			SetFlag 5
+			Map 69 15
+		End
+	Else
+		IfFlag 5
+			ResetFlag 5
+			Map 69 15
+		End
+	End
 End
 
 Scancode 70	# F

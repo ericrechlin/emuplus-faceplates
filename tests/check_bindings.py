@@ -7,7 +7,8 @@ import re
 ROOT = Path(__file__).resolve().parents[1]
 
 
-def stroke(script, key, modifier=None, memory=None):
+def stroke(script, key, modifier=None, memory=None, late=None):
+    """The buttons a PC key presses. late is a modifier that goes down and up again while the key is held."""
     blocks = {int(n): body for n, body in re.findall(
         r'^Scancode (\d+)\b(.*?)(?=^Scancode |\Z)', script, re.M | re.S)}
     held, flags, buttons, pressed = set(), set(), set(), []
@@ -50,7 +51,12 @@ def stroke(script, key, modifier=None, memory=None):
     send(key, True)
     if modifier:  # Release the modifier first, as a fast typist can.
         send(modifier, False)
+    if late:
+        send(late, True)
+        assert buttons, (key, 'released by the modifier')
     send(key, False)
+    if late:
+        send(late, False)
     assert not flags and not buttons, (key, flags, buttons)
     return pressed
 
@@ -79,11 +85,16 @@ def check_bert(read):
     for memory in ({}, {0xa022: 8}, {0xa002: 8}, {0xa022: 8, 0xa002: 8}):
         for keys in (range(65, 71), range(112, 118)):
             assert [stroke(script, k, memory=memory) for k in keys] == top, memory
+            assert [stroke(script, k, memory=memory, late=16) for k in keys] == top, memory
+        # Shift changes E alone: it is the exponent, the shifted key 32.
+        shifted = [stroke(script, k, 16, memory) for k in range(65, 71)]
+        exponent = [32] if memory.get(0xa002) else [51, 32]
+        assert shifted == [*top[:4], exponent, top[5]], (memory, shifted)
     # The 10B has a map of its own, without these letters.
     single = read('42', 'common', 'keyb10b-single-shift.kmi')
     normal = [stroke(single, k) for k in range(65, 71)]
     assert normal == [[26], [33], [24], [], [61, 41], [15]], normal
-    print('20S and 21S: A to F press the six top keys in every mode, 10B shortcuts unchanged')
+    print('20S and 21S: A to F press the six top keys in every mode, Shift+E is the exponent, 10B shortcuts unchanged')
 
 
 if __name__ == '__main__':
