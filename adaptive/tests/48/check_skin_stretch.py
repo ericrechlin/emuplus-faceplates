@@ -262,14 +262,21 @@ def main():
         columns += '\tNatural RGB SHA256\tPressed RGB SHA256'
     print(columns)
     with TemporaryDirectory() as temp:
-        # The 38G triangle above the badge needs clear shell above its point.
+        # The whole 38G shows the triangle above the badge, Compact does not, in both layouts.
         from PIL import Image
-        face = SKINS / 'real38g-xxxl/real38g-adaptive-landscape.face'
         frame = Path(temp) / 'mark.ppm'
-        paint(args.painter, face, frame, (1912, 1228), ['--compact'], measure=False)
-        with Image.open(frame) as image:
-            top = next(y for y in range(40) if image.crop((1273, y, 1310, y + 1)).getextrema()[0][0] < 45)
-            assert top >= 3, ('38G triangle clipped', top)
+        for layout, size, options, box, shown in (
+                ('-landscape', (1999, 1314), [], (1321, 28, 1358, 59), True),
+                ('-landscape', (1912, 1228), ['--compact'], (1273, 0, 1310, 40), False),
+                ('', (1045, 2326), [], (367, 28, 404, 59), True)):
+            paint(args.painter, SKINS / f'real38g-xxxl/real38g-adaptive{layout}.face', frame, size, options, measure=False)
+            with Image.open(frame) as image:
+                dark = image.convert('RGB').crop(box).getextrema()[0][0] < 45
+            assert dark == shown, ('38G triangle', layout, options, dark)
+        portrait = (SKINS / 'real38g-xxxl/real38g-adaptive.face').read_text()
+        assert portrait.count('path #14191c ') == 1 and 'compact-hide nameplate' in portrait
+        nameplate = portrait.split('compact-group nameplate')[1].split('compact-group none')[0]
+        assert 'path #14191c ' in nameplate and 'path #3b4348 ' in nameplate, '38G triangle in portrait Compact'
         for model in ('48sx', '48gx', '50g'):
             name = f'real{model}-xxxl/real{model}-adaptive.face'
             for compact in (False, True):

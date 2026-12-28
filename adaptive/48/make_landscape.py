@@ -122,7 +122,7 @@ def landscape(source, model):
     for line in source[nameplate+1:end]:
         if line.startswith('# artwork '):
             keep_x = g_series and line in ('# artwork graph', '# artwork description: 32K RAM')
-        # The mould mark above the 38G badge starts six units above the Compact crop.
+        # Compact does not show the mould mark above the 38G badge, as in portrait.
         if is38 and line.startswith('path #14191c '):
             art.append('compact-group mark')
         art.append(translate(line, BADGE, keep_x=keep_x))
@@ -160,7 +160,7 @@ def landscape(source, model):
         on_label = (g_series or model == '48s') and line.startswith('when key 91 ') and ' text ' in line
         art.append(translate(line, offset, keep_x=g_series and offset == KEYPAD, keep_label=on_label))
     if is38:
-        art.extend(['compact 48 34 1912 1228', 'compact-move mark 0 12'])
+        art.extend(['compact 48 34 1912 1228', 'compact-hide mark'])
     else:
         art.extend(['compact 66 57 1867 1186', 'compact-move edge107 12 0'])
     art.append('compact-hide shell')

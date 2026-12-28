@@ -7,7 +7,7 @@
 - On the HP-22S, 32S and 32SII, flag 1 is lighter and evenly spaced between 0 and 2.
 - On Pioneer models in landscape, the shading follows the bend above the keys and the trim joins smoothly in Compact.
 - HP 48G, 48G+ and 48GX: the DEL legend is centered on its key.
-- On the HP 38G in landscape, Compact shows the whole triangle above the name.
+- On the HP 38G in landscape, Compact no longer shows the triangle above the name.
 - On the HP-28C and HP-28S, German Shift+7 divides. The German, UK and US keyboards type double quotes.
 - On the HP-20S and HP-21S, the PC keys A through F press the six top keys, which have these letters on them. Shift+E enters an exponent.
 - The READMEs name the programs' files, `Emu42Plus.exe` and the like.
