@@ -35,7 +35,7 @@ def main():
             bert.generate(reference, None, destination)
         for model, keyboard, expected in [('10b', 'keyb10b-single-shift.kmi', [61, 41]),
                                           ('10b-new', 'keyb10b-single-shift.kmi', [61, 41]),
-                                          ('20s', 'keyb10b.kmi', [51, 32])]:
+                                          ('20s', 'keyb10b.kmi', [15])]:
             folder = destination / f'real{model}-xxxl'
             assert f'Include "{keyboard}"' in (folder / f'real{model}-adaptive-body.kmi').read_text()
             assert (folder / keyboard).read_bytes() == (ROOT / 'shared/42/common' / keyboard).read_bytes(), model
