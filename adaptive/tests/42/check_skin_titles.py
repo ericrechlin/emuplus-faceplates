@@ -17,6 +17,17 @@ sys.path.insert(0, str(skins))
 from make_face import photo_kml_bytes, skin_title
 
 
+def source_sprites(script, model):
+    """The minus, the arrows and the six chevrons as they were before photo_kml_bytes gave them a row above."""
+    if model.split()[0] not in {'14B', '22S', '32S', '32SII'}:
+        return script
+    script, count = re.subn(
+        rb'(Size (?:40|36|38) )(13|41|70)(\r?\n\tOffset \d+ )(\d+)(\r?\n\tDown (?:736|8|1105) )(2569|2511)\b',
+        lambda m: b'%s%d%s%d%s%d' % (m[1], int(m[2]) - 1, m[3], int(m[4]) + 1, m[5], int(m[6]) + 1), script)
+    assert count == 8, model
+    return script
+
+
 def check_titles():
     mismatches = []
     titles = set()
@@ -29,9 +40,9 @@ def check_titles():
         titles.add(title.lower())
         model = model.decode('cp1252')
         if style == b'Photo':
-            # Reconstruct only the source title, preserving the rest of the KML.
+            # Reconstruct the source title and sprites, preserving the rest of the KML.
             original = f'"Eric\'s Real HP {model}"'.encode('cp1252')
-            actual = photo_kml_bytes(expected.replace(title, original), model)
+            actual = photo_kml_bytes(source_sprites(expected, model).replace(title, original), model)
         else:
             generated = skin_title(model, style.decode('cp1252'))
             actual = expected.replace(title, f'"{generated}"'.encode('cp1252'))
