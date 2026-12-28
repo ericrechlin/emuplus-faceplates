@@ -5,7 +5,7 @@
 - On the HP-14B, 22S, 32S and 32SII, the minus sign and down arrows display correctly when Allow Scaling is on.
 - The HP-27S background fits the photo, removing the dark stripe at the right edge.
 - On the HP-28C and HP-28S, German Shift+7 divides. The German, UK and US keyboards type double quotes.
-- In HP-20S HEX mode, A through F work like F1 through F6.
+- On the HP-20S and HP-21S, the PC keys A through F press the six top keys, which have these letters on them.
 
 ## 1.0
 

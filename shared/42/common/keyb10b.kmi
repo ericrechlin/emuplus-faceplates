@@ -154,84 +154,29 @@ Scancode 57	# 9
 	End
 End
 
-# On the 20S the HEX annunciator is bit 3 of display nibble A022.
-# Keep the normal A and C keys held until release, even if the mode changes.
+# The 20S and 21S have the letters A to F on their top row.
 Scancode 65	# A
-	IfPressed 65
-		IfMem 40994 8 8
-			Press 11
-			Release 11
-		Else
-			SetFlag 5
-			Map 65 12
-		End
-	Else
-		IfFlag 5
-			ResetFlag 5
-			Map 65 12
-		End
-	End
+	Map 65 11
 End
 
 Scancode 66	# B
-	IfPressed 66
-		IfMem 40994 8 8
-			Press 12
-			Release 12
-		End
-	End
+	Map 66 12
 End
 
 Scancode 67	# C
-	IfPressed 67
-		IfMem 40994 8 8
-			Press 13
-			Release 13
-		Else
-			SetFlag 6
-			Map 67 24
-		End
-	Else
-		IfFlag 6
-			ResetFlag 6
-			Map 67 24
-		End
-	End
+	Map 67 13
 End
 
 Scancode 68	# D
-	IfPressed 68
-		IfMem 40994 8 8
-			Press 14
-			Release 14
-		End
-	End
+	Map 68 14
 End
 
 Scancode 69	# E
-	IfPressed 69
-		IfMem 40994 8 8
-			Press 15
-			Release 15
-		Else
-			IfMem 40962 8 8
-			Else
-				Press 51
-				Release 51
-			End
-			Press 32
-			Release 32
-		End
-	End
+	Map 69 15
 End
 
 Scancode 70	# F
-	IfPressed 70
-		IfMem 40994 8 8
-			Press 16
-			Release 16
-		End
-	End
+	Map 70 16
 End
 
 Scancode 73	# I

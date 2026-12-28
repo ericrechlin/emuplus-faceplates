@@ -73,14 +73,17 @@ def check_28(read):
 
 def check_bert(read):
     script = read('42', 'common', 'keyb10b.kmi')
-    # The 20S and 21S share this map. Only the 20S has HEX mode.
-    normal = [[12], [], [24], [], [51, 32], []]
-    for memory in ({}, {0xa022: 7}):
-        assert [stroke(script, k, memory=memory) for k in range(65, 71)] == normal
-    assert stroke(script, 69, memory={0xa002: 8}) == [32]
-    letters = [stroke(script, k, memory={0xa022: 8}) for k in range(65, 71)]
-    assert letters == [stroke(script, k) for k in range(112, 118)] == [[n] for n in range(11, 17)], letters
-    print('20S HEX: ABCDEF matches F1 to F6, normal 20S and 21S shortcuts preserved')
+    # The 20S and 21S share this map. A to F are printed on the top row and never depend on the mode.
+    assert 'IfMem 40994' not in script
+    top = [[n] for n in range(11, 17)]
+    for memory in ({}, {0xa022: 8}, {0xa002: 8}, {0xa022: 8, 0xa002: 8}):
+        for keys in (range(65, 71), range(112, 118)):
+            assert [stroke(script, k, memory=memory) for k in keys] == top, memory
+    # The 10B has a map of its own, without these letters.
+    single = read('42', 'common', 'keyb10b-single-shift.kmi')
+    normal = [stroke(single, k) for k in range(65, 71)]
+    assert normal == [[26], [33], [24], [], [61, 41], [15]], normal
+    print('20S and 21S: A to F press the six top keys in every mode, 10B shortcuts unchanged')
 
 
 if __name__ == '__main__':
